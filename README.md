@@ -2,7 +2,7 @@
 
 SieveQL translates natural-language questions into AST-validated, read-only DuckDB SQL queries over pre-loaded datasets or uploaded CSVs. Every query passes through a `sqlglot` firewall, an engine-level external-access lock, a 500-row cap, and a 5-second interrupt boundary before results render as Recharts visualizations or a sortable TanStack table.
 
-- **Live Demo:** [Live Demo URL](https://your-app.vercel.app)
+- **Live Demo:** [Live Demo URL](https://sieve-ql.vercel.app/)
 - **60-Second Walkthrough:** [Watch Walkthrough Video](https://www.loom.com/share/your-walkthrough-id)
 
 ## Architecture
