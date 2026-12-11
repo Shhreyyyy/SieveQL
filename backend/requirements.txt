@@ -1,0 +1,12 @@
+fastapi==0.166.0
+uvicorn[standard]==0.56.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+duckdb==2.0.1
+sqlglot==30.40.0
+python-multipart==0.0.34
+cachetools==8.0.5
+slowapi==0.1.10
+google-genai==3.9.0
+pytest==9.2.0
+httpx==0.29.0

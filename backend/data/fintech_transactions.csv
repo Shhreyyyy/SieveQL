@@ -1,0 +1,2501 @@
+txn_id,txn_timestamp,merchant_category,payment_rail,amount_inr,status,is_flagged_fraud
+TXN-000001,2026-07-27 08:47:57,Dining,Credit Card,388.09,Success,false
+TXN-000002,2026-04-13 04:12:45,Dining,Credit Card,444.43,Success,false
+TXN-000003,2025-01-06 19:10:44,Dining,UPI,2014.07,Success,false
+TXN-000004,2025-10-23 08:54:22,Travel,Credit Card,19243.29,Success,false
+TXN-000005,2025-10-22 07:18:53,Gaming,Credit Card,9148.40,Success,false
+TXN-000006,2026-05-29 10:18:05,Electronics,IMPS,53394.63,Success,false
+TXN-000007,2025-05-07 12:13:42,Gaming,UPI,4812.95,Success,false
+TXN-000008,2026-07-21 10:29:24,Electronics,UPI,94493.08,Success,false
+TXN-000009,2026-08-20 19:14:52,Electronics,UPI,100251.24,Success,false
+TXN-000010,2026-11-12 18:13:41,Travel,Credit Card,23636.69,Success,false
+TXN-000011,2026-08-02 16:16:47,Electronics,Credit Card,93749.24,Success,false
+TXN-000012,2026-01-31 15:48:03,Electronics,IMPS,58813.97,Success,false
+TXN-000013,2025-10-26 13:29:33,Groceries,UPI,1191.09,Success,false
+TXN-000014,2026-11-19 16:17:49,Dining,Credit Card,8021.02,Success,false
+TXN-000015,2026-11-12 18:32:48,Groceries,UPI,2927.72,Success,false
+TXN-000016,2026-04-19 10:23:48,Electronics,UPI,126419.41,Success,false
+TXN-000017,2026-01-15 03:59:23,Electronics,IMPS,133869.29,Failed,false
+TXN-000018,2025-03-03 07:31:52,Gaming,UPI,3912.48,Success,false
+TXN-000019,2026-03-04 09:33:55,Utilities,Credit Card,13843.56,Success,false
+TXN-000020,2026-07-08 11:42:41,Electronics,UPI,134799.09,Success,false
+TXN-000021,2025-01-17 16:14:37,Electronics,UPI,66288.26,Success,false
+TXN-000022,2026-10-30 12:32:15,Groceries,UPI,4168.57,Success,false
+TXN-000023,2026-03-24 14:50:30,Dining,IMPS,4666.43,Success,false
+TXN-000024,2025-12-29 20:03:43,Groceries,Credit Card,792.60,Success,false
+TXN-000025,2025-03-26 10:12:34,Dining,UPI,684.30,Success,false
+TXN-000026,2025-12-11 19:54:35,SaaS,UPI,9273.45,Success,false
+TXN-000027,2026-08-09 20:10:26,Utilities,Credit Card,9845.44,Success,false
+TXN-000028,2025-10-31 11:50:50,Groceries,UPI,2714.57,Success,false
+TXN-000029,2026-07-13 15:12:18,SaaS,UPI,30655.46,Pending,false
+TXN-000030,2025-02-08 16:32:58,Groceries,IMPS,4829.86,Success,false
+TXN-000031,2026-04-08 07:55:15,Groceries,UPI,6252.12,Success,false
+TXN-000032,2025-03-05 13:37:36,Electronics,Credit Card,83248.42,Success,false
+TXN-000033,2025-11-04 08:41:19,Electronics,UPI,30811.20,Success,false
+TXN-000034,2026-03-14 23:04:34,Electronics,UPI,135777.87,Success,false
+TXN-000035,2025-10-15 11:28:53,Travel,Credit Card,79407.14,Success,false
+TXN-000036,2026-06-03 19:19:59,Travel,Credit Card,83646.91,Success,false
+TXN-000037,2026-03-06 09:18:38,Electronics,UPI,20770.77,Success,false
+TXN-000038,2025-07-15 21:54:03,Travel,UPI,58812.26,Success,false
+TXN-000039,2026-05-10 22:10:47,SaaS,UPI,9214.70,Success,false
+TXN-000040,2026-06-21 21:34:02,Utilities,IMPS,10206.10,Success,false
+TXN-000041,2026-11-30 21:55:02,Dining,IMPS,1412.14,Success,false
+TXN-000042,2026-11-18 20:39:47,Groceries,UPI,1757.03,Success,false
+TXN-000043,2026-11-16 13:11:47,Electronics,NetBanking,125570.92,Pending,false
+TXN-000044,2025-07-12 11:50:44,Utilities,UPI,7557.91,Success,false
+TXN-000045,2025-12-24 12:52:50,Gaming,IMPS,10746.41,Success,false
+TXN-000046,2025-02-23 22:17:22,Travel,Credit Card,56510.78,Success,false
+TXN-000047,2025-03-31 20:16:11,SaaS,Credit Card,31406.20,Success,false
+TXN-000048,2026-09-03 11:38:32,Electronics,UPI,6989.91,Success,false
+TXN-000049,2026-02-08 21:34:43,Electronics,Debit Card,28776.30,Success,false
+TXN-000050,2026-05-31 21:39:20,Utilities,Credit Card,12153.66,Success,false
+TXN-000051,2025-09-11 13:18:35,Groceries,UPI,5868.30,Success,false
+TXN-000052,2026-04-24 16:25:35,SaaS,IMPS,30121.40,Success,false
+TXN-000053,2025-09-08 14:28:43,Travel,UPI,18813.31,Success,false
+TXN-000054,2025-03-07 11:42:40,Dining,Credit Card,7677.82,Success,false
+TXN-000055,2026-09-19 10:01:02,Groceries,UPI,6196.64,Success,false
+TXN-000056,2026-05-05 16:45:44,Dining,UPI,7249.82,Success,false
+TXN-000057,2026-10-31 19:06:49,SaaS,UPI,5147.64,Success,false
+TXN-000058,2025-07-13 21:07:29,Groceries,UPI,6234.35,Success,false
+TXN-000059,2026-08-10 21:39:52,Dining,Debit Card,4599.02,Success,false
+TXN-000060,2026-08-01 20:28:16,Dining,Debit Card,7090.34,Success,false
+TXN-000061,2025-07-05 11:04:45,Gaming,UPI,3537.94,Success,false
+TXN-000062,2025-06-29 13:09:45,Travel,UPI,27991.66,Success,false
+TXN-000063,2026-10-09 13:57:49,SaaS,Credit Card,10922.09,Success,false
+TXN-000064,2025-01-05 21:19:48,Utilities,UPI,15456.99,Success,false
+TXN-000065,2026-09-14 17:14:31,Electronics,UPI,121427.06,Success,false
+TXN-000066,2025-11-11 18:53:29,SaaS,NetBanking,1413.31,Success,false
+TXN-000067,2026-05-30 04:41:27,Electronics,UPI,78146.74,Success,false
+TXN-000068,2025-09-11 12:56:24,Dining,UPI,598.37,Success,false
+TXN-000069,2026-08-05 16:22:14,Electronics,Credit Card,61994.55,Success,false
+TXN-000070,2025-06-04 20:39:09,Utilities,UPI,11818.65,Success,false
+TXN-000071,2025-07-19 19:10:38,Dining,Credit Card,1131.72,Failed,false
+TXN-000072,2025-03-25 16:59:19,Utilities,Credit Card,2282.96,Success,false
+TXN-000073,2026-04-05 18:40:15,Electronics,UPI,55356.55,Failed,false
+TXN-000074,2026-03-16 19:22:34,Utilities,UPI,15342.70,Success,false
+TXN-000075,2026-10-01 15:27:23,SaaS,Credit Card,16437.27,Success,false
+TXN-000076,2026-05-21 11:51:58,Gaming,Credit Card,8870.33,Success,false
+TXN-000077,2026-10-24 10:59:05,Dining,UPI,3803.98,Success,false
+TXN-000078,2025-09-19 04:54:20,SaaS,UPI,24139.75,Success,false
+TXN-000079,2026-06-29 20:35:00,Groceries,Credit Card,5222.30,Success,false
+TXN-000080,2025-07-06 18:41:45,Groceries,Credit Card,1705.37,Success,false
+TXN-000081,2025-08-26 17:23:30,Utilities,Credit Card,1901.70,Success,false
+TXN-000082,2025-12-19 11:16:14,Travel,UPI,84717.72,Success,false
+TXN-000083,2025-05-24 09:47:30,Groceries,UPI,935.59,Success,false
+TXN-000084,2026-10-09 09:14:23,Dining,UPI,6504.93,Success,false
+TXN-000085,2026-03-06 11:08:40,Groceries,IMPS,3555.73,Success,false
+TXN-000086,2025-12-09 12:03:16,Dining,NetBanking,7441.03,Success,false
+TXN-000087,2026-05-04 18:09:09,Dining,IMPS,7020.00,Success,false
+TXN-000088,2025-11-20 17:50:39,Electronics,UPI,13723.46,Success,false
+TXN-000089,2025-11-30 11:39:03,Dining,Credit Card,3928.28,Success,false
+TXN-000090,2026-05-28 07:15:11,Utilities,Credit Card,17069.73,Success,false
+TXN-000091,2025-01-26 10:45:18,Groceries,Debit Card,2761.83,Success,false
+TXN-000092,2026-05-01 16:51:59,SaaS,UPI,22152.31,Failed,false
+TXN-000093,2025-04-21 07:10:50,Groceries,UPI,1600.80,Success,false
+TXN-000094,2026-06-19 11:25:17,Utilities,Credit Card,10353.43,Success,false
+TXN-000095,2025-09-08 17:01:05,Dining,UPI,849.28,Success,false
+TXN-000096,2026-08-18 18:17:36,Utilities,UPI,15524.17,Success,true
+TXN-000097,2025-05-21 23:27:40,Utilities,IMPS,8601.39,Success,false
+TXN-000098,2025-03-23 20:21:26,Electronics,Debit Card,68946.49,Success,false
+TXN-000099,2025-12-20 07:16:20,Travel,UPI,80407.22,Success,false
+TXN-000100,2026-11-07 16:26:03,Utilities,UPI,15602.16,Success,true
+TXN-000101,2025-06-08 11:08:59,SaaS,UPI,24327.72,Success,false
+TXN-000102,2026-09-13 10:10:19,Electronics,Credit Card,71056.14,Success,false
+TXN-000103,2025-12-25 22:41:53,Dining,UPI,955.50,Pending,false
+TXN-000104,2026-01-10 22:15:29,Electronics,Credit Card,43382.13,Success,false
+TXN-000105,2026-11-03 07:49:50,SaaS,IMPS,29538.77,Success,false
+TXN-000106,2026-07-18 11:37:37,Travel,NetBanking,67210.72,Success,true
+TXN-000107,2026-03-05 19:24:29,Dining,NetBanking,1416.31,Success,false
+TXN-000108,2026-10-27 19:02:20,Gaming,Debit Card,12261.59,Success,false
+TXN-000109,2026-09-30 17:09:31,Utilities,NetBanking,14652.51,Success,false
+TXN-000110,2026-10-19 14:33:58,Groceries,UPI,6281.03,Success,false
+TXN-000111,2025-12-31 19:16:21,Utilities,Credit Card,7527.12,Success,false
+TXN-000112,2026-02-19 13:20:40,SaaS,Debit Card,3029.01,Success,false
+TXN-000113,2026-05-06 18:18:14,Utilities,Debit Card,15734.80,Success,false
+TXN-000114,2025-12-11 09:19:57,SaaS,UPI,3600.06,Success,false
+TXN-000115,2025-07-09 15:36:43,Travel,Debit Card,5902.79,Success,false
+TXN-000116,2025-07-07 15:37:09,Groceries,UPI,679.08,Success,false
+TXN-000117,2025-12-28 21:43:34,Dining,UPI,4003.63,Success,false
+TXN-000118,2025-11-26 18:29:54,SaaS,UPI,11384.66,Success,false
+TXN-000119,2025-10-06 16:44:18,Electronics,UPI,123953.64,Success,false
+TXN-000120,2026-08-28 19:03:58,Gaming,Credit Card,5007.39,Success,false
+TXN-000121,2026-04-17 19:14:40,Dining,UPI,7702.57,Success,false
+TXN-000122,2025-04-17 17:57:40,Travel,Credit Card,64517.38,Success,false
+TXN-000123,2025-03-12 21:20:47,Travel,UPI,38140.98,Success,false
+TXN-000124,2026-01-25 21:53:10,Groceries,UPI,5150.76,Success,false
+TXN-000125,2025-09-21 19:29:04,Gaming,UPI,6074.39,Success,false
+TXN-000126,2026-10-19 19:23:05,Electronics,Debit Card,124930.18,Success,false
+TXN-000127,2026-06-07 11:24:52,Groceries,Credit Card,3571.14,Success,false
+TXN-000128,2026-03-13 12:39:14,SaaS,Credit Card,21757.03,Success,false
+TXN-000129,2025-04-01 09:02:19,Dining,NetBanking,4042.71,Success,false
+TXN-000130,2025-10-16 18:47:44,Groceries,NetBanking,1663.94,Success,false
+TXN-000131,2025-03-18 20:39:26,SaaS,NetBanking,23881.22,Success,false
+TXN-000132,2025-07-03 20:06:43,Travel,UPI,59045.52,Success,false
+TXN-000133,2025-04-05 22:52:29,Electronics,UPI,94032.65,Success,false
+TXN-000134,2025-09-17 10:08:50,Groceries,Credit Card,4221.60,Pending,false
+TXN-000135,2026-11-07 10:49:09,Groceries,Debit Card,5015.79,Success,false
+TXN-000136,2026-02-24 10:11:07,Dining,Credit Card,2486.93,Pending,false
+TXN-000137,2025-09-09 02:16:03,Groceries,UPI,273.92,Success,false
+TXN-000138,2025-10-09 15:06:28,SaaS,Credit Card,4079.07,Success,false
+TXN-000139,2026-02-10 11:41:01,Electronics,UPI,7722.88,Success,false
+TXN-000140,2025-12-11 07:05:20,Dining,Credit Card,3521.46,Success,false
+TXN-000141,2025-09-10 13:38:33,Groceries,UPI,1918.10,Success,false
+TXN-000142,2026-05-24 17:49:35,Dining,Debit Card,3759.26,Success,false
+TXN-000143,2025-12-19 13:46:06,Groceries,UPI,3033.83,Success,false
+TXN-000144,2026-01-04 07:53:05,Travel,UPI,22559.76,Failed,false
+TXN-000145,2026-04-01 22:35:21,Groceries,Debit Card,4849.19,Success,false
+TXN-000146,2026-07-15 06:18:38,SaaS,UPI,28018.51,Failed,false
+TXN-000147,2026-10-21 08:54:35,Groceries,UPI,3386.85,Success,false
+TXN-000148,2026-08-20 20:39:43,Utilities,Credit Card,10440.28,Success,false
+TXN-000149,2025-05-21 11:48:19,Groceries,NetBanking,6051.81,Success,false
+TXN-000150,2025-02-24 09:40:01,Travel,UPI,16401.79,Success,false
+TXN-000151,2025-08-31 18:49:36,Dining,Credit Card,3309.94,Success,false
+TXN-000152,2025-03-05 11:42:27,Electronics,Credit Card,23825.72,Success,false
+TXN-000153,2025-11-30 08:43:43,SaaS,Credit Card,9104.03,Success,false
+TXN-000154,2025-02-12 01:19:13,Dining,Debit Card,2746.05,Success,false
+TXN-000155,2025-12-01 09:24:34,Utilities,Debit Card,5387.69,Success,false
+TXN-000156,2026-11-01 18:27:01,Dining,UPI,7113.51,Success,false
+TXN-000157,2026-05-13 13:07:25,Groceries,UPI,2158.54,Success,false
+TXN-000158,2025-10-09 07:54:06,Travel,UPI,68350.80,Success,false
+TXN-000159,2025-09-21 10:49:10,Dining,UPI,4539.37,Success,false
+TXN-000160,2025-09-30 18:52:41,Dining,IMPS,4594.63,Success,false
+TXN-000161,2026-08-14 19:04:11,Travel,NetBanking,13472.03,Success,false
+TXN-000162,2026-06-14 21:36:41,Dining,Credit Card,4040.09,Success,false
+TXN-000163,2025-02-23 14:40:19,Dining,Debit Card,7370.53,Success,false
+TXN-000164,2025-01-30 06:53:18,Dining,UPI,3108.16,Success,false
+TXN-000165,2025-12-26 16:50:47,Gaming,IMPS,10705.49,Success,false
+TXN-000166,2026-01-05 15:03:28,SaaS,UPI,26009.01,Success,false
+TXN-000167,2025-05-15 05:45:28,Electronics,NetBanking,50783.32,Success,false
+TXN-000168,2025-10-28 13:21:43,Dining,Credit Card,5253.58,Success,false
+TXN-000169,2026-06-11 13:16:46,Utilities,IMPS,11739.67,Success,false
+TXN-000170,2026-05-31 09:22:19,Electronics,NetBanking,87987.57,Success,false
+TXN-000171,2025-08-29 16:41:50,Utilities,UPI,7207.25,Success,false
+TXN-000172,2026-02-13 07:42:27,Groceries,Credit Card,4621.89,Failed,false
+TXN-000173,2026-08-19 15:14:08,Groceries,UPI,2132.03,Failed,false
+TXN-000174,2026-07-28 20:02:42,Travel,UPI,67244.47,Success,false
+TXN-000175,2026-10-08 18:39:51,Utilities,IMPS,2576.12,Success,false
+TXN-000176,2025-12-12 17:48:47,Utilities,Debit Card,1025.54,Success,false
+TXN-000177,2026-10-11 09:43:36,Travel,NetBanking,21242.32,Pending,false
+TXN-000178,2025-05-06 19:51:38,Dining,UPI,2524.34,Success,false
+TXN-000179,2025-03-21 18:33:54,Travel,UPI,54930.80,Success,false
+TXN-000180,2026-10-08 14:58:14,Groceries,IMPS,1193.17,Success,false
+TXN-000181,2025-10-18 10:05:23,Electronics,UPI,135022.72,Success,false
+TXN-000182,2025-04-24 08:18:58,Travel,IMPS,9503.17,Success,false
+TXN-000183,2025-01-05 21:01:16,Utilities,UPI,2713.57,Success,false
+TXN-000184,2026-08-26 11:19:07,Groceries,UPI,6122.23,Success,false
+TXN-000185,2026-01-24 16:01:40,SaaS,Credit Card,25507.62,Success,false
+TXN-000186,2025-07-06 16:11:42,Travel,Credit Card,13231.74,Success,false
+TXN-000187,2026-09-03 23:35:01,Dining,UPI,3180.22,Failed,false
+TXN-000188,2025-01-13 12:04:22,Dining,UPI,5468.78,Pending,false
+TXN-000189,2025-04-14 06:34:21,Utilities,IMPS,2090.03,Success,false
+TXN-000190,2026-05-06 09:08:04,Groceries,Debit Card,5104.18,Success,false
+TXN-000191,2026-11-20 05:59:19,Electronics,Credit Card,6807.17,Success,false
+TXN-000192,2025-05-29 11:55:49,Electronics,UPI,79424.91,Success,false
+TXN-000193,2025-11-07 19:57:24,Utilities,UPI,5099.59,Success,false
+TXN-000194,2025-07-27 19:46:27,Groceries,UPI,4553.87,Success,false
+TXN-000195,2025-03-04 12:18:19,Dining,UPI,7021.88,Success,false
+TXN-000196,2026-07-19 20:22:39,Utilities,NetBanking,3207.94,Success,false
+TXN-000197,2026-05-11 13:32:51,Travel,Debit Card,83326.29,Failed,false
+TXN-000198,2025-12-07 05:04:15,Groceries,Debit Card,376.81,Success,false
+TXN-000199,2026-06-12 14:23:23,SaaS,UPI,12559.30,Success,false
+TXN-000200,2025-08-05 10:07:01,Groceries,Debit Card,1050.23,Success,false
+TXN-000201,2025-07-22 18:13:39,Dining,UPI,3399.74,Success,false
+TXN-000202,2025-12-18 09:45:28,Electronics,NetBanking,71987.23,Success,false
+TXN-000203,2026-07-06 07:34:18,Gaming,IMPS,12097.73,Pending,false
+TXN-000204,2026-09-09 12:14:07,Gaming,NetBanking,8926.14,Failed,false
+TXN-000205,2026-03-21 12:51:35,Utilities,UPI,4452.07,Success,false
+TXN-000206,2026-01-07 15:49:26,Electronics,IMPS,10934.85,Success,false
+TXN-000207,2026-06-13 15:08:56,Groceries,IMPS,6325.44,Success,false
+TXN-000208,2026-01-26 21:03:53,Dining,UPI,5070.38,Success,false
+TXN-000209,2025-09-26 22:33:57,Groceries,UPI,1220.63,Success,false
+TXN-000210,2026-05-01 11:34:05,Groceries,Credit Card,1420.63,Failed,false
+TXN-000211,2026-07-14 21:21:53,Groceries,NetBanking,6130.96,Success,false
+TXN-000212,2026-08-22 16:41:13,Groceries,Debit Card,5639.10,Success,false
+TXN-000213,2025-08-13 17:19:30,SaaS,UPI,20627.86,Success,false
+TXN-000214,2025-05-03 14:30:29,Gaming,UPI,5134.95,Success,false
+TXN-000215,2026-10-31 12:25:08,Dining,Debit Card,2780.69,Success,false
+TXN-000216,2025-12-16 10:06:03,Dining,UPI,1063.45,Success,false
+TXN-000217,2025-05-05 19:59:36,SaaS,Debit Card,19884.00,Success,false
+TXN-000218,2026-11-14 11:01:05,Groceries,NetBanking,1187.04,Pending,false
+TXN-000219,2025-02-09 11:38:56,Dining,IMPS,8222.83,Success,false
+TXN-000220,2025-04-15 20:46:23,Utilities,Debit Card,5322.03,Success,false
+TXN-000221,2026-03-06 11:24:32,SaaS,UPI,13117.72,Success,false
+TXN-000222,2025-04-10 22:25:23,Dining,Debit Card,7046.59,Success,false
+TXN-000223,2026-01-31 13:02:02,Travel,UPI,79883.89,Success,false
+TXN-000224,2026-11-25 15:20:59,Utilities,Credit Card,14520.39,Success,false
+TXN-000225,2025-09-19 15:32:34,Groceries,Credit Card,6440.69,Success,false
+TXN-000226,2025-03-27 22:37:19,Dining,Debit Card,4131.11,Success,false
+TXN-000227,2026-05-25 19:49:37,Utilities,Credit Card,12462.77,Success,false
+TXN-000228,2026-04-27 19:24:09,Utilities,IMPS,10607.54,Success,false
+TXN-000229,2025-12-09 11:09:26,Travel,Debit Card,49181.39,Success,false
+TXN-000230,2026-07-26 18:45:08,SaaS,Credit Card,24911.40,Failed,false
+TXN-000231,2025-05-15 14:34:21,Dining,Credit Card,8484.38,Success,false
+TXN-000232,2025-07-25 17:12:15,Utilities,UPI,15650.87,Success,false
+TXN-000233,2026-07-02 10:45:31,Travel,UPI,80096.49,Pending,false
+TXN-000234,2025-04-05 16:34:24,Travel,IMPS,79444.09,Success,false
+TXN-000235,2025-02-02 11:45:05,SaaS,UPI,11371.09,Success,false
+TXN-000236,2026-02-23 11:35:44,SaaS,UPI,8577.24,Success,false
+TXN-000237,2026-02-17 10:14:03,Groceries,UPI,4862.43,Success,false
+TXN-000238,2026-03-04 22:10:26,Travel,Credit Card,40787.45,Success,false
+TXN-000239,2025-08-12 12:41:03,Electronics,IMPS,69762.90,Success,false
+TXN-000240,2025-01-29 21:11:26,Groceries,IMPS,3808.52,Success,false
+TXN-000241,2026-01-20 09:47:55,Groceries,NetBanking,5992.09,Pending,false
+TXN-000242,2025-09-18 11:41:34,Gaming,Credit Card,213.92,Success,false
+TXN-000243,2026-09-21 08:10:46,Electronics,UPI,20757.69,Success,false
+TXN-000244,2026-03-18 18:12:11,Travel,Credit Card,16803.48,Success,false
+TXN-000245,2025-11-08 18:11:08,Dining,Credit Card,3553.68,Success,false
+TXN-000246,2025-07-27 22:19:37,Electronics,Debit Card,2480.12,Success,false
+TXN-000247,2025-04-02 14:10:25,Groceries,Debit Card,4311.28,Success,false
+TXN-000248,2026-05-12 21:18:23,Electronics,Credit Card,128899.50,Success,false
+TXN-000249,2026-04-16 12:44:35,Groceries,NetBanking,1024.15,Success,false
+TXN-000250,2026-06-13 19:55:50,Utilities,UPI,14485.41,Success,false
+TXN-000251,2025-02-17 20:57:32,SaaS,UPI,22668.34,Success,false
+TXN-000252,2026-06-13 10:37:31,Dining,UPI,1548.95,Success,false
+TXN-000253,2025-12-21 16:35:29,Dining,Debit Card,6908.32,Success,false
+TXN-000254,2025-06-19 16:02:27,Travel,UPI,3024.36,Success,true
+TXN-000255,2026-01-02 05:26:11,Groceries,Debit Card,6462.86,Failed,false
+TXN-000256,2026-11-24 13:55:58,Utilities,IMPS,17615.42,Success,false
+TXN-000257,2026-05-23 20:07:11,SaaS,NetBanking,22005.69,Success,false
+TXN-000258,2026-08-11 03:19:29,SaaS,Debit Card,4510.56,Pending,false
+TXN-000259,2025-09-26 09:12:59,Dining,IMPS,4605.69,Success,false
+TXN-000260,2026-11-18 21:15:13,Utilities,UPI,821.86,Success,false
+TXN-000261,2025-07-10 18:25:28,Dining,UPI,3894.39,Success,false
+TXN-000262,2025-08-13 10:58:46,Groceries,Credit Card,5638.78,Success,false
+TXN-000263,2026-11-12 09:42:33,Dining,UPI,6607.52,Success,false
+TXN-000264,2025-05-17 17:27:35,Travel,Credit Card,6308.25,Failed,false
+TXN-000265,2025-09-05 18:26:09,Electronics,UPI,136617.65,Success,false
+TXN-000266,2026-10-29 18:51:29,Groceries,NetBanking,3579.71,Success,false
+TXN-000267,2025-07-08 10:21:41,Dining,UPI,8231.98,Success,false
+TXN-000268,2025-02-10 11:43:38,SaaS,Credit Card,12188.31,Success,false
+TXN-000269,2026-03-11 10:13:55,Gaming,IMPS,2432.41,Success,false
+TXN-000270,2026-07-30 08:48:30,Travel,NetBanking,77373.71,Success,false
+TXN-000271,2025-09-07 19:24:29,Utilities,Credit Card,12741.89,Success,false
+TXN-000272,2025-03-18 19:46:30,Travel,Debit Card,23118.86,Success,false
+TXN-000273,2026-11-03 10:09:01,Travel,UPI,18222.08,Success,false
+TXN-000274,2025-09-14 10:36:53,Electronics,UPI,84607.01,Success,false
+TXN-000275,2026-01-15 22:41:47,Dining,Credit Card,8029.63,Success,false
+TXN-000276,2026-01-15 09:56:34,Groceries,NetBanking,5204.25,Success,false
+TXN-000277,2026-09-28 18:48:00,Electronics,UPI,76686.02,Success,false
+TXN-000278,2026-01-28 14:03:39,Gaming,Credit Card,2969.01,Success,true
+TXN-000279,2026-02-18 16:00:01,Electronics,Credit Card,132479.83,Success,true
+TXN-000280,2026-06-08 14:58:11,Travel,UPI,83112.77,Success,false
+TXN-000281,2026-09-26 12:50:25,Groceries,UPI,1121.03,Success,false
+TXN-000282,2025-08-21 18:54:05,Electronics,Credit Card,67366.18,Success,false
+TXN-000283,2026-03-06 14:40:00,Gaming,Debit Card,9518.62,Success,false
+TXN-000284,2026-10-29 22:57:33,Groceries,NetBanking,5522.48,Success,false
+TXN-000285,2025-07-30 06:04:43,Travel,NetBanking,76726.67,Success,false
+TXN-000286,2025-09-02 02:13:37,Electronics,UPI,82363.67,Success,false
+TXN-000287,2026-03-15 10:53:54,Gaming,UPI,10279.01,Failed,false
+TXN-000288,2026-06-20 18:32:47,Electronics,NetBanking,49103.23,Success,false
+TXN-000289,2026-08-21 17:38:25,Groceries,NetBanking,2942.40,Success,false
+TXN-000290,2025-06-27 12:24:27,Travel,UPI,54339.50,Success,false
+TXN-000291,2025-07-11 18:05:17,Dining,UPI,3342.20,Success,false
+TXN-000292,2025-03-24 07:19:28,Utilities,UPI,11501.74,Success,false
+TXN-000293,2026-03-07 15:06:01,Travel,UPI,12304.09,Success,false
+TXN-000294,2025-01-10 11:24:49,Dining,UPI,5146.41,Success,false
+TXN-000295,2025-05-12 18:10:08,Electronics,UPI,131397.29,Pending,false
+TXN-000296,2025-08-21 15:04:23,Travel,UPI,13429.34,Success,false
+TXN-000297,2025-03-25 08:00:25,Travel,UPI,53577.82,Success,false
+TXN-000298,2026-09-26 20:41:38,Dining,UPI,6869.92,Success,false
+TXN-000299,2025-11-06 22:18:47,Travel,Debit Card,80581.97,Success,false
+TXN-000300,2026-09-27 19:23:07,Dining,NetBanking,4971.32,Success,false
+TXN-000301,2025-01-21 22:29:45,Groceries,UPI,6482.71,Success,false
+TXN-000302,2026-09-10 13:31:08,Utilities,Credit Card,15005.25,Success,false
+TXN-000303,2025-02-27 14:38:30,Travel,Credit Card,56395.96,Success,false
+TXN-000304,2025-01-29 19:23:44,Dining,IMPS,7863.48,Success,false
+TXN-000305,2026-05-26 17:10:41,Dining,Credit Card,5489.66,Success,false
+TXN-000306,2025-09-15 22:27:06,Dining,UPI,5546.66,Success,false
+TXN-000307,2026-03-23 10:23:25,Travel,Credit Card,43994.67,Success,false
+TXN-000308,2026-01-10 08:26:58,Utilities,NetBanking,12505.26,Success,false
+TXN-000309,2025-12-20 19:33:30,Groceries,UPI,6125.07,Success,false
+TXN-000310,2025-02-04 19:07:01,Groceries,IMPS,4743.00,Success,false
+TXN-000311,2025-07-09 15:35:10,Dining,UPI,5813.80,Success,false
+TXN-000312,2025-05-25 17:27:25,SaaS,UPI,15054.17,Success,false
+TXN-000313,2026-07-02 10:17:48,Dining,Debit Card,1821.74,Success,false
+TXN-000314,2025-10-12 12:29:07,Utilities,UPI,10497.93,Success,false
+TXN-000315,2026-04-20 13:07:22,Gaming,UPI,6643.19,Success,false
+TXN-000316,2026-04-23 16:43:08,SaaS,UPI,5933.79,Success,false
+TXN-000317,2025-10-29 13:08:36,Travel,UPI,11000.32,Success,false
+TXN-000318,2025-05-15 16:31:18,Groceries,UPI,4196.37,Success,false
+TXN-000319,2025-01-08 15:12:52,Travel,UPI,38993.88,Success,false
+TXN-000320,2026-07-06 20:31:10,Dining,UPI,5613.54,Success,false
+TXN-000321,2026-02-22 11:49:29,Groceries,Credit Card,4989.88,Success,false
+TXN-000322,2025-07-28 19:52:23,Utilities,Credit Card,9041.81,Success,false
+TXN-000323,2025-11-27 08:53:41,Utilities,Debit Card,13740.07,Success,false
+TXN-000324,2026-09-27 07:55:07,Travel,Debit Card,84942.40,Success,false
+TXN-000325,2026-07-07 17:27:10,Travel,Credit Card,69136.89,Success,false
+TXN-000326,2026-02-18 11:34:10,Utilities,UPI,14690.16,Success,false
+TXN-000327,2026-06-12 19:08:48,Utilities,Debit Card,5385.67,Success,false
+TXN-000328,2026-11-04 08:09:45,Electronics,UPI,143921.77,Success,false
+TXN-000329,2026-05-07 11:26:24,Travel,UPI,71889.96,Success,false
+TXN-000330,2025-08-05 18:56:23,Dining,UPI,7502.64,Success,false
+TXN-000331,2025-03-14 18:29:40,Dining,Credit Card,5021.87,Success,false
+TXN-000332,2025-11-30 20:31:17,Travel,UPI,6507.11,Success,false
+TXN-000333,2026-09-05 12:43:48,Travel,UPI,47064.62,Success,false
+TXN-000334,2026-10-29 09:29:00,Groceries,NetBanking,5134.18,Success,false
+TXN-000335,2025-08-23 09:59:56,SaaS,UPI,31864.36,Success,false
+TXN-000336,2025-05-09 06:40:19,Utilities,Debit Card,4694.41,Success,false
+TXN-000337,2025-06-15 14:08:37,Utilities,UPI,7868.85,Success,false
+TXN-000338,2026-10-31 13:08:30,Utilities,UPI,414.84,Success,false
+TXN-000339,2026-11-16 11:24:49,SaaS,IMPS,23518.78,Success,false
+TXN-000340,2026-03-14 01:41:10,Gaming,UPI,8055.19,Success,false
+TXN-000341,2026-06-18 14:13:05,Utilities,IMPS,11398.42,Success,false
+TXN-000342,2025-11-30 11:08:15,Groceries,UPI,958.35,Success,false
+TXN-000343,2026-08-29 21:01:54,Groceries,IMPS,3677.47,Success,false
+TXN-000344,2025-11-01 11:03:50,Gaming,IMPS,2646.73,Success,false
+TXN-000345,2026-04-07 07:56:00,Electronics,NetBanking,72516.39,Success,false
+TXN-000346,2025-10-11 16:11:48,Electronics,Credit Card,20439.54,Success,false
+TXN-000347,2025-06-17 05:03:50,Electronics,UPI,11974.33,Success,true
+TXN-000348,2025-11-09 07:34:34,Travel,Credit Card,60918.32,Success,false
+TXN-000349,2026-09-20 09:20:25,Travel,Credit Card,27170.20,Success,false
+TXN-000350,2025-12-06 18:54:15,Utilities,UPI,11784.65,Success,false
+TXN-000351,2025-08-29 17:42:47,Groceries,UPI,2925.94,Success,false
+TXN-000352,2025-09-27 15:50:52,Groceries,Debit Card,1047.18,Success,false
+TXN-000353,2026-11-20 08:57:01,Groceries,UPI,982.20,Success,false
+TXN-000354,2026-05-03 07:29:32,SaaS,UPI,17000.93,Success,false
+TXN-000355,2025-03-21 21:43:46,Dining,UPI,4896.49,Success,false
+TXN-000356,2025-02-05 14:24:58,Utilities,UPI,295.59,Success,true
+TXN-000357,2026-07-30 17:14:20,Electronics,UPI,124549.13,Success,false
+TXN-000358,2025-04-03 15:57:03,Electronics,UPI,47410.69,Success,false
+TXN-000359,2025-12-28 20:49:54,Gaming,UPI,12269.51,Failed,false
+TXN-000360,2026-09-02 11:39:15,Groceries,Credit Card,3066.64,Success,false
+TXN-000361,2026-03-01 19:15:09,Dining,UPI,4284.76,Success,false
+TXN-000362,2026-11-13 01:21:00,SaaS,Debit Card,7838.66,Success,false
+TXN-000363,2025-07-04 13:03:09,SaaS,Debit Card,23749.34,Success,false
+TXN-000364,2026-06-29 21:29:47,Groceries,UPI,6002.45,Success,false
+TXN-000365,2026-03-18 06:42:08,Groceries,UPI,1023.81,Success,false
+TXN-000366,2026-07-26 12:28:17,Travel,UPI,27597.75,Success,false
+TXN-000367,2025-03-24 09:29:20,Electronics,UPI,21032.05,Success,false
+TXN-000368,2025-07-25 20:05:10,Dining,IMPS,8205.76,Success,false
+TXN-000369,2026-10-28 12:05:45,Travel,UPI,60254.26,Success,false
+TXN-000370,2025-05-16 04:25:54,Travel,UPI,44227.92,Success,false
+TXN-000371,2025-04-19 08:03:53,Utilities,Debit Card,4684.88,Success,false
+TXN-000372,2026-05-16 07:37:16,Travel,NetBanking,17803.55,Success,false
+TXN-000373,2026-09-21 08:57:54,Groceries,IMPS,6482.06,Success,false
+TXN-000374,2026-03-22 14:46:25,Travel,Credit Card,4777.95,Success,false
+TXN-000375,2025-08-02 11:56:09,SaaS,UPI,13939.34,Success,false
+TXN-000376,2026-03-04 15:05:17,Dining,UPI,2224.93,Success,false
+TXN-000377,2026-09-16 16:01:24,SaaS,Debit Card,20743.20,Success,false
+TXN-000378,2026-01-26 12:17:11,Travel,UPI,46830.59,Success,false
+TXN-000379,2026-09-21 23:33:22,Dining,Debit Card,423.80,Success,false
+TXN-000380,2025-07-27 15:50:58,Electronics,Debit Card,141266.11,Success,false
+TXN-000381,2025-10-29 12:53:54,Utilities,UPI,17073.49,Success,false
+TXN-000382,2026-04-05 04:44:22,Travel,NetBanking,27848.77,Success,false
+TXN-000383,2026-11-16 22:34:19,Dining,UPI,4865.07,Success,false
+TXN-000384,2026-01-07 00:58:39,Groceries,UPI,534.98,Success,true
+TXN-000385,2025-09-09 06:09:37,Groceries,Debit Card,4711.05,Failed,false
+TXN-000386,2025-02-26 12:42:25,Groceries,Credit Card,881.02,Success,false
+TXN-000387,2025-12-06 19:31:41,Travel,UPI,28234.15,Pending,false
+TXN-000388,2025-10-05 10:37:52,Utilities,UPI,10225.10,Success,false
+TXN-000389,2026-06-30 22:25:54,Travel,NetBanking,58896.17,Success,false
+TXN-000390,2026-04-20 10:36:06,Electronics,NetBanking,6146.92,Success,false
+TXN-000391,2025-05-11 17:05:52,Groceries,Debit Card,4890.57,Success,false
+TXN-000392,2025-07-13 18:22:16,Dining,Debit Card,7556.96,Success,false
+TXN-000393,2025-05-10 20:31:56,Utilities,UPI,1104.62,Success,false
+TXN-000394,2026-05-21 19:14:10,Dining,UPI,1023.89,Success,false
+TXN-000395,2025-03-23 07:10:56,Utilities,UPI,843.08,Success,false
+TXN-000396,2026-04-07 23:57:30,Utilities,Debit Card,9960.07,Success,false
+TXN-000397,2025-02-11 08:13:12,SaaS,UPI,21089.16,Success,false
+TXN-000398,2025-08-19 10:03:25,Dining,Credit Card,7880.77,Success,false
+TXN-000399,2025-08-17 20:40:38,Gaming,Credit Card,2003.67,Success,false
+TXN-000400,2026-01-03 20:19:50,Groceries,UPI,1487.94,Success,false
+TXN-000401,2025-05-24 12:24:23,Dining,UPI,5679.85,Success,false
+TXN-000402,2026-03-15 06:48:44,Groceries,Credit Card,2959.16,Success,false
+TXN-000403,2026-04-04 10:03:53,Groceries,UPI,2352.76,Success,false
+TXN-000404,2026-03-21 20:30:19,Dining,UPI,8214.02,Success,false
+TXN-000405,2026-09-14 16:39:09,Electronics,UPI,104002.87,Success,false
+TXN-000406,2026-09-20 09:02:27,Utilities,UPI,3318.60,Pending,false
+TXN-000407,2026-04-08 11:58:46,Utilities,NetBanking,3834.07,Success,false
+TXN-000408,2025-08-03 15:58:55,Groceries,UPI,2632.79,Success,false
+TXN-000409,2025-04-27 09:37:37,Utilities,Debit Card,10679.48,Success,false
+TXN-000410,2025-08-11 20:56:22,Electronics,IMPS,134227.19,Success,false
+TXN-000411,2025-05-14 11:09:39,Travel,Credit Card,56071.21,Success,false
+TXN-000412,2025-07-04 06:30:58,Utilities,UPI,938.39,Success,false
+TXN-000413,2026-10-17 15:44:43,SaaS,UPI,11142.12,Success,false
+TXN-000414,2026-10-04 12:46:26,Gaming,Credit Card,1765.51,Pending,false
+TXN-000415,2026-01-12 19:55:23,Groceries,IMPS,2971.65,Failed,false
+TXN-000416,2025-04-16 19:33:56,Dining,Credit Card,1502.65,Success,false
+TXN-000417,2025-01-26 14:58:23,Groceries,Debit Card,5711.14,Success,false
+TXN-000418,2025-04-07 18:15:23,Travel,Credit Card,70209.83,Success,false
+TXN-000419,2025-09-25 09:57:16,SaaS,Debit Card,30756.35,Success,false
+TXN-000420,2026-03-21 19:13:54,Utilities,UPI,5309.98,Success,false
+TXN-000421,2026-11-03 19:49:43,Travel,UPI,18524.06,Success,false
+TXN-000422,2025-07-16 17:19:45,Electronics,NetBanking,94397.82,Success,true
+TXN-000423,2025-07-15 10:19:43,Dining,Credit Card,3706.07,Success,false
+TXN-000424,2026-10-17 20:35:41,Dining,Credit Card,5042.93,Success,false
+TXN-000425,2025-08-03 17:55:17,Travel,UPI,58553.82,Success,false
+TXN-000426,2026-08-18 10:03:51,Utilities,IMPS,16089.63,Success,false
+TXN-000427,2025-01-20 17:18:16,Gaming,IMPS,5110.22,Success,false
+TXN-000428,2026-09-26 09:46:45,SaaS,UPI,23706.80,Success,false
+TXN-000429,2026-01-30 11:10:53,Dining,Credit Card,6710.34,Success,false
+TXN-000430,2026-07-18 19:48:58,Dining,UPI,2624.28,Success,false
+TXN-000431,2026-08-02 20:26:50,Utilities,IMPS,6207.48,Success,false
+TXN-000432,2025-02-11 20:37:37,SaaS,NetBanking,18945.06,Success,false
+TXN-000433,2025-10-24 15:26:03,Groceries,IMPS,5801.17,Success,false
+TXN-000434,2026-11-25 21:29:09,Groceries,UPI,6451.64,Success,false
+TXN-000435,2025-05-18 11:03:00,Utilities,UPI,14076.21,Success,false
+TXN-000436,2026-09-02 19:05:08,Groceries,Credit Card,5068.79,Success,false
+TXN-000437,2025-01-30 15:46:23,Dining,NetBanking,3536.23,Pending,false
+TXN-000438,2025-01-04 17:15:14,Electronics,Debit Card,110107.65,Success,true
+TXN-000439,2025-05-10 07:02:19,Travel,NetBanking,12004.40,Success,false
+TXN-000440,2026-06-18 23:21:57,SaaS,Credit Card,16888.61,Success,false
+TXN-000441,2025-01-15 10:46:08,Utilities,UPI,3176.68,Success,false
+TXN-000442,2026-09-08 05:56:40,Groceries,UPI,3369.28,Success,false
+TXN-000443,2026-05-23 20:03:44,Dining,UPI,584.24,Pending,false
+TXN-000444,2025-06-09 18:40:00,SaaS,UPI,4392.37,Success,false
+TXN-000445,2025-04-17 13:57:06,Utilities,Credit Card,12009.07,Success,false
+TXN-000446,2026-04-19 10:16:53,Dining,Credit Card,2532.12,Success,false
+TXN-000447,2026-01-21 21:44:59,Groceries,Credit Card,4625.72,Success,false
+TXN-000448,2026-03-22 18:09:05,Travel,Debit Card,2268.40,Success,false
+TXN-000449,2025-12-21 23:18:16,Groceries,Credit Card,4753.00,Success,false
+TXN-000450,2026-09-15 18:27:47,Groceries,UPI,1284.12,Success,false
+TXN-000451,2026-05-18 09:22:57,Gaming,UPI,11139.51,Success,false
+TXN-000452,2025-05-23 08:25:29,Dining,UPI,7488.92,Success,false
+TXN-000453,2026-09-11 09:08:44,SaaS,Debit Card,27296.01,Success,false
+TXN-000454,2026-01-10 19:43:28,Electronics,UPI,122664.20,Success,false
+TXN-000455,2026-10-14 18:57:08,SaaS,Credit Card,11795.22,Success,false
+TXN-000456,2026-05-24 11:45:55,Dining,Debit Card,7564.78,Success,false
+TXN-000457,2026-06-05 20:33:33,Utilities,Debit Card,10485.52,Success,false
+TXN-000458,2026-05-31 18:24:09,Dining,IMPS,3781.29,Success,false
+TXN-000459,2025-05-02 15:30:54,Dining,Credit Card,8398.43,Success,false
+TXN-000460,2025-08-05 06:14:35,Groceries,Credit Card,4929.04,Success,false
+TXN-000461,2025-12-15 07:31:28,SaaS,UPI,7901.73,Success,false
+TXN-000462,2025-01-28 16:00:52,Electronics,UPI,108441.79,Success,false
+TXN-000463,2025-06-10 17:29:21,Dining,UPI,5330.63,Success,false
+TXN-000464,2026-04-27 17:45:42,Groceries,UPI,1588.84,Success,false
+TXN-000465,2025-10-03 20:51:18,SaaS,Credit Card,3568.36,Success,true
+TXN-000466,2026-10-01 18:46:26,SaaS,UPI,3848.26,Success,false
+TXN-000467,2025-12-21 20:12:45,Dining,UPI,1740.36,Failed,false
+TXN-000468,2025-04-06 19:28:29,Utilities,Credit Card,1075.38,Success,false
+TXN-000469,2025-02-07 16:27:53,Electronics,Credit Card,20820.27,Success,false
+TXN-000470,2025-05-15 18:08:06,Electronics,UPI,113585.19,Failed,false
+TXN-000471,2026-04-19 21:48:15,Dining,UPI,7524.03,Success,false
+TXN-000472,2025-11-17 17:56:47,Electronics,Credit Card,140765.55,Success,false
+TXN-000473,2026-03-06 17:12:13,Gaming,Credit Card,6892.34,Success,false
+TXN-000474,2026-05-20 22:11:32,Travel,Credit Card,30135.60,Success,false
+TXN-000475,2026-03-29 16:42:45,Dining,UPI,6090.13,Success,false
+TXN-000476,2026-09-20 02:06:01,Utilities,UPI,15184.66,Success,false
+TXN-000477,2025-08-11 18:09:53,Groceries,UPI,537.74,Success,false
+TXN-000478,2025-12-18 08:55:43,Utilities,Debit Card,3871.02,Success,false
+TXN-000479,2026-09-02 19:44:18,Gaming,Debit Card,9305.66,Success,false
+TXN-000480,2026-06-17 11:35:03,Groceries,UPI,2591.60,Success,false
+TXN-000481,2026-10-07 10:40:45,Travel,Debit Card,53203.07,Success,false
+TXN-000482,2026-07-18 22:18:28,SaaS,UPI,19033.73,Success,false
+TXN-000483,2025-10-20 05:17:35,Utilities,UPI,3568.83,Success,false
+TXN-000484,2025-05-01 05:59:20,Groceries,Credit Card,5526.81,Success,false
+TXN-000485,2026-09-06 16:22:04,Utilities,Debit Card,11350.26,Success,false
+TXN-000486,2026-01-28 09:34:34,Travel,UPI,19632.82,Success,false
+TXN-000487,2025-08-17 10:48:39,Travel,Credit Card,75228.65,Success,false
+TXN-000488,2026-06-04 12:15:57,Electronics,Credit Card,119699.29,Pending,true
+TXN-000489,2025-10-24 21:07:24,Electronics,UPI,36489.20,Success,false
+TXN-000490,2026-02-04 19:28:31,Utilities,UPI,688.53,Success,false
+TXN-000491,2025-05-11 22:49:34,Electronics,Credit Card,29125.53,Success,false
+TXN-000492,2026-06-17 13:06:13,Dining,Credit Card,1933.70,Success,false
+TXN-000493,2025-02-26 19:09:01,Utilities,UPI,17577.97,Success,false
+TXN-000494,2026-03-10 07:52:14,Travel,NetBanking,8534.25,Success,false
+TXN-000495,2025-10-30 18:34:00,SaaS,Credit Card,14709.91,Success,false
+TXN-000496,2025-02-26 12:32:06,Dining,UPI,6469.59,Success,false
+TXN-000497,2025-10-24 13:42:01,Utilities,Credit Card,11016.54,Success,false
+TXN-000498,2026-02-28 11:40:09,Dining,UPI,1314.69,Success,false
+TXN-000499,2025-01-09 16:35:09,Electronics,UPI,140029.93,Success,false
+TXN-000500,2025-08-25 10:47:57,Groceries,Debit Card,3950.86,Success,false
+TXN-000501,2025-05-23 10:53:16,Groceries,UPI,5903.57,Success,false
+TXN-000502,2026-03-03 14:35:04,Groceries,UPI,5233.85,Success,false
+TXN-000503,2025-09-14 12:42:41,Groceries,UPI,800.64,Success,false
+TXN-000504,2025-09-13 17:19:44,Travel,Credit Card,7049.98,Success,false
+TXN-000505,2025-01-04 11:50:14,Dining,Debit Card,3212.59,Success,false
+TXN-000506,2025-09-15 20:29:28,Dining,UPI,2481.98,Success,false
+TXN-000507,2026-10-16 11:52:08,Travel,IMPS,47430.10,Success,false
+TXN-000508,2026-11-24 02:32:40,Groceries,UPI,4816.00,Success,false
+TXN-000509,2026-03-05 11:57:34,Dining,Credit Card,3550.72,Success,false
+TXN-000510,2026-07-24 20:08:29,Utilities,Credit Card,6743.28,Success,false
+TXN-000511,2026-09-19 23:43:10,Groceries,Debit Card,2479.63,Success,false
+TXN-000512,2026-11-09 22:47:46,Groceries,Credit Card,1186.29,Success,false
+TXN-000513,2025-10-14 10:42:13,Travel,Credit Card,19537.04,Success,false
+TXN-000514,2025-01-31 22:20:06,Utilities,Debit Card,7138.65,Failed,false
+TXN-000515,2026-02-27 16:24:41,Dining,UPI,7082.66,Success,false
+TXN-000516,2025-06-23 15:22:52,Dining,IMPS,7653.25,Success,false
+TXN-000517,2025-04-18 14:14:04,Dining,Credit Card,4191.16,Success,false
+TXN-000518,2026-09-27 08:14:26,Travel,IMPS,13790.15,Success,false
+TXN-000519,2025-05-06 17:26:01,Utilities,UPI,8796.92,Success,false
+TXN-000520,2026-11-23 16:03:10,Groceries,UPI,3923.64,Success,false
+TXN-000521,2025-01-15 20:46:42,Groceries,IMPS,6236.07,Success,false
+TXN-000522,2026-01-10 09:53:26,Electronics,Credit Card,32581.16,Success,false
+TXN-000523,2025-07-25 09:43:21,Utilities,NetBanking,14813.04,Success,false
+TXN-000524,2025-01-13 10:55:58,Dining,Credit Card,752.77,Success,false
+TXN-000525,2026-04-23 17:56:50,SaaS,Credit Card,5210.33,Success,false
+TXN-000526,2026-02-23 20:57:49,Utilities,Debit Card,1904.12,Success,false
+TXN-000527,2025-11-30 10:51:30,SaaS,Debit Card,13750.97,Success,false
+TXN-000528,2026-06-26 16:27:08,SaaS,UPI,19054.60,Success,false
+TXN-000529,2026-02-27 13:12:00,Utilities,Debit Card,16404.02,Success,false
+TXN-000530,2026-05-24 10:51:20,Utilities,UPI,10509.27,Success,true
+TXN-000531,2026-02-21 13:23:39,Groceries,UPI,2872.77,Success,false
+TXN-000532,2026-01-10 09:35:35,Utilities,Credit Card,13650.75,Success,false
+TXN-000533,2025-04-18 20:42:07,Electronics,Debit Card,84392.94,Success,false
+TXN-000534,2025-11-08 19:51:35,SaaS,Credit Card,22528.01,Success,false
+TXN-000535,2026-09-17 07:09:30,Utilities,NetBanking,1173.94,Success,false
+TXN-000536,2025-01-30 18:59:25,SaaS,Credit Card,2517.60,Success,false
+TXN-000537,2026-09-30 09:31:28,Dining,UPI,6100.56,Success,false
+TXN-000538,2026-09-01 17:33:44,Gaming,UPI,11641.34,Success,false
+TXN-000539,2025-05-03 07:17:49,Groceries,UPI,407.91,Success,true
+TXN-000540,2026-07-01 07:05:35,Utilities,UPI,7446.75,Success,true
+TXN-000541,2025-08-03 10:12:29,Gaming,NetBanking,11446.03,Success,false
+TXN-000542,2025-02-26 15:21:07,Dining,IMPS,2352.41,Success,false
+TXN-000543,2026-06-24 14:24:36,Electronics,Credit Card,127222.22,Success,false
+TXN-000544,2026-11-28 16:01:30,Travel,UPI,29663.57,Success,false
+TXN-000545,2025-06-28 19:26:22,Groceries,Credit Card,4184.74,Pending,false
+TXN-000546,2026-06-08 19:21:04,Groceries,Credit Card,5439.36,Success,false
+TXN-000547,2025-05-22 22:43:59,Groceries,IMPS,2163.68,Success,false
+TXN-000548,2025-06-10 10:53:15,Dining,IMPS,1841.23,Success,false
+TXN-000549,2026-05-31 15:00:48,Travel,IMPS,66475.04,Success,false
+TXN-000550,2026-11-29 23:57:36,Electronics,IMPS,123189.52,Success,false
+TXN-000551,2025-06-22 19:08:03,Dining,Credit Card,8370.16,Failed,false
+TXN-000552,2026-10-31 18:11:29,SaaS,NetBanking,30099.05,Success,false
+TXN-000553,2025-06-13 13:06:20,Utilities,UPI,8416.25,Success,true
+TXN-000554,2026-04-22 12:11:31,Gaming,UPI,2419.88,Success,false
+TXN-000555,2025-12-17 09:08:36,SaaS,Debit Card,24193.92,Success,false
+TXN-000556,2026-10-28 13:09:51,Gaming,NetBanking,9037.83,Success,false
+TXN-000557,2026-11-25 20:33:34,Groceries,Debit Card,5271.82,Success,false
+TXN-000558,2025-11-06 08:10:03,Utilities,UPI,5575.61,Success,false
+TXN-000559,2025-07-21 12:35:35,Travel,NetBanking,71505.83,Success,false
+TXN-000560,2026-04-16 10:36:41,Travel,Credit Card,2862.20,Success,false
+TXN-000561,2026-01-14 19:28:56,Groceries,UPI,5111.55,Success,false
+TXN-000562,2026-05-13 19:21:26,Dining,Credit Card,4038.42,Failed,false
+TXN-000563,2025-06-27 11:41:18,Dining,Debit Card,7242.85,Success,false
+TXN-000564,2025-10-10 19:33:28,Dining,UPI,3470.19,Success,false
+TXN-000565,2026-08-01 18:05:13,Groceries,UPI,326.00,Success,false
+TXN-000566,2025-01-21 19:33:48,Groceries,NetBanking,583.17,Success,false
+TXN-000567,2025-10-30 11:15:47,Groceries,UPI,4086.41,Success,false
+TXN-000568,2026-05-31 12:58:20,Dining,IMPS,1272.23,Success,true
+TXN-000569,2025-04-15 22:44:34,Dining,UPI,7425.87,Failed,false
+TXN-000570,2026-02-11 17:34:19,Dining,IMPS,5430.32,Success,false
+TXN-000571,2025-11-17 11:19:00,Dining,UPI,2069.71,Success,false
+TXN-000572,2025-01-07 18:31:48,Gaming,Credit Card,10614.38,Success,false
+TXN-000573,2025-01-06 16:12:26,Groceries,IMPS,2900.35,Success,false
+TXN-000574,2026-10-06 13:16:05,SaaS,UPI,8370.98,Success,false
+TXN-000575,2026-06-16 11:41:47,Travel,Credit Card,65268.31,Success,false
+TXN-000576,2025-03-27 17:39:28,Travel,UPI,16954.45,Success,false
+TXN-000577,2026-02-20 03:06:18,Dining,UPI,1742.41,Success,false
+TXN-000578,2026-01-19 10:26:19,Utilities,Debit Card,13156.15,Success,false
+TXN-000579,2025-03-04 20:09:03,Dining,UPI,3270.02,Success,false
+TXN-000580,2025-07-14 19:53:00,SaaS,UPI,17610.09,Success,false
+TXN-000581,2026-07-27 23:12:29,Utilities,Debit Card,4669.08,Success,false
+TXN-000582,2025-08-31 21:10:40,Groceries,Debit Card,4389.17,Success,false
+TXN-000583,2025-08-21 10:56:03,Utilities,IMPS,10005.04,Success,false
+TXN-000584,2025-05-10 19:37:07,Groceries,UPI,893.71,Success,false
+TXN-000585,2026-06-19 16:23:49,Travel,UPI,82388.37,Success,false
+TXN-000586,2026-08-13 17:03:22,Groceries,Credit Card,757.66,Success,false
+TXN-000587,2026-03-10 19:48:22,Utilities,IMPS,14298.53,Success,false
+TXN-000588,2025-04-15 10:02:31,SaaS,Debit Card,6577.60,Success,false
+TXN-000589,2026-02-27 12:46:29,Dining,UPI,4695.55,Success,false
+TXN-000590,2025-05-01 14:52:16,Gaming,Credit Card,11439.39,Success,false
+TXN-000591,2026-11-17 02:54:23,SaaS,Debit Card,24941.19,Success,false
+TXN-000592,2025-10-28 09:43:31,Travel,Debit Card,61620.10,Success,false
+TXN-000593,2025-03-16 15:04:02,Groceries,IMPS,1969.38,Success,false
+TXN-000594,2025-03-18 05:41:53,Groceries,UPI,5700.47,Success,false
+TXN-000595,2025-06-21 17:04:00,Dining,NetBanking,5371.43,Success,false
+TXN-000596,2026-09-15 17:23:35,Groceries,Debit Card,3285.68,Success,false
+TXN-000597,2026-04-25 11:02:46,Electronics,UPI,119460.81,Success,false
+TXN-000598,2026-07-18 10:24:12,Travel,UPI,80357.77,Failed,false
+TXN-000599,2026-03-10 13:06:49,Utilities,Credit Card,10367.99,Failed,false
+TXN-000600,2025-05-10 19:35:25,Travel,Credit Card,39640.79,Success,false
+TXN-000601,2025-09-02 16:20:54,Utilities,UPI,9726.73,Success,false
+TXN-000602,2026-03-14 16:24:49,Utilities,Credit Card,7892.94,Success,false
+TXN-000603,2025-01-01 18:18:38,Utilities,UPI,6640.15,Success,false
+TXN-000604,2025-06-16 20:01:49,Groceries,IMPS,5806.85,Success,false
+TXN-000605,2026-03-20 09:02:29,Utilities,UPI,5148.24,Success,false
+TXN-000606,2026-09-22 11:36:25,Groceries,Credit Card,2499.96,Success,false
+TXN-000607,2026-01-15 20:44:44,Groceries,Credit Card,667.91,Success,false
+TXN-000608,2026-03-24 13:49:03,Electronics,NetBanking,86915.68,Success,false
+TXN-000609,2025-04-04 20:14:47,Travel,Credit Card,74926.61,Success,false
+TXN-000610,2025-08-25 15:20:34,Dining,Credit Card,275.13,Success,false
+TXN-000611,2025-11-02 22:48:38,Travel,Credit Card,59673.01,Success,false
+TXN-000612,2025-09-19 07:36:47,Groceries,UPI,2909.83,Success,false
+TXN-000613,2025-04-12 19:30:35,SaaS,UPI,3179.07,Success,false
+TXN-000614,2026-02-12 10:04:17,SaaS,Debit Card,18496.49,Success,false
+TXN-000615,2025-11-25 12:12:20,Travel,UPI,78642.77,Success,false
+TXN-000616,2026-10-01 23:28:39,Utilities,UPI,13911.84,Success,false
+TXN-000617,2026-08-12 18:05:07,Groceries,Debit Card,5350.85,Success,false
+TXN-000618,2025-08-12 02:44:51,Travel,UPI,53240.00,Success,false
+TXN-000619,2025-06-08 16:48:16,SaaS,Credit Card,1215.59,Success,false
+TXN-000620,2025-10-20 16:42:33,Dining,UPI,8435.95,Success,false
+TXN-000621,2025-02-11 14:00:04,Groceries,UPI,1974.97,Success,false
+TXN-000622,2025-01-15 11:56:41,Travel,UPI,72604.55,Success,false
+TXN-000623,2026-01-12 20:34:05,Electronics,UPI,74475.54,Success,false
+TXN-000624,2025-07-12 21:19:21,Dining,Credit Card,3990.45,Failed,false
+TXN-000625,2025-08-23 10:32:17,Utilities,IMPS,576.11,Success,false
+TXN-000626,2025-01-23 22:17:14,Dining,UPI,7490.59,Success,false
+TXN-000627,2026-06-11 17:40:43,Electronics,UPI,95769.71,Success,false
+TXN-000628,2025-09-13 14:08:13,Travel,Credit Card,14000.38,Pending,false
+TXN-000629,2026-06-19 18:33:58,Dining,UPI,5871.28,Success,false
+TXN-000630,2025-05-03 11:35:34,Electronics,NetBanking,141523.99,Success,false
+TXN-000631,2026-08-18 11:26:26,Groceries,UPI,2187.22,Success,false
+TXN-000632,2025-04-29 19:06:08,Utilities,UPI,14835.15,Success,false
+TXN-000633,2025-06-29 16:14:43,Utilities,UPI,11112.67,Success,false
+TXN-000634,2025-12-31 18:23:11,Groceries,IMPS,5108.50,Success,false
+TXN-000635,2026-08-17 22:59:17,Dining,NetBanking,1324.11,Success,false
+TXN-000636,2025-05-18 21:28:55,Travel,Credit Card,57458.22,Success,false
+TXN-000637,2026-08-26 05:47:52,Utilities,UPI,15635.25,Success,false
+TXN-000638,2026-02-12 17:45:50,Travel,UPI,52444.11,Success,false
+TXN-000639,2025-07-10 15:25:47,Groceries,UPI,3067.61,Success,false
+TXN-000640,2025-12-08 13:19:49,SaaS,IMPS,24602.30,Failed,false
+TXN-000641,2026-02-06 21:29:53,Dining,Credit Card,3694.89,Success,false
+TXN-000642,2026-11-26 18:08:25,Groceries,UPI,3344.16,Success,false
+TXN-000643,2025-06-06 20:05:16,SaaS,UPI,6133.85,Success,false
+TXN-000644,2025-03-12 08:28:40,Dining,UPI,6099.43,Success,false
+TXN-000645,2025-05-05 13:24:02,Dining,Debit Card,3375.61,Success,false
+TXN-000646,2026-11-06 09:49:45,Electronics,UPI,82648.04,Success,false
+TXN-000647,2025-05-21 08:08:12,Travel,UPI,62387.55,Failed,false
+TXN-000648,2026-09-20 00:56:31,Utilities,UPI,466.69,Success,false
+TXN-000649,2026-04-12 01:56:35,Dining,UPI,4137.92,Success,false
+TXN-000650,2025-02-12 17:02:09,Dining,IMPS,7003.41,Success,false
+TXN-000651,2025-02-08 08:11:10,Utilities,Debit Card,15124.76,Success,false
+TXN-000652,2025-05-18 22:47:37,Dining,UPI,5933.39,Success,false
+TXN-000653,2026-09-30 07:27:53,Groceries,Credit Card,5037.00,Success,false
+TXN-000654,2026-02-14 13:13:44,Travel,UPI,12474.94,Success,false
+TXN-000655,2025-03-10 15:44:38,Groceries,NetBanking,3791.04,Pending,false
+TXN-000656,2026-02-13 16:39:22,Electronics,NetBanking,42711.38,Success,false
+TXN-000657,2026-09-20 09:39:14,Dining,Debit Card,4310.02,Success,false
+TXN-000658,2025-04-02 18:13:51,Electronics,Credit Card,1726.86,Success,false
+TXN-000659,2025-06-14 01:12:44,SaaS,UPI,1932.05,Success,false
+TXN-000660,2025-01-05 08:21:21,Utilities,UPI,5712.96,Success,false
+TXN-000661,2026-10-10 12:43:30,Dining,NetBanking,8168.14,Success,false
+TXN-000662,2026-11-24 20:57:21,Utilities,Credit Card,11710.33,Success,false
+TXN-000663,2026-03-15 18:20:35,Gaming,Credit Card,11604.52,Success,false
+TXN-000664,2025-10-02 07:09:17,Groceries,IMPS,4512.32,Success,false
+TXN-000665,2026-04-16 13:38:07,Travel,IMPS,32645.18,Success,false
+TXN-000666,2025-11-18 07:56:15,Utilities,UPI,12768.47,Success,false
+TXN-000667,2025-10-18 19:49:12,Gaming,NetBanking,3851.90,Success,false
+TXN-000668,2025-05-28 12:30:46,SaaS,IMPS,1284.47,Success,false
+TXN-000669,2026-02-05 18:08:13,Travel,Debit Card,28630.92,Success,false
+TXN-000670,2025-02-04 18:38:55,SaaS,UPI,22980.55,Success,true
+TXN-000671,2025-08-31 03:48:19,Dining,Credit Card,563.88,Success,false
+TXN-000672,2026-08-24 14:07:17,Groceries,UPI,1447.51,Success,false
+TXN-000673,2025-06-10 16:35:20,Travel,UPI,2478.51,Success,false
+TXN-000674,2025-08-30 17:21:34,Electronics,UPI,116874.41,Success,false
+TXN-000675,2025-02-11 07:25:11,Groceries,Debit Card,3155.05,Success,false
+TXN-000676,2025-10-04 11:52:12,Electronics,Debit Card,91829.04,Success,false
+TXN-000677,2025-12-28 16:05:52,Utilities,IMPS,9719.36,Pending,false
+TXN-000678,2026-08-19 14:14:14,Utilities,UPI,1976.42,Success,false
+TXN-000679,2026-06-01 12:55:56,Electronics,UPI,38530.57,Success,false
+TXN-000680,2026-10-19 09:49:22,Dining,Credit Card,723.84,Success,false
+TXN-000681,2025-09-11 16:04:50,Groceries,UPI,830.53,Success,false
+TXN-000682,2025-05-04 22:24:04,Dining,UPI,5093.26,Success,false
+TXN-000683,2026-09-04 12:44:15,Gaming,UPI,7427.62,Success,false
+TXN-000684,2025-03-30 16:29:20,Utilities,Credit Card,13373.77,Success,false
+TXN-000685,2025-03-26 18:38:49,Gaming,IMPS,2283.73,Failed,false
+TXN-000686,2025-04-18 21:57:48,Travel,Credit Card,55250.09,Success,false
+TXN-000687,2025-10-30 17:28:12,Groceries,UPI,1107.30,Success,false
+TXN-000688,2025-12-04 18:58:22,Gaming,NetBanking,3816.02,Success,false
+TXN-000689,2026-10-25 11:23:57,Dining,Credit Card,5267.60,Success,false
+TXN-000690,2026-10-31 11:01:15,Groceries,UPI,4625.20,Success,false
+TXN-000691,2025-12-05 16:42:11,Dining,Credit Card,5381.78,Success,false
+TXN-000692,2025-04-30 11:55:42,Groceries,UPI,2610.64,Failed,false
+TXN-000693,2026-05-27 14:08:05,Groceries,UPI,4277.82,Success,false
+TXN-000694,2025-11-27 17:29:32,Gaming,UPI,10765.75,Success,false
+TXN-000695,2025-01-06 16:54:46,Gaming,UPI,4869.85,Success,false
+TXN-000696,2025-01-30 16:45:23,Dining,UPI,3598.17,Success,false
+TXN-000697,2026-10-30 23:49:17,Dining,Credit Card,5924.94,Success,false
+TXN-000698,2026-07-31 17:42:04,Groceries,Debit Card,5804.27,Success,false
+TXN-000699,2026-02-20 19:30:29,Dining,Credit Card,5002.51,Success,false
+TXN-000700,2026-09-12 11:10:02,Dining,Debit Card,6285.34,Success,false
+TXN-000701,2026-05-04 14:10:36,Dining,UPI,2709.87,Success,false
+TXN-000702,2025-03-06 08:04:54,Electronics,Debit Card,117576.54,Success,false
+TXN-000703,2026-07-30 08:11:58,Travel,Credit Card,52803.85,Success,false
+TXN-000704,2026-06-29 10:11:51,Groceries,Credit Card,3002.85,Success,false
+TXN-000705,2026-10-01 09:31:48,Groceries,NetBanking,6399.33,Pending,false
+TXN-000706,2025-06-13 16:53:22,Utilities,UPI,4473.57,Success,false
+TXN-000707,2026-01-05 11:47:48,Travel,NetBanking,69876.70,Success,false
+TXN-000708,2026-02-17 20:00:18,Travel,NetBanking,58478.13,Success,false
+TXN-000709,2025-02-01 08:34:40,SaaS,UPI,21872.22,Failed,false
+TXN-000710,2025-07-29 11:06:16,Gaming,Credit Card,7669.63,Success,false
+TXN-000711,2026-04-03 19:33:21,SaaS,Debit Card,24854.03,Success,false
+TXN-000712,2025-02-22 01:06:33,Electronics,UPI,46454.22,Success,true
+TXN-000713,2025-01-19 17:03:38,SaaS,Credit Card,7410.83,Success,false
+TXN-000714,2025-04-04 07:38:08,Gaming,UPI,11886.01,Success,false
+TXN-000715,2025-03-28 18:16:18,Utilities,Credit Card,11750.33,Success,false
+TXN-000716,2025-11-28 18:42:49,Electronics,Debit Card,93165.00,Failed,false
+TXN-000717,2025-10-29 12:03:16,Travel,NetBanking,66625.28,Success,false
+TXN-000718,2026-04-20 13:41:31,Travel,UPI,38120.17,Success,false
+TXN-000719,2025-12-09 18:06:02,Dining,UPI,3768.03,Success,false
+TXN-000720,2025-04-26 17:00:59,Dining,UPI,2264.96,Success,false
+TXN-000721,2025-01-03 15:49:31,SaaS,Credit Card,5274.79,Success,false
+TXN-000722,2025-06-25 00:44:52,SaaS,Debit Card,23424.40,Success,false
+TXN-000723,2025-08-24 13:40:41,Groceries,UPI,3563.12,Pending,false
+TXN-000724,2026-08-19 11:12:11,Dining,Credit Card,8174.90,Success,false
+TXN-000725,2025-03-24 17:22:31,Electronics,UPI,96315.34,Success,false
+TXN-000726,2026-07-14 23:15:31,Dining,UPI,6297.90,Success,false
+TXN-000727,2026-09-23 14:01:02,Utilities,UPI,11670.49,Success,false
+TXN-000728,2026-05-23 18:29:43,Travel,IMPS,61620.80,Success,false
+TXN-000729,2026-07-26 09:41:01,Dining,Credit Card,6345.55,Success,false
+TXN-000730,2025-05-14 17:57:19,Electronics,IMPS,8072.54,Success,false
+TXN-000731,2026-09-27 08:31:38,Groceries,Debit Card,4042.95,Success,false
+TXN-000732,2026-07-28 18:20:07,Travel,NetBanking,68613.21,Success,false
+TXN-000733,2026-08-17 06:11:21,Dining,UPI,1322.58,Success,false
+TXN-000734,2025-05-09 14:59:37,Travel,UPI,64682.70,Success,false
+TXN-000735,2025-01-13 20:05:00,Groceries,UPI,5535.36,Success,false
+TXN-000736,2026-06-23 19:49:30,Electronics,Debit Card,102917.37,Success,false
+TXN-000737,2025-05-16 17:02:38,Groceries,UPI,4223.70,Success,false
+TXN-000738,2025-09-28 13:35:15,Dining,UPI,8086.48,Success,false
+TXN-000739,2026-02-24 15:29:49,Electronics,Credit Card,141669.58,Success,false
+TXN-000740,2026-10-18 22:30:31,Groceries,UPI,515.40,Success,false
+TXN-000741,2025-12-04 10:39:51,Utilities,IMPS,1015.30,Success,false
+TXN-000742,2025-05-03 19:31:32,SaaS,UPI,3788.37,Success,false
+TXN-000743,2025-06-04 19:57:20,Electronics,UPI,105021.34,Success,false
+TXN-000744,2025-06-05 12:14:04,Groceries,Credit Card,1619.58,Success,false
+TXN-000745,2025-12-20 09:23:08,Dining,UPI,7588.87,Success,false
+TXN-000746,2025-01-25 18:03:17,Groceries,UPI,2446.29,Success,false
+TXN-000747,2026-11-20 11:10:50,Gaming,Debit Card,5785.84,Success,false
+TXN-000748,2025-06-28 07:54:33,Electronics,Credit Card,131450.46,Success,false
+TXN-000749,2026-07-22 14:55:15,Electronics,UPI,86391.86,Success,false
+TXN-000750,2026-03-22 21:26:02,SaaS,UPI,7505.03,Failed,false
+TXN-000751,2026-01-08 19:44:52,Dining,UPI,6574.81,Success,false
+TXN-000752,2025-11-12 22:08:22,Dining,UPI,871.32,Success,false
+TXN-000753,2026-07-01 14:36:47,Dining,Credit Card,934.87,Success,false
+TXN-000754,2025-05-24 19:23:40,Electronics,Credit Card,68049.65,Success,false
+TXN-000755,2025-09-16 15:18:27,Dining,Debit Card,7338.38,Success,false
+TXN-000756,2026-06-16 07:56:21,Utilities,Debit Card,11121.90,Success,false
+TXN-000757,2025-03-28 13:29:39,Groceries,UPI,6154.44,Success,false
+TXN-000758,2026-08-24 10:21:15,SaaS,Credit Card,20917.09,Success,false
+TXN-000759,2026-06-30 10:47:48,Dining,UPI,6315.00,Success,false
+TXN-000760,2025-02-19 12:28:31,Travel,Credit Card,23604.59,Success,false
+TXN-000761,2026-11-30 11:39:23,Gaming,Debit Card,5929.50,Success,false
+TXN-000762,2026-11-24 20:05:05,Electronics,UPI,117562.21,Failed,false
+TXN-000763,2025-03-29 18:31:09,Groceries,IMPS,6236.18,Success,false
+TXN-000764,2026-02-25 21:30:22,Dining,UPI,5398.94,Success,false
+TXN-000765,2026-09-15 10:33:41,Utilities,UPI,631.31,Success,true
+TXN-000766,2026-06-02 18:53:35,Dining,UPI,5635.93,Success,false
+TXN-000767,2025-07-21 10:23:18,Travel,Debit Card,12257.77,Success,false
+TXN-000768,2025-05-05 18:18:11,Groceries,NetBanking,2411.72,Success,false
+TXN-000769,2025-07-04 08:20:36,Gaming,UPI,8691.15,Success,false
+TXN-000770,2025-09-04 22:09:23,Travel,UPI,16660.81,Success,false
+TXN-000771,2026-01-23 19:29:59,Electronics,UPI,78077.76,Success,true
+TXN-000772,2026-07-02 11:57:18,Groceries,NetBanking,4847.29,Pending,false
+TXN-000773,2026-07-20 21:28:21,Utilities,Debit Card,17894.67,Success,false
+TXN-000774,2025-08-28 03:39:53,Utilities,UPI,16228.10,Success,false
+TXN-000775,2026-02-13 10:59:49,Travel,UPI,28549.51,Success,false
+TXN-000776,2025-03-09 22:25:12,Groceries,Credit Card,3582.77,Success,false
+TXN-000777,2025-11-05 09:54:27,Dining,UPI,4436.14,Success,false
+TXN-000778,2026-11-11 16:13:46,SaaS,IMPS,9465.77,Success,false
+TXN-000779,2026-07-20 22:27:46,Utilities,IMPS,7627.07,Success,false
+TXN-000780,2026-01-04 23:33:21,Groceries,UPI,3890.98,Success,false
+TXN-000781,2025-08-01 13:35:29,Electronics,Debit Card,110002.37,Success,false
+TXN-000782,2026-03-07 15:52:52,Utilities,UPI,2680.45,Success,false
+TXN-000783,2026-09-07 00:16:19,Dining,NetBanking,4290.92,Success,false
+TXN-000784,2025-11-21 09:58:44,Gaming,Credit Card,5958.98,Success,false
+TXN-000785,2026-04-11 19:37:30,Groceries,Credit Card,5013.02,Success,false
+TXN-000786,2025-04-03 12:46:36,Gaming,UPI,7886.78,Success,false
+TXN-000787,2026-06-23 08:10:03,Travel,UPI,49942.65,Success,false
+TXN-000788,2026-02-16 17:04:32,SaaS,UPI,29231.21,Success,false
+TXN-000789,2025-09-08 20:52:54,Dining,Debit Card,6542.22,Success,false
+TXN-000790,2026-03-27 12:09:00,Travel,UPI,58640.18,Success,false
+TXN-000791,2025-05-07 08:09:32,Travel,UPI,66464.10,Success,false
+TXN-000792,2026-02-13 20:45:35,Groceries,Debit Card,5849.40,Success,false
+TXN-000793,2025-04-12 21:30:22,Gaming,UPI,5274.51,Failed,false
+TXN-000794,2026-08-17 22:11:45,SaaS,UPI,26236.54,Success,false
+TXN-000795,2026-06-19 10:08:13,Utilities,UPI,2355.09,Success,false
+TXN-000796,2026-08-25 15:27:02,Groceries,UPI,4545.97,Success,false
+TXN-000797,2025-07-16 05:19:42,Groceries,UPI,4349.87,Success,false
+TXN-000798,2025-06-05 09:22:01,Groceries,UPI,962.38,Success,false
+TXN-000799,2025-05-05 20:49:46,Gaming,Credit Card,11778.82,Failed,false
+TXN-000800,2026-02-15 10:12:18,Dining,UPI,748.56,Success,false
+TXN-000801,2026-01-27 20:30:23,Utilities,Debit Card,326.84,Success,false
+TXN-000802,2025-10-22 13:32:14,Groceries,UPI,4436.68,Success,false
+TXN-000803,2026-01-21 19:45:18,Utilities,Credit Card,5828.47,Success,false
+TXN-000804,2026-04-12 18:43:53,Groceries,UPI,2253.69,Success,false
+TXN-000805,2025-02-24 21:51:30,Dining,NetBanking,2597.70,Success,false
+TXN-000806,2025-11-04 14:42:43,SaaS,UPI,901.77,Success,false
+TXN-000807,2026-11-25 22:04:23,Groceries,NetBanking,2711.95,Success,false
+TXN-000808,2026-10-13 13:31:17,Travel,Debit Card,51057.72,Pending,false
+TXN-000809,2025-11-07 12:42:38,Utilities,NetBanking,10787.29,Success,false
+TXN-000810,2025-04-05 10:31:14,Electronics,Credit Card,74887.98,Success,false
+TXN-000811,2026-06-11 04:11:24,Groceries,Credit Card,809.49,Success,false
+TXN-000812,2026-05-29 19:49:31,Travel,Debit Card,26570.67,Success,false
+TXN-000813,2025-09-24 19:34:34,Groceries,UPI,4364.43,Success,false
+TXN-000814,2025-12-16 11:24:28,Utilities,UPI,17835.13,Success,false
+TXN-000815,2026-07-03 09:27:08,Groceries,UPI,3698.13,Success,false
+TXN-000816,2026-03-07 18:36:30,SaaS,Credit Card,24566.11,Success,false
+TXN-000817,2025-10-21 17:22:49,Gaming,NetBanking,6382.40,Success,false
+TXN-000818,2025-09-28 19:37:01,Travel,Debit Card,3558.72,Success,false
+TXN-000819,2025-11-16 12:42:15,Dining,UPI,3346.37,Success,false
+TXN-000820,2025-08-25 08:10:01,Dining,Credit Card,5109.86,Failed,false
+TXN-000821,2025-11-24 11:44:30,Groceries,Credit Card,4337.09,Success,false
+TXN-000822,2026-09-20 15:44:43,Electronics,UPI,55705.34,Success,false
+TXN-000823,2025-08-21 12:27:12,Dining,Credit Card,6931.32,Success,false
+TXN-000824,2025-08-12 11:19:36,Gaming,UPI,9860.44,Success,false
+TXN-000825,2025-03-15 16:17:04,Travel,Credit Card,63454.02,Success,false
+TXN-000826,2026-10-02 11:51:19,Dining,UPI,3733.52,Success,false
+TXN-000827,2025-12-19 18:35:11,Dining,IMPS,1844.64,Success,false
+TXN-000828,2026-05-29 22:47:29,Dining,UPI,4474.98,Success,false
+TXN-000829,2026-03-16 18:03:33,Dining,UPI,6910.33,Success,false
+TXN-000830,2026-10-18 14:20:55,Dining,IMPS,2179.91,Success,false
+TXN-000831,2026-05-17 09:43:38,Groceries,UPI,1466.49,Success,false
+TXN-000832,2025-08-30 14:35:27,Travel,UPI,13766.84,Success,false
+TXN-000833,2026-09-06 19:42:35,Electronics,UPI,30485.64,Success,true
+TXN-000834,2026-10-30 21:20:38,Gaming,UPI,12050.92,Success,true
+TXN-000835,2026-11-19 07:53:46,Groceries,IMPS,6216.16,Success,false
+TXN-000836,2026-05-31 20:49:59,Travel,Credit Card,49047.57,Success,false
+TXN-000837,2025-09-01 12:37:47,Dining,UPI,930.87,Success,false
+TXN-000838,2025-05-17 10:17:28,Utilities,UPI,4437.90,Success,false
+TXN-000839,2025-03-29 11:27:30,Gaming,Debit Card,792.53,Success,false
+TXN-000840,2026-07-10 12:19:01,Electronics,Credit Card,127698.71,Failed,false
+TXN-000841,2025-02-12 18:50:42,Electronics,UPI,6495.15,Success,false
+TXN-000842,2026-09-23 18:34:55,Dining,UPI,2753.11,Failed,false
+TXN-000843,2025-07-18 11:59:52,SaaS,Debit Card,746.79,Failed,false
+TXN-000844,2025-09-04 20:49:41,Travel,UPI,73219.12,Success,false
+TXN-000845,2026-01-01 18:59:53,Groceries,UPI,5655.93,Success,false
+TXN-000846,2025-07-22 15:22:26,SaaS,Credit Card,29434.12,Success,false
+TXN-000847,2025-02-10 17:11:40,Gaming,UPI,9248.28,Success,true
+TXN-000848,2026-03-24 07:10:15,Dining,Credit Card,205.59,Success,false
+TXN-000849,2026-06-17 13:20:28,Electronics,Credit Card,120694.17,Success,false
+TXN-000850,2026-09-14 11:05:26,Utilities,UPI,4877.07,Success,false
+TXN-000851,2025-01-17 22:59:35,SaaS,Credit Card,12384.96,Success,false
+TXN-000852,2026-06-29 20:03:25,Dining,Credit Card,7724.95,Pending,false
+TXN-000853,2026-03-17 08:45:33,Dining,UPI,1421.77,Failed,false
+TXN-000854,2026-07-09 10:55:52,Electronics,Debit Card,66607.08,Success,false
+TXN-000855,2026-04-12 10:52:18,Travel,Debit Card,42611.29,Success,false
+TXN-000856,2025-07-23 10:28:58,Groceries,UPI,1319.94,Success,true
+TXN-000857,2026-11-08 12:44:25,Dining,Debit Card,5565.00,Success,false
+TXN-000858,2025-03-16 16:03:21,Utilities,NetBanking,12825.04,Success,false
+TXN-000859,2026-09-16 17:47:51,Dining,UPI,3127.79,Success,false
+TXN-000860,2025-10-16 08:57:35,Travel,UPI,53127.33,Success,false
+TXN-000861,2025-12-30 08:20:45,Groceries,Credit Card,1253.56,Success,false
+TXN-000862,2026-11-09 22:17:47,Groceries,UPI,918.44,Success,false
+TXN-000863,2025-07-24 15:27:57,SaaS,UPI,28937.87,Success,false
+TXN-000864,2026-05-26 17:28:03,Utilities,UPI,8970.13,Failed,false
+TXN-000865,2025-12-29 14:57:59,Groceries,Credit Card,1337.45,Success,false
+TXN-000866,2025-03-29 20:55:09,SaaS,UPI,31647.77,Success,false
+TXN-000867,2026-01-31 20:36:57,Groceries,Credit Card,5666.85,Success,false
+TXN-000868,2025-05-21 13:04:15,Groceries,Debit Card,6487.39,Success,false
+TXN-000869,2026-06-13 08:23:37,Utilities,NetBanking,16000.78,Success,false
+TXN-000870,2026-07-04 17:29:40,Groceries,NetBanking,2224.76,Success,false
+TXN-000871,2025-12-18 12:46:46,Dining,IMPS,228.30,Pending,false
+TXN-000872,2025-08-08 12:03:47,Utilities,UPI,2545.43,Success,false
+TXN-000873,2026-08-22 20:05:01,Electronics,IMPS,56229.60,Success,false
+TXN-000874,2026-05-24 09:19:31,Groceries,IMPS,5106.39,Success,false
+TXN-000875,2025-10-06 17:53:23,Utilities,Credit Card,16610.17,Success,false
+TXN-000876,2025-11-25 07:27:51,Dining,UPI,7546.64,Success,false
+TXN-000877,2025-12-27 18:41:43,Groceries,Debit Card,4165.94,Success,false
+TXN-000878,2025-12-30 14:58:51,Electronics,Credit Card,77164.50,Success,false
+TXN-000879,2026-02-11 14:36:03,Groceries,Credit Card,987.63,Success,false
+TXN-000880,2025-12-27 17:36:52,Electronics,UPI,75174.98,Success,false
+TXN-000881,2026-05-29 14:50:11,Travel,IMPS,8052.29,Success,false
+TXN-000882,2026-07-17 14:42:28,Groceries,Credit Card,2810.71,Success,false
+TXN-000883,2025-05-24 07:38:16,Travel,IMPS,82211.10,Success,false
+TXN-000884,2025-05-14 17:29:44,Groceries,UPI,3557.26,Success,false
+TXN-000885,2026-09-24 22:23:44,Utilities,Debit Card,13460.38,Success,false
+TXN-000886,2025-01-11 09:52:01,Utilities,Debit Card,7261.20,Success,false
+TXN-000887,2025-07-07 14:40:54,Groceries,Debit Card,349.47,Success,false
+TXN-000888,2025-01-17 08:57:09,Groceries,Debit Card,2081.80,Success,false
+TXN-000889,2025-07-08 10:36:53,SaaS,IMPS,15778.46,Success,false
+TXN-000890,2025-11-19 20:47:37,Groceries,Credit Card,229.77,Success,false
+TXN-000891,2026-04-05 18:59:43,Dining,IMPS,2599.24,Success,false
+TXN-000892,2026-03-24 11:04:17,Gaming,IMPS,2974.86,Success,true
+TXN-000893,2025-09-27 14:27:01,SaaS,UPI,15409.62,Success,false
+TXN-000894,2026-04-02 21:21:58,Utilities,Credit Card,8579.02,Success,false
+TXN-000895,2026-07-07 13:26:53,Gaming,NetBanking,8245.94,Success,false
+TXN-000896,2025-05-06 17:18:44,Utilities,Debit Card,6644.54,Success,false
+TXN-000897,2025-03-20 19:31:19,Utilities,UPI,2541.46,Success,false
+TXN-000898,2026-06-10 09:52:55,Dining,IMPS,8493.85,Success,false
+TXN-000899,2025-04-04 16:31:16,Groceries,NetBanking,582.37,Success,false
+TXN-000900,2026-11-28 09:44:55,Utilities,Credit Card,13906.39,Success,false
+TXN-000901,2025-12-22 22:48:07,Utilities,NetBanking,12788.69,Failed,false
+TXN-000902,2026-03-13 05:06:10,Utilities,Credit Card,11071.39,Success,false
+TXN-000903,2025-12-09 19:31:46,Gaming,IMPS,11396.13,Success,false
+TXN-000904,2025-06-06 14:26:49,Groceries,Debit Card,2478.82,Success,false
+TXN-000905,2025-03-08 11:45:48,Travel,UPI,69006.37,Success,false
+TXN-000906,2026-09-04 10:51:27,Dining,UPI,2222.15,Success,false
+TXN-000907,2025-10-08 22:28:09,SaaS,Debit Card,14950.18,Success,false
+TXN-000908,2025-11-08 23:10:27,Utilities,UPI,9432.94,Success,false
+TXN-000909,2025-02-14 22:45:51,Utilities,Credit Card,11968.13,Success,false
+TXN-000910,2026-03-07 20:46:47,Dining,UPI,2640.43,Success,false
+TXN-000911,2025-04-25 18:28:41,Travel,UPI,70502.90,Success,false
+TXN-000912,2026-11-21 19:41:25,Dining,Debit Card,6739.00,Success,false
+TXN-000913,2026-07-13 18:08:33,Electronics,NetBanking,13594.31,Success,false
+TXN-000914,2026-08-12 17:01:01,Travel,IMPS,8978.28,Success,false
+TXN-000915,2025-11-25 23:07:46,Dining,UPI,2332.30,Success,false
+TXN-000916,2026-05-21 21:28:19,SaaS,Credit Card,20249.80,Success,false
+TXN-000917,2026-03-28 16:57:40,Groceries,Credit Card,2322.36,Success,false
+TXN-000918,2026-09-26 18:43:08,Gaming,Debit Card,2998.82,Success,false
+TXN-000919,2026-10-02 19:29:06,Dining,UPI,2240.31,Success,false
+TXN-000920,2025-04-12 14:28:04,SaaS,UPI,13479.08,Success,false
+TXN-000921,2025-07-24 16:40:27,Dining,NetBanking,5074.15,Success,false
+TXN-000922,2025-05-07 09:08:31,Utilities,Debit Card,17073.81,Success,false
+TXN-000923,2025-06-15 14:02:47,Groceries,UPI,4632.60,Success,false
+TXN-000924,2025-03-27 08:36:18,Dining,UPI,7848.52,Success,false
+TXN-000925,2026-01-13 04:09:09,Groceries,Debit Card,2527.67,Pending,false
+TXN-000926,2025-05-23 20:31:00,SaaS,UPI,30009.79,Success,false
+TXN-000927,2026-03-16 14:21:50,Travel,UPI,74141.74,Success,false
+TXN-000928,2026-05-10 14:28:42,Gaming,UPI,10437.51,Success,false
+TXN-000929,2025-11-15 13:57:25,Gaming,UPI,4132.01,Success,false
+TXN-000930,2025-03-10 20:45:01,Groceries,Credit Card,4417.21,Success,false
+TXN-000931,2026-03-11 07:39:34,Utilities,Credit Card,12806.33,Success,false
+TXN-000932,2026-11-28 02:42:59,Groceries,Credit Card,3783.94,Success,false
+TXN-000933,2026-10-14 21:28:05,Electronics,IMPS,40957.12,Success,false
+TXN-000934,2025-01-19 12:11:26,Dining,UPI,3522.96,Success,false
+TXN-000935,2026-02-25 09:09:11,Dining,UPI,3358.33,Success,false
+TXN-000936,2026-04-23 22:11:01,Groceries,Debit Card,2118.94,Success,false
+TXN-000937,2025-07-20 12:52:57,Travel,UPI,9474.77,Success,false
+TXN-000938,2026-08-08 15:07:17,Groceries,UPI,4933.49,Success,false
+TXN-000939,2025-07-01 21:01:17,Dining,Credit Card,3566.88,Success,false
+TXN-000940,2025-04-08 11:26:28,Dining,UPI,1024.56,Success,false
+TXN-000941,2025-05-11 19:34:27,Dining,NetBanking,1872.76,Pending,false
+TXN-000942,2026-04-28 11:10:00,Dining,UPI,527.71,Success,false
+TXN-000943,2025-09-30 20:13:37,Electronics,IMPS,40718.97,Success,false
+TXN-000944,2025-03-11 13:07:53,Travel,UPI,14726.69,Success,false
+TXN-000945,2026-09-15 11:43:21,Dining,Credit Card,2505.09,Success,false
+TXN-000946,2025-09-07 12:29:38,Electronics,UPI,103062.71,Success,false
+TXN-000947,2025-01-04 21:43:11,Electronics,UPI,20689.64,Failed,false
+TXN-000948,2026-09-04 20:41:04,Electronics,Credit Card,102423.50,Success,false
+TXN-000949,2026-09-24 12:38:22,Electronics,UPI,118604.12,Success,false
+TXN-000950,2025-10-15 21:28:00,Gaming,UPI,10167.00,Pending,false
+TXN-000951,2025-03-11 19:40:19,Groceries,IMPS,1956.77,Failed,false
+TXN-000952,2026-01-18 21:45:38,Travel,UPI,83333.98,Pending,false
+TXN-000953,2026-03-19 15:10:35,Groceries,UPI,5369.50,Success,false
+TXN-000954,2026-04-02 08:04:08,Utilities,UPI,12181.12,Success,false
+TXN-000955,2025-05-30 20:01:44,Dining,Debit Card,2076.67,Success,false
+TXN-000956,2025-11-28 17:41:03,Dining,IMPS,5843.26,Success,true
+TXN-000957,2026-02-07 14:23:33,Travel,Debit Card,71955.82,Success,false
+TXN-000958,2025-12-15 11:25:12,Electronics,UPI,33722.67,Success,false
+TXN-000959,2026-06-20 13:04:58,Electronics,UPI,117401.06,Pending,false
+TXN-000960,2026-01-08 14:01:37,Groceries,Debit Card,2144.29,Success,false
+TXN-000961,2025-09-22 20:52:21,Electronics,Credit Card,122112.84,Success,false
+TXN-000962,2025-03-16 17:37:07,Travel,UPI,7309.93,Success,false
+TXN-000963,2025-02-20 19:03:58,Groceries,IMPS,390.73,Success,false
+TXN-000964,2025-02-13 16:18:54,Groceries,UPI,4039.87,Success,false
+TXN-000965,2026-05-28 17:29:24,Groceries,Credit Card,4932.41,Success,false
+TXN-000966,2026-06-09 19:29:33,SaaS,UPI,20036.26,Success,false
+TXN-000967,2026-09-06 20:57:36,Groceries,UPI,829.00,Success,false
+TXN-000968,2025-05-25 10:51:02,Dining,UPI,3136.85,Success,false
+TXN-000969,2025-08-30 16:34:49,Travel,UPI,37724.07,Failed,false
+TXN-000970,2026-02-07 16:43:09,Dining,UPI,5199.70,Success,false
+TXN-000971,2025-06-01 22:40:58,Dining,UPI,7128.66,Success,false
+TXN-000972,2025-12-30 17:21:54,Groceries,Credit Card,1376.73,Success,false
+TXN-000973,2025-12-19 20:58:02,Electronics,Credit Card,89910.80,Success,false
+TXN-000974,2025-06-15 10:47:49,Electronics,NetBanking,93163.07,Success,false
+TXN-000975,2025-01-06 12:04:22,Travel,UPI,63218.82,Success,false
+TXN-000976,2026-08-18 12:01:12,Groceries,UPI,2016.44,Success,false
+TXN-000977,2026-03-07 10:12:01,Groceries,UPI,5775.62,Success,false
+TXN-000978,2026-05-24 19:07:21,Travel,NetBanking,9679.74,Success,false
+TXN-000979,2026-02-14 22:39:56,Travel,UPI,21324.56,Success,false
+TXN-000980,2025-05-28 09:24:44,Utilities,UPI,2353.26,Success,false
+TXN-000981,2026-04-24 16:54:34,Dining,UPI,8308.49,Success,false
+TXN-000982,2025-04-09 20:37:56,Groceries,Credit Card,1742.12,Success,false
+TXN-000983,2025-05-11 15:48:56,Utilities,Credit Card,14177.81,Success,false
+TXN-000984,2025-10-18 15:30:45,Dining,NetBanking,4328.25,Success,false
+TXN-000985,2026-05-20 05:14:57,Dining,UPI,5015.47,Success,false
+TXN-000986,2026-03-20 09:53:23,Gaming,UPI,5008.56,Success,false
+TXN-000987,2025-06-28 16:29:32,Groceries,Credit Card,4930.26,Success,false
+TXN-000988,2025-09-04 11:01:11,SaaS,UPI,15227.32,Success,false
+TXN-000989,2026-01-25 15:41:05,Travel,Debit Card,7559.45,Success,false
+TXN-000990,2025-06-05 12:43:21,Electronics,UPI,15621.71,Success,false
+TXN-000991,2026-04-15 23:54:48,Utilities,Debit Card,13890.57,Success,false
+TXN-000992,2025-09-27 19:25:25,Dining,IMPS,2352.65,Success,false
+TXN-000993,2025-04-26 20:14:14,Utilities,Debit Card,461.06,Success,false
+TXN-000994,2025-12-31 18:29:21,Groceries,Debit Card,1657.13,Success,false
+TXN-000995,2025-06-12 14:54:35,Travel,UPI,16941.54,Success,false
+TXN-000996,2026-01-24 19:53:22,Groceries,UPI,5702.10,Success,false
+TXN-000997,2026-02-22 11:37:01,SaaS,Credit Card,22101.21,Success,false
+TXN-000998,2026-03-18 17:38:58,Groceries,Credit Card,1059.33,Pending,false
+TXN-000999,2026-02-20 13:30:06,Gaming,UPI,12254.11,Success,false
+TXN-001000,2026-06-09 16:02:52,Electronics,Debit Card,93196.97,Success,false
+TXN-001001,2025-08-09 10:18:42,Dining,Credit Card,1733.28,Success,false
+TXN-001002,2025-11-16 13:07:08,SaaS,Credit Card,12111.92,Success,false
+TXN-001003,2025-04-11 20:19:27,Dining,IMPS,752.11,Failed,false
+TXN-001004,2025-06-07 15:43:29,Utilities,UPI,3068.37,Success,false
+TXN-001005,2026-09-20 10:21:58,Groceries,Credit Card,1081.81,Success,false
+TXN-001006,2026-05-17 20:29:22,Dining,Debit Card,4029.63,Success,false
+TXN-001007,2025-05-17 13:11:57,Utilities,Credit Card,5529.71,Success,false
+TXN-001008,2025-03-16 13:02:15,SaaS,IMPS,12616.33,Success,false
+TXN-001009,2025-02-21 18:46:57,Groceries,UPI,5757.75,Success,false
+TXN-001010,2025-03-01 19:32:49,Dining,Debit Card,8436.68,Success,false
+TXN-001011,2025-01-21 07:44:43,SaaS,Debit Card,5691.60,Success,false
+TXN-001012,2025-01-09 10:45:58,SaaS,UPI,23997.41,Success,false
+TXN-001013,2026-05-26 10:28:08,Utilities,Credit Card,8490.36,Success,false
+TXN-001014,2025-05-18 11:34:47,Travel,UPI,14722.52,Success,false
+TXN-001015,2025-10-06 09:45:02,Groceries,IMPS,5005.88,Success,false
+TXN-001016,2026-02-11 17:45:42,Dining,IMPS,3857.92,Success,false
+TXN-001017,2026-08-23 13:12:59,SaaS,UPI,10211.52,Success,true
+TXN-001018,2025-01-12 12:12:43,Electronics,Credit Card,30197.95,Success,true
+TXN-001019,2025-05-11 18:02:26,Travel,Credit Card,75135.57,Success,false
+TXN-001020,2026-02-25 13:27:07,Gaming,UPI,4100.55,Success,false
+TXN-001021,2025-01-10 13:29:14,Groceries,UPI,2223.68,Success,false
+TXN-001022,2025-06-19 13:49:38,Gaming,Credit Card,8158.97,Success,false
+TXN-001023,2026-03-19 09:06:38,Electronics,UPI,103748.21,Success,false
+TXN-001024,2025-04-14 12:40:48,Dining,IMPS,3412.86,Failed,false
+TXN-001025,2026-04-18 21:28:24,Travel,Credit Card,72560.24,Success,false
+TXN-001026,2025-01-17 17:57:07,Utilities,UPI,9185.71,Success,true
+TXN-001027,2025-10-18 15:12:09,Utilities,UPI,13691.11,Success,false
+TXN-001028,2025-12-11 18:21:08,Dining,UPI,2160.69,Success,false
+TXN-001029,2026-05-19 19:48:01,Dining,UPI,6507.31,Success,false
+TXN-001030,2026-06-01 23:51:43,Utilities,Debit Card,6333.43,Success,false
+TXN-001031,2026-05-05 00:55:31,Travel,UPI,74332.74,Success,false
+TXN-001032,2025-03-13 09:35:53,Groceries,Debit Card,4189.20,Success,false
+TXN-001033,2025-05-08 18:15:27,Groceries,UPI,3386.92,Success,false
+TXN-001034,2025-07-31 20:30:05,Travel,NetBanking,25112.57,Success,false
+TXN-001035,2026-04-19 18:48:09,Travel,IMPS,32852.73,Success,false
+TXN-001036,2026-08-13 21:19:38,Utilities,Credit Card,601.65,Success,false
+TXN-001037,2025-08-08 12:38:30,Dining,UPI,1641.82,Success,false
+TXN-001038,2025-01-10 20:46:46,Groceries,UPI,3145.71,Success,false
+TXN-001039,2025-10-26 15:41:37,SaaS,UPI,13597.75,Success,false
+TXN-001040,2025-05-07 09:27:16,Electronics,Debit Card,143919.80,Success,false
+TXN-001041,2025-10-13 18:41:24,Utilities,NetBanking,6437.27,Success,false
+TXN-001042,2026-05-06 18:01:44,Utilities,Credit Card,4551.76,Success,false
+TXN-001043,2025-07-12 17:42:53,Groceries,UPI,4006.35,Failed,false
+TXN-001044,2026-07-03 16:57:05,Groceries,Credit Card,763.37,Success,false
+TXN-001045,2025-08-23 15:34:42,Groceries,IMPS,2853.01,Success,false
+TXN-001046,2026-11-07 07:40:36,Dining,Debit Card,6286.33,Success,false
+TXN-001047,2025-11-06 18:00:10,Travel,IMPS,13159.39,Success,false
+TXN-001048,2026-05-24 11:27:10,Groceries,UPI,621.40,Success,false
+TXN-001049,2025-03-27 14:52:13,Groceries,UPI,1028.98,Success,false
+TXN-001050,2026-11-09 13:40:58,Groceries,Credit Card,1334.85,Success,false
+TXN-001051,2025-08-03 07:01:37,Gaming,UPI,2159.13,Success,false
+TXN-001052,2025-01-06 17:50:02,Dining,UPI,6507.64,Success,false
+TXN-001053,2026-08-15 11:31:30,Dining,Debit Card,240.42,Success,false
+TXN-001054,2025-09-02 19:23:42,Dining,UPI,2980.10,Success,false
+TXN-001055,2025-01-03 14:44:25,Dining,Debit Card,8294.54,Success,false
+TXN-001056,2025-08-06 22:48:52,Electronics,UPI,21426.84,Success,false
+TXN-001057,2026-05-28 09:40:52,SaaS,UPI,22114.51,Success,false
+TXN-001058,2026-06-11 14:38:31,Dining,UPI,7446.97,Pending,false
+TXN-001059,2026-01-05 23:54:44,Dining,IMPS,856.99,Success,false
+TXN-001060,2026-02-08 20:50:54,Utilities,Debit Card,5466.07,Success,false
+TXN-001061,2026-03-03 23:29:10,Groceries,IMPS,3326.89,Success,false
+TXN-001062,2025-05-13 19:42:44,Electronics,UPI,70691.19,Success,false
+TXN-001063,2025-10-25 19:14:46,SaaS,UPI,23046.32,Success,false
+TXN-001064,2026-02-20 17:31:05,Dining,Debit Card,7647.29,Success,false
+TXN-001065,2025-02-20 17:24:58,Travel,Debit Card,19954.96,Success,false
+TXN-001066,2026-10-27 14:14:14,Utilities,UPI,7024.30,Success,false
+TXN-001067,2025-05-27 19:07:36,Travel,UPI,10533.86,Success,false
+TXN-001068,2025-02-18 16:12:54,Gaming,UPI,11930.40,Success,true
+TXN-001069,2025-04-09 15:38:37,SaaS,UPI,24795.12,Success,false
+TXN-001070,2025-08-19 20:31:43,SaaS,UPI,17455.77,Success,false
+TXN-001071,2026-07-01 05:20:19,Dining,Credit Card,1393.64,Success,false
+TXN-001072,2026-05-06 20:31:18,Utilities,Debit Card,5103.78,Success,false
+TXN-001073,2025-06-13 20:59:51,SaaS,UPI,31405.98,Success,false
+TXN-001074,2026-07-19 13:52:42,Utilities,NetBanking,16636.05,Success,false
+TXN-001075,2026-01-03 23:48:25,Groceries,UPI,316.30,Success,false
+TXN-001076,2026-10-28 16:06:08,Dining,UPI,2534.89,Success,false
+TXN-001077,2025-08-25 14:10:36,Utilities,UPI,15618.93,Success,false
+TXN-001078,2026-08-05 10:41:00,Utilities,UPI,5416.70,Success,false
+TXN-001079,2025-10-20 22:27:43,Gaming,IMPS,1363.26,Success,false
+TXN-001080,2025-02-10 08:32:41,Electronics,UPI,15282.85,Pending,false
+TXN-001081,2025-04-03 10:31:19,SaaS,Debit Card,5179.05,Success,false
+TXN-001082,2026-09-10 18:05:49,Electronics,Credit Card,95176.36,Success,false
+TXN-001083,2025-01-10 08:05:07,Gaming,Credit Card,4837.43,Success,false
+TXN-001084,2026-03-21 15:44:47,Utilities,UPI,9298.04,Success,false
+TXN-001085,2025-08-20 16:06:20,Dining,UPI,3374.55,Pending,false
+TXN-001086,2025-01-16 13:52:34,Electronics,Debit Card,115614.76,Success,false
+TXN-001087,2026-09-29 19:07:48,Dining,Debit Card,711.91,Success,false
+TXN-001088,2025-05-20 00:28:51,Electronics,UPI,130305.93,Success,false
+TXN-001089,2025-07-19 20:02:05,Groceries,NetBanking,3814.51,Success,false
+TXN-001090,2026-05-27 00:19:02,Dining,NetBanking,3204.82,Success,false
+TXN-001091,2026-03-25 15:20:33,Dining,NetBanking,6692.91,Success,false
+TXN-001092,2026-05-30 20:15:02,Electronics,UPI,88485.70,Success,false
+TXN-001093,2025-06-17 16:17:08,Travel,Debit Card,70974.21,Failed,false
+TXN-001094,2025-05-07 13:05:16,SaaS,Debit Card,17819.78,Success,false
+TXN-001095,2025-07-29 23:44:41,Electronics,UPI,22055.51,Success,false
+TXN-001096,2025-11-22 20:20:50,SaaS,UPI,21205.18,Success,false
+TXN-001097,2025-03-27 18:26:04,Groceries,UPI,3994.80,Success,false
+TXN-001098,2026-09-12 10:00:06,Groceries,UPI,5926.43,Success,false
+TXN-001099,2025-05-17 15:56:19,Electronics,Credit Card,55833.74,Success,false
+TXN-001100,2025-08-08 16:38:06,Gaming,IMPS,1283.80,Success,false
+TXN-001101,2026-07-30 18:50:34,Groceries,Credit Card,6161.95,Success,false
+TXN-001102,2026-06-18 15:09:42,Electronics,UPI,59280.46,Success,false
+TXN-001103,2025-10-15 18:15:43,SaaS,Credit Card,23665.54,Success,false
+TXN-001104,2026-01-26 11:27:33,Utilities,NetBanking,3500.11,Pending,false
+TXN-001105,2025-08-26 13:20:54,Electronics,UPI,118312.34,Success,false
+TXN-001106,2025-02-14 07:18:35,Groceries,NetBanking,4793.30,Failed,false
+TXN-001107,2026-07-22 08:31:32,Gaming,Debit Card,231.62,Failed,false
+TXN-001108,2025-05-28 21:47:00,Utilities,Debit Card,9700.27,Success,true
+TXN-001109,2026-10-02 23:33:43,Utilities,Credit Card,13556.61,Success,false
+TXN-001110,2026-02-11 21:11:04,Dining,UPI,8205.87,Success,false
+TXN-001111,2025-05-13 12:07:21,Groceries,NetBanking,2412.80,Success,false
+TXN-001112,2025-08-21 15:16:13,Travel,UPI,46378.22,Success,false
+TXN-001113,2026-05-15 15:57:02,Dining,NetBanking,3454.93,Failed,false
+TXN-001114,2025-12-24 12:22:06,Electronics,UPI,123238.48,Success,true
+TXN-001115,2026-01-18 10:33:32,Electronics,IMPS,28213.63,Success,false
+TXN-001116,2025-07-14 10:25:23,SaaS,UPI,29262.85,Success,false
+TXN-001117,2025-12-07 17:28:10,SaaS,UPI,6237.92,Success,false
+TXN-001118,2025-03-27 09:02:08,Utilities,UPI,353.13,Success,false
+TXN-001119,2026-01-08 22:17:07,Utilities,UPI,16242.71,Success,false
+TXN-001120,2026-08-17 19:25:32,Dining,Debit Card,6834.50,Success,false
+TXN-001121,2026-09-08 03:09:22,Utilities,Credit Card,14905.10,Success,false
+TXN-001122,2026-04-09 18:27:30,Utilities,UPI,4447.96,Success,false
+TXN-001123,2026-02-02 09:17:49,Dining,UPI,6510.69,Success,false
+TXN-001124,2026-01-04 18:51:06,Travel,Debit Card,59940.09,Success,false
+TXN-001125,2026-05-08 09:07:08,Dining,UPI,1687.49,Pending,false
+TXN-001126,2025-06-05 07:03:24,Travel,UPI,17304.47,Success,true
+TXN-001127,2026-01-08 06:27:41,Travel,UPI,54271.38,Success,false
+TXN-001128,2025-07-11 11:03:11,Groceries,UPI,2477.80,Failed,false
+TXN-001129,2026-04-17 08:11:16,Groceries,NetBanking,4886.85,Success,false
+TXN-001130,2026-03-05 19:08:21,SaaS,UPI,10086.54,Success,true
+TXN-001131,2025-07-05 17:13:37,Gaming,UPI,9312.10,Success,false
+TXN-001132,2026-04-01 22:56:41,Electronics,IMPS,20224.66,Success,false
+TXN-001133,2026-04-26 12:46:30,Groceries,NetBanking,2997.27,Success,false
+TXN-001134,2026-03-04 18:57:56,Groceries,Debit Card,4735.26,Success,false
+TXN-001135,2026-05-05 18:58:27,Gaming,UPI,7047.85,Success,false
+TXN-001136,2026-04-11 11:08:18,SaaS,UPI,29836.90,Success,true
+TXN-001137,2025-11-05 15:34:55,Dining,Credit Card,6789.33,Success,false
+TXN-001138,2025-10-31 13:17:13,Groceries,UPI,2946.55,Success,false
+TXN-001139,2026-09-07 15:32:45,Groceries,Debit Card,1556.54,Success,false
+TXN-001140,2025-04-03 09:02:34,Travel,UPI,72637.41,Success,false
+TXN-001141,2025-07-30 20:03:41,Groceries,NetBanking,1116.24,Success,false
+TXN-001142,2026-05-07 17:23:20,Electronics,UPI,31631.04,Success,false
+TXN-001143,2026-04-20 11:03:40,Utilities,IMPS,9999.63,Success,false
+TXN-001144,2025-01-13 16:55:49,Gaming,NetBanking,2818.29,Pending,false
+TXN-001145,2025-07-19 20:40:38,Dining,Credit Card,6192.05,Success,false
+TXN-001146,2026-09-20 20:25:09,Gaming,UPI,2835.14,Success,false
+TXN-001147,2026-01-21 09:11:52,Utilities,IMPS,7951.79,Success,false
+TXN-001148,2025-01-17 11:56:11,Groceries,IMPS,3280.08,Success,false
+TXN-001149,2025-12-20 21:25:06,Utilities,Debit Card,3584.30,Success,false
+TXN-001150,2025-10-26 03:52:00,Groceries,Debit Card,4922.81,Success,false
+TXN-001151,2025-04-21 21:38:00,Dining,Debit Card,543.92,Success,false
+TXN-001152,2026-10-25 18:12:08,Groceries,Credit Card,5183.30,Success,false
+TXN-001153,2025-05-01 10:34:44,Dining,UPI,3876.79,Success,false
+TXN-001154,2025-03-21 15:53:26,Dining,UPI,356.45,Success,false
+TXN-001155,2026-05-25 11:58:56,Electronics,Debit Card,4944.12,Success,false
+TXN-001156,2025-03-27 10:18:22,Utilities,UPI,12938.61,Success,false
+TXN-001157,2025-02-03 17:11:27,Travel,Credit Card,31409.36,Failed,false
+TXN-001158,2025-08-23 17:18:22,Dining,IMPS,5832.89,Success,false
+TXN-001159,2026-07-07 19:50:00,Travel,IMPS,43037.22,Success,false
+TXN-001160,2025-12-13 18:50:30,Electronics,IMPS,113112.01,Success,false
+TXN-001161,2025-09-08 23:11:49,Groceries,UPI,2881.50,Success,false
+TXN-001162,2026-09-09 17:08:51,Travel,NetBanking,36717.13,Success,false
+TXN-001163,2026-01-18 15:52:14,Electronics,UPI,56487.08,Success,false
+TXN-001164,2026-08-05 10:05:15,Dining,UPI,3689.72,Success,false
+TXN-001165,2025-04-14 21:03:58,Groceries,UPI,5555.76,Success,false
+TXN-001166,2025-04-22 20:35:59,Gaming,NetBanking,10847.85,Success,false
+TXN-001167,2026-06-25 18:24:46,Travel,UPI,70571.47,Success,false
+TXN-001168,2025-02-27 14:38:55,Electronics,UPI,54836.69,Success,false
+TXN-001169,2026-10-08 19:09:48,Groceries,UPI,1072.87,Success,true
+TXN-001170,2025-11-16 18:28:50,Utilities,Credit Card,13528.90,Success,false
+TXN-001171,2026-04-15 19:32:10,Groceries,UPI,883.21,Success,false
+TXN-001172,2026-10-07 11:36:32,Gaming,UPI,8530.48,Success,false
+TXN-001173,2025-10-21 22:08:47,Travel,UPI,79255.53,Success,false
+TXN-001174,2026-03-11 17:04:52,Dining,Debit Card,2001.30,Success,false
+TXN-001175,2025-02-12 19:41:27,Dining,UPI,5610.46,Success,false
+TXN-001176,2025-01-22 10:10:34,Groceries,UPI,671.75,Success,false
+TXN-001177,2025-06-06 17:02:15,Groceries,UPI,249.37,Success,false
+TXN-001178,2025-02-05 06:05:19,Electronics,UPI,82548.34,Success,false
+TXN-001179,2026-08-07 13:22:08,Travel,Debit Card,24865.30,Success,false
+TXN-001180,2026-09-20 19:01:37,Groceries,Debit Card,2754.05,Success,false
+TXN-001181,2026-06-15 14:56:40,Dining,UPI,7408.52,Success,false
+TXN-001182,2026-08-21 18:32:33,Utilities,NetBanking,15948.14,Success,false
+TXN-001183,2025-04-12 12:23:39,Dining,IMPS,4533.75,Success,false
+TXN-001184,2025-06-12 23:38:04,SaaS,NetBanking,28556.31,Success,false
+TXN-001185,2026-08-19 20:35:55,Dining,NetBanking,8453.45,Success,true
+TXN-001186,2025-08-18 09:17:36,Utilities,UPI,1797.23,Success,false
+TXN-001187,2026-01-03 22:48:56,Groceries,UPI,1312.46,Success,false
+TXN-001188,2025-10-10 20:25:26,Electronics,IMPS,136365.53,Pending,false
+TXN-001189,2025-09-01 12:43:26,Electronics,Credit Card,20009.24,Success,false
+TXN-001190,2026-05-16 06:50:15,Travel,Debit Card,74569.96,Success,false
+TXN-001191,2026-03-19 13:04:14,Dining,UPI,1465.96,Success,false
+TXN-001192,2026-09-28 14:05:11,Dining,Debit Card,957.95,Success,false
+TXN-001193,2025-09-13 07:21:38,Electronics,Credit Card,133877.42,Success,false
+TXN-001194,2025-05-01 22:09:40,Utilities,UPI,8702.90,Success,false
+TXN-001195,2026-09-21 12:27:30,Dining,UPI,8398.59,Success,false
+TXN-001196,2025-07-15 17:05:09,Groceries,UPI,325.00,Success,false
+TXN-001197,2026-02-12 10:57:16,SaaS,UPI,9896.91,Success,false
+TXN-001198,2025-08-19 09:22:26,Groceries,Credit Card,5836.13,Success,false
+TXN-001199,2026-06-23 16:52:00,Dining,Credit Card,6701.69,Pending,false
+TXN-001200,2025-04-23 12:52:46,Electronics,Debit Card,29993.36,Success,false
+TXN-001201,2025-04-25 15:20:07,Utilities,Debit Card,5868.15,Success,false
+TXN-001202,2026-10-09 20:40:28,Utilities,Credit Card,4914.75,Success,false
+TXN-001203,2026-06-25 16:10:38,Dining,UPI,483.56,Success,false
+TXN-001204,2025-01-12 12:23:01,Travel,UPI,81009.18,Pending,false
+TXN-001205,2025-12-21 13:22:22,Travel,IMPS,69836.52,Success,false
+TXN-001206,2025-12-23 14:11:35,SaaS,Credit Card,31183.18,Success,false
+TXN-001207,2025-12-06 17:44:39,Dining,NetBanking,3354.61,Success,false
+TXN-001208,2025-03-11 17:39:59,Electronics,UPI,15738.80,Success,false
+TXN-001209,2025-12-11 15:51:02,Dining,Credit Card,6434.37,Failed,false
+TXN-001210,2025-03-30 10:30:07,Gaming,UPI,2726.41,Success,false
+TXN-001211,2026-09-02 18:00:23,Utilities,Debit Card,8485.06,Success,false
+TXN-001212,2026-09-10 21:43:15,Dining,UPI,2406.51,Success,false
+TXN-001213,2026-10-16 19:52:47,Electronics,Credit Card,6188.81,Success,false
+TXN-001214,2025-10-31 09:41:25,Travel,IMPS,81577.66,Pending,false
+TXN-001215,2026-07-20 09:57:20,Gaming,Credit Card,7264.96,Success,false
+TXN-001216,2026-05-06 16:25:53,SaaS,Debit Card,3635.80,Success,false
+TXN-001217,2025-03-14 07:27:00,Electronics,Credit Card,121657.99,Success,false
+TXN-001218,2025-03-03 16:01:47,Dining,Debit Card,411.45,Success,false
+TXN-001219,2026-05-22 21:19:12,Electronics,Credit Card,92545.46,Success,false
+TXN-001220,2026-05-28 06:05:59,Travel,UPI,66566.43,Success,false
+TXN-001221,2026-04-08 08:09:18,Groceries,UPI,6403.92,Success,false
+TXN-001222,2025-06-11 13:31:50,Groceries,UPI,669.05,Success,false
+TXN-001223,2025-10-19 21:40:58,Groceries,UPI,6242.25,Success,false
+TXN-001224,2026-05-06 17:02:07,Groceries,NetBanking,2068.13,Success,false
+TXN-001225,2025-05-04 15:16:59,Electronics,UPI,70941.23,Success,false
+TXN-001226,2025-06-18 20:07:57,Dining,UPI,4639.14,Success,false
+TXN-001227,2025-07-27 11:12:05,Travel,UPI,19615.98,Success,false
+TXN-001228,2026-02-03 22:59:12,Dining,UPI,2628.75,Success,false
+TXN-001229,2025-03-21 16:49:37,Groceries,UPI,5526.95,Success,false
+TXN-001230,2025-11-26 16:17:52,Utilities,UPI,17179.28,Success,false
+TXN-001231,2026-11-29 17:04:28,Groceries,UPI,2600.85,Success,false
+TXN-001232,2026-10-05 20:33:22,Groceries,UPI,3411.78,Success,false
+TXN-001233,2025-07-10 07:42:23,Groceries,UPI,5293.14,Success,false
+TXN-001234,2025-09-13 10:36:50,Utilities,UPI,2420.89,Success,true
+TXN-001235,2025-06-18 08:17:45,Travel,Credit Card,6750.50,Success,false
+TXN-001236,2025-11-24 18:27:20,Electronics,IMPS,124897.46,Success,false
+TXN-001237,2025-08-02 13:07:28,Groceries,UPI,493.85,Success,false
+TXN-001238,2026-05-15 19:36:00,Travel,NetBanking,33283.46,Success,false
+TXN-001239,2026-02-14 05:41:01,Travel,UPI,71729.67,Success,false
+TXN-001240,2026-08-09 12:05:35,Groceries,Debit Card,5251.88,Success,false
+TXN-001241,2026-01-19 20:58:07,Dining,IMPS,571.65,Success,false
+TXN-001242,2025-04-18 08:20:55,Electronics,Debit Card,16243.71,Success,false
+TXN-001243,2025-10-14 19:34:00,SaaS,NetBanking,5860.20,Success,false
+TXN-001244,2025-08-25 07:21:44,Gaming,Credit Card,3319.39,Success,false
+TXN-001245,2025-12-24 08:20:55,Gaming,UPI,3446.18,Success,false
+TXN-001246,2026-06-04 08:33:15,Dining,Credit Card,7253.28,Success,false
+TXN-001247,2025-06-25 07:49:18,Utilities,Debit Card,17580.20,Success,false
+TXN-001248,2026-10-27 10:04:04,Travel,NetBanking,71218.43,Success,false
+TXN-001249,2025-05-26 15:21:13,Groceries,IMPS,262.97,Success,false
+TXN-001250,2026-07-05 14:09:54,Utilities,Credit Card,9372.21,Success,false
+TXN-001251,2026-11-06 17:12:49,Electronics,UPI,32895.62,Success,false
+TXN-001252,2026-03-25 17:09:29,Groceries,IMPS,2853.95,Success,false
+TXN-001253,2025-01-23 14:33:28,Utilities,UPI,4519.98,Success,false
+TXN-001254,2025-11-05 15:32:21,Groceries,UPI,3657.92,Success,false
+TXN-001255,2025-11-25 09:12:25,Travel,UPI,9396.70,Success,false
+TXN-001256,2025-02-08 17:07:14,Travel,UPI,52104.15,Success,false
+TXN-001257,2025-08-02 10:39:44,Electronics,Debit Card,84045.58,Success,false
+TXN-001258,2025-07-28 15:10:50,SaaS,UPI,3690.19,Success,false
+TXN-001259,2025-05-24 15:44:39,Dining,Credit Card,6052.70,Success,true
+TXN-001260,2025-02-23 09:21:57,Travel,UPI,77178.76,Success,false
+TXN-001261,2025-07-24 20:10:43,Electronics,Debit Card,97075.50,Success,true
+TXN-001262,2026-11-10 10:07:02,Groceries,IMPS,2405.55,Success,true
+TXN-001263,2025-05-10 19:49:06,Dining,UPI,8420.24,Success,false
+TXN-001264,2026-02-28 10:31:16,Gaming,UPI,4261.73,Success,false
+TXN-001265,2026-08-25 17:55:57,Groceries,IMPS,2408.60,Success,false
+TXN-001266,2025-04-25 22:54:14,Dining,Credit Card,2425.88,Success,false
+TXN-001267,2025-12-01 12:47:05,Groceries,UPI,3326.30,Success,false
+TXN-001268,2026-06-12 16:58:28,Electronics,NetBanking,93158.29,Pending,false
+TXN-001269,2025-09-15 13:26:17,Gaming,UPI,2268.58,Failed,false
+TXN-001270,2025-12-03 19:36:50,Groceries,Debit Card,3466.89,Success,false
+TXN-001271,2025-12-29 18:33:18,Travel,Credit Card,82441.58,Success,false
+TXN-001272,2025-01-13 14:13:18,Utilities,IMPS,5639.71,Success,false
+TXN-001273,2026-10-10 00:16:08,Groceries,UPI,3266.48,Success,false
+TXN-001274,2025-05-01 22:45:17,Travel,UPI,73185.08,Success,false
+TXN-001275,2025-01-25 14:22:15,Utilities,IMPS,7918.90,Failed,false
+TXN-001276,2025-07-22 21:38:19,Dining,UPI,3695.73,Pending,false
+TXN-001277,2026-08-20 10:08:26,SaaS,Credit Card,28091.75,Success,false
+TXN-001278,2026-02-28 09:50:56,Travel,IMPS,8373.11,Success,false
+TXN-001279,2026-06-17 18:29:22,Groceries,UPI,3507.93,Success,false
+TXN-001280,2026-08-19 13:48:08,SaaS,Credit Card,13422.56,Success,false
+TXN-001281,2026-02-26 21:56:18,Travel,UPI,21533.71,Success,false
+TXN-001282,2026-08-16 20:29:53,Gaming,UPI,1660.73,Success,false
+TXN-001283,2025-03-17 20:36:30,Groceries,Debit Card,5424.93,Success,false
+TXN-001284,2026-07-11 06:13:33,Gaming,UPI,1605.01,Success,false
+TXN-001285,2026-10-24 09:40:19,Utilities,Debit Card,9041.66,Success,false
+TXN-001286,2025-02-22 00:38:56,Electronics,UPI,117106.02,Success,false
+TXN-001287,2025-12-11 13:59:07,Groceries,UPI,1471.14,Success,false
+TXN-001288,2025-07-22 20:43:28,Dining,IMPS,1711.25,Success,false
+TXN-001289,2026-09-28 19:15:10,Dining,Credit Card,3777.18,Success,false
+TXN-001290,2025-03-19 22:31:23,Utilities,Credit Card,3806.23,Success,false
+TXN-001291,2025-11-26 09:18:29,SaaS,UPI,22475.76,Success,false
+TXN-001292,2026-05-26 17:02:58,SaaS,IMPS,18786.53,Success,false
+TXN-001293,2025-05-03 12:54:55,Electronics,Credit Card,68644.67,Success,false
+TXN-001294,2026-05-25 09:41:46,Travel,Credit Card,60381.62,Success,false
+TXN-001295,2026-05-27 11:25:04,SaaS,NetBanking,27547.77,Success,false
+TXN-001296,2026-03-24 18:32:49,Dining,Credit Card,3312.67,Success,false
+TXN-001297,2026-03-30 17:25:04,Travel,UPI,59673.02,Success,false
+TXN-001298,2026-06-12 14:48:14,Gaming,NetBanking,2072.99,Success,false
+TXN-001299,2025-05-16 18:24:48,Gaming,NetBanking,9184.56,Success,false
+TXN-001300,2026-08-06 07:48:23,Electronics,Credit Card,10386.47,Success,false
+TXN-001301,2025-10-21 08:40:36,Gaming,Credit Card,11551.95,Success,false
+TXN-001302,2026-07-31 09:52:33,Groceries,IMPS,3283.77,Success,false
+TXN-001303,2025-06-08 05:08:57,Groceries,UPI,3858.92,Success,false
+TXN-001304,2026-06-15 18:58:46,Utilities,Credit Card,10337.24,Success,false
+TXN-001305,2025-10-01 12:57:35,Dining,IMPS,7105.59,Success,false
+TXN-001306,2026-03-19 07:50:33,Gaming,UPI,5541.53,Success,false
+TXN-001307,2025-06-24 20:18:59,Groceries,IMPS,1637.22,Success,false
+TXN-001308,2025-08-12 07:36:15,SaaS,IMPS,11773.37,Success,false
+TXN-001309,2026-06-26 21:37:30,Electronics,NetBanking,73256.75,Success,false
+TXN-001310,2025-06-05 12:48:03,Electronics,UPI,95238.79,Success,false
+TXN-001311,2026-11-14 06:31:04,Dining,IMPS,6285.82,Failed,false
+TXN-001312,2025-09-26 22:26:38,Dining,Debit Card,5255.21,Success,false
+TXN-001313,2026-07-16 05:02:31,Electronics,Credit Card,128858.92,Success,false
+TXN-001314,2025-06-26 03:03:01,Utilities,Debit Card,7909.40,Success,false
+TXN-001315,2026-07-28 02:30:03,Gaming,UPI,6723.44,Success,false
+TXN-001316,2025-03-31 14:57:39,SaaS,NetBanking,4444.10,Success,false
+TXN-001317,2025-06-30 07:00:14,SaaS,UPI,6599.03,Success,false
+TXN-001318,2026-09-15 02:46:15,Utilities,IMPS,14587.30,Success,false
+TXN-001319,2025-09-29 17:56:15,Groceries,NetBanking,980.84,Success,false
+TXN-001320,2025-03-01 10:34:13,Groceries,Credit Card,2694.21,Success,false
+TXN-001321,2026-07-08 11:23:49,Utilities,Credit Card,6586.01,Failed,false
+TXN-001322,2026-02-25 15:03:22,Gaming,IMPS,3127.40,Success,false
+TXN-001323,2025-04-17 20:33:14,Utilities,UPI,11288.22,Success,false
+TXN-001324,2025-01-28 22:44:28,Dining,Credit Card,1201.26,Success,false
+TXN-001325,2025-08-04 16:19:52,SaaS,NetBanking,4097.63,Success,false
+TXN-001326,2025-10-25 13:02:14,Groceries,UPI,5580.91,Success,true
+TXN-001327,2026-02-25 19:59:01,Groceries,NetBanking,2904.46,Success,false
+TXN-001328,2026-08-09 16:48:01,Utilities,UPI,6217.87,Success,false
+TXN-001329,2026-07-26 19:51:06,Gaming,Credit Card,5481.98,Success,false
+TXN-001330,2026-02-20 14:36:46,Electronics,Credit Card,135309.83,Success,false
+TXN-001331,2025-07-05 08:00:17,Dining,Debit Card,1532.41,Success,false
+TXN-001332,2025-09-20 16:02:39,Electronics,UPI,13774.54,Success,false
+TXN-001333,2025-01-10 08:36:42,Travel,UPI,22193.01,Success,false
+TXN-001334,2025-12-29 05:22:30,Travel,Credit Card,16182.13,Success,false
+TXN-001335,2026-11-28 17:20:04,Dining,UPI,3579.64,Success,false
+TXN-001336,2025-06-26 17:09:55,Travel,Credit Card,67128.45,Success,false
+TXN-001337,2026-10-31 14:20:02,Groceries,Credit Card,903.30,Success,false
+TXN-001338,2025-01-13 18:54:54,Travel,UPI,80952.78,Pending,false
+TXN-001339,2025-12-11 08:04:15,Utilities,UPI,10910.27,Success,false
+TXN-001340,2025-11-28 20:09:01,Dining,UPI,7078.43,Success,false
+TXN-001341,2026-01-01 21:18:39,Utilities,UPI,6196.00,Success,false
+TXN-001342,2025-03-24 17:51:20,SaaS,Credit Card,9661.78,Success,false
+TXN-001343,2025-06-16 13:37:02,Utilities,Credit Card,9270.24,Success,false
+TXN-001344,2025-06-24 16:36:40,Groceries,Credit Card,4999.71,Success,false
+TXN-001345,2025-02-09 17:42:33,SaaS,Credit Card,23590.67,Success,false
+TXN-001346,2025-09-13 10:49:23,Travel,UPI,17542.98,Success,false
+TXN-001347,2026-11-15 13:05:22,Travel,Credit Card,82686.86,Success,false
+TXN-001348,2026-09-03 13:36:52,Groceries,IMPS,2469.72,Success,false
+TXN-001349,2026-03-31 17:38:16,Groceries,Debit Card,3577.73,Success,false
+TXN-001350,2025-04-26 16:40:56,Travel,Debit Card,11085.39,Success,false
+TXN-001351,2025-07-24 19:45:59,Electronics,Credit Card,127264.22,Success,false
+TXN-001352,2025-05-10 23:08:32,Groceries,IMPS,5674.98,Success,true
+TXN-001353,2026-03-09 10:18:07,Electronics,UPI,131261.37,Success,false
+TXN-001354,2026-07-15 06:47:58,Gaming,UPI,4273.68,Success,false
+TXN-001355,2025-08-13 19:44:08,SaaS,Debit Card,13378.96,Success,false
+TXN-001356,2025-04-29 21:37:37,Utilities,UPI,10714.66,Success,false
+TXN-001357,2026-04-02 11:49:06,Dining,UPI,3336.40,Success,false
+TXN-001358,2026-01-30 20:27:18,Dining,UPI,581.76,Success,false
+TXN-001359,2026-07-25 20:46:13,Travel,UPI,16151.25,Success,false
+TXN-001360,2025-05-09 08:17:31,Travel,UPI,74909.12,Success,false
+TXN-001361,2026-08-09 08:14:42,Electronics,UPI,42896.71,Failed,false
+TXN-001362,2026-04-10 21:57:34,Groceries,Credit Card,3669.67,Success,false
+TXN-001363,2025-08-07 21:36:27,Groceries,Debit Card,3266.47,Success,false
+TXN-001364,2026-07-03 21:07:28,Dining,IMPS,7094.23,Success,false
+TXN-001365,2026-06-04 08:22:51,Dining,UPI,902.71,Success,false
+TXN-001366,2025-08-03 14:47:32,Utilities,Debit Card,13160.67,Success,false
+TXN-001367,2025-03-20 21:50:33,Groceries,UPI,4527.77,Success,false
+TXN-001368,2026-05-08 17:15:08,Gaming,Credit Card,8297.68,Success,false
+TXN-001369,2026-01-12 19:46:31,Gaming,UPI,2829.82,Success,false
+TXN-001370,2026-08-06 10:27:04,Groceries,Credit Card,5715.46,Failed,false
+TXN-001371,2026-04-22 13:37:15,Dining,Credit Card,6087.12,Success,false
+TXN-001372,2025-06-30 20:42:31,Dining,Credit Card,5645.75,Success,false
+TXN-001373,2025-06-20 08:56:57,Dining,Debit Card,5154.05,Success,false
+TXN-001374,2025-03-31 09:20:42,Travel,UPI,82432.55,Success,false
+TXN-001375,2026-09-18 20:38:26,Utilities,Debit Card,12760.53,Success,false
+TXN-001376,2025-11-14 06:49:20,Groceries,UPI,1873.28,Success,false
+TXN-001377,2025-02-12 11:46:14,Travel,UPI,33997.51,Success,false
+TXN-001378,2025-05-10 16:49:40,Gaming,UPI,3924.84,Success,false
+TXN-001379,2026-07-15 03:24:05,Electronics,Debit Card,89142.83,Success,false
+TXN-001380,2025-02-08 15:23:34,Travel,UPI,30756.31,Success,false
+TXN-001381,2026-09-15 09:23:21,Groceries,UPI,3565.62,Success,false
+TXN-001382,2026-08-10 21:06:32,Dining,UPI,2249.22,Success,false
+TXN-001383,2026-08-23 18:02:17,Dining,Debit Card,1485.79,Success,false
+TXN-001384,2026-11-12 11:05:04,Gaming,UPI,4784.80,Success,false
+TXN-001385,2026-10-07 16:58:09,Utilities,UPI,13782.35,Success,true
+TXN-001386,2026-09-02 12:32:47,Dining,UPI,3434.15,Success,false
+TXN-001387,2026-01-02 12:27:05,Travel,UPI,18183.47,Success,false
+TXN-001388,2026-01-29 10:01:31,SaaS,Debit Card,9273.85,Success,false
+TXN-001389,2026-03-25 22:25:49,Electronics,UPI,110947.50,Success,false
+TXN-001390,2026-09-21 17:05:06,SaaS,Credit Card,18238.89,Success,false
+TXN-001391,2025-11-10 17:30:33,Groceries,Debit Card,6134.03,Success,false
+TXN-001392,2025-08-30 18:53:09,Dining,UPI,2113.82,Success,false
+TXN-001393,2025-06-12 19:50:31,Utilities,Credit Card,10877.46,Success,false
+TXN-001394,2026-02-04 16:47:46,Travel,UPI,55838.32,Success,false
+TXN-001395,2025-05-06 15:07:10,Groceries,UPI,4599.30,Success,false
+TXN-001396,2026-05-02 19:31:08,Gaming,Debit Card,1508.55,Success,false
+TXN-001397,2025-08-17 18:56:43,Dining,UPI,3503.06,Success,false
+TXN-001398,2025-08-14 15:13:51,Travel,Credit Card,75743.88,Success,false
+TXN-001399,2025-09-14 21:46:54,Utilities,NetBanking,9468.99,Success,false
+TXN-001400,2025-05-20 09:04:00,Groceries,UPI,4699.31,Success,false
+TXN-001401,2025-02-17 17:38:10,Groceries,UPI,4566.37,Success,false
+TXN-001402,2025-05-30 11:52:58,Dining,IMPS,7529.42,Success,true
+TXN-001403,2025-07-17 16:41:42,Dining,UPI,2723.84,Success,false
+TXN-001404,2026-03-14 08:51:33,Dining,Credit Card,1036.76,Success,false
+TXN-001405,2025-08-04 22:47:55,Utilities,Credit Card,6110.34,Success,false
+TXN-001406,2025-06-18 07:51:39,Electronics,UPI,31535.51,Success,false
+TXN-001407,2025-02-10 08:51:28,Groceries,UPI,5707.56,Success,false
+TXN-001408,2025-11-02 12:24:45,Dining,Credit Card,2697.29,Success,false
+TXN-001409,2026-10-17 10:10:40,Travel,IMPS,44942.40,Success,false
+TXN-001410,2026-09-05 10:07:35,Utilities,IMPS,15157.80,Success,false
+TXN-001411,2026-08-22 18:46:27,Utilities,UPI,3409.72,Success,false
+TXN-001412,2025-05-20 21:00:12,Dining,UPI,8482.53,Failed,false
+TXN-001413,2025-10-14 21:32:58,Dining,UPI,226.71,Success,false
+TXN-001414,2026-06-25 18:17:40,Travel,UPI,55436.88,Success,false
+TXN-001415,2026-04-17 17:31:11,Dining,Credit Card,433.15,Success,false
+TXN-001416,2025-01-23 17:45:09,Gaming,Debit Card,9407.02,Success,false
+TXN-001417,2025-04-03 06:40:45,Groceries,UPI,5557.96,Success,false
+TXN-001418,2026-04-22 18:21:53,Groceries,Debit Card,3618.61,Pending,false
+TXN-001419,2026-07-15 22:33:00,Electronics,NetBanking,130325.18,Success,false
+TXN-001420,2026-10-03 19:09:46,SaaS,UPI,26887.91,Success,false
+TXN-001421,2025-11-14 09:47:53,Groceries,IMPS,461.29,Success,false
+TXN-001422,2026-03-18 20:05:36,Groceries,NetBanking,1910.18,Success,false
+TXN-001423,2025-09-04 16:01:49,Groceries,UPI,5981.83,Success,false
+TXN-001424,2025-07-11 11:43:41,Groceries,NetBanking,4211.82,Success,false
+TXN-001425,2025-10-22 18:11:17,Gaming,UPI,9367.61,Success,false
+TXN-001426,2025-05-18 22:16:44,Travel,UPI,20135.48,Success,false
+TXN-001427,2026-02-11 14:40:43,Groceries,IMPS,2424.57,Success,false
+TXN-001428,2025-06-13 23:27:22,Groceries,Credit Card,5455.46,Success,false
+TXN-001429,2026-03-05 20:50:17,Utilities,UPI,5374.23,Success,false
+TXN-001430,2025-03-31 15:40:11,Utilities,Credit Card,4833.30,Success,false
+TXN-001431,2025-01-27 12:06:40,Dining,UPI,2867.28,Success,false
+TXN-001432,2025-03-19 09:22:19,Electronics,UPI,24280.70,Success,false
+TXN-001433,2026-04-07 16:27:46,Dining,UPI,6437.02,Success,false
+TXN-001434,2026-06-12 13:02:59,Gaming,IMPS,3231.18,Success,false
+TXN-001435,2026-08-25 11:36:25,Utilities,Credit Card,16240.36,Success,false
+TXN-001436,2026-06-26 21:12:36,Groceries,Debit Card,1231.55,Success,false
+TXN-001437,2025-08-29 19:09:51,Groceries,UPI,2285.49,Failed,false
+TXN-001438,2025-05-14 11:05:11,SaaS,UPI,15007.97,Success,false
+TXN-001439,2026-10-19 19:00:30,Groceries,UPI,749.85,Success,false
+TXN-001440,2026-01-02 18:53:29,Groceries,Debit Card,3654.92,Success,false
+TXN-001441,2025-04-14 13:20:57,Utilities,UPI,1950.89,Success,false
+TXN-001442,2025-09-27 15:47:37,Utilities,UPI,15740.14,Success,false
+TXN-001443,2026-01-25 20:39:38,Electronics,Debit Card,27065.96,Success,false
+TXN-001444,2025-06-14 11:05:21,Electronics,UPI,94140.34,Success,false
+TXN-001445,2026-01-09 05:26:11,Groceries,UPI,1132.72,Success,false
+TXN-001446,2026-06-17 18:41:55,Utilities,UPI,15057.63,Success,false
+TXN-001447,2026-06-18 14:31:41,Gaming,NetBanking,2094.12,Success,false
+TXN-001448,2026-05-08 08:51:51,SaaS,IMPS,24797.60,Success,false
+TXN-001449,2025-10-11 08:11:27,Dining,Credit Card,6677.95,Success,false
+TXN-001450,2026-07-04 16:12:32,SaaS,IMPS,21753.32,Success,false
+TXN-001451,2025-04-05 20:29:23,Utilities,UPI,8326.06,Success,false
+TXN-001452,2026-08-19 20:34:17,Dining,UPI,3252.55,Success,false
+TXN-001453,2026-04-08 08:46:02,Travel,Credit Card,2668.09,Success,false
+TXN-001454,2025-04-23 17:27:57,SaaS,UPI,6019.04,Success,false
+TXN-001455,2026-10-11 21:52:33,Electronics,Credit Card,100370.35,Success,false
+TXN-001456,2026-07-17 17:56:06,Groceries,UPI,2244.04,Success,false
+TXN-001457,2025-11-25 13:11:47,Electronics,UPI,12802.76,Failed,false
+TXN-001458,2025-04-01 19:36:16,Utilities,NetBanking,15921.93,Success,false
+TXN-001459,2025-02-07 12:30:13,Dining,Debit Card,4665.79,Success,false
+TXN-001460,2026-06-06 06:25:58,SaaS,UPI,24026.15,Success,false
+TXN-001461,2026-05-26 08:17:29,Travel,Credit Card,1623.28,Success,false
+TXN-001462,2025-09-10 10:39:18,Electronics,Debit Card,47155.87,Success,true
+TXN-001463,2026-02-25 13:59:35,Dining,UPI,4012.56,Success,false
+TXN-001464,2026-07-31 15:34:44,Travel,UPI,30225.50,Success,false
+TXN-001465,2025-03-03 17:35:22,SaaS,UPI,13191.96,Success,false
+TXN-001466,2025-12-17 18:01:09,Utilities,Credit Card,9650.25,Success,false
+TXN-001467,2025-01-19 19:18:35,Groceries,Debit Card,2402.28,Success,false
+TXN-001468,2026-10-22 08:25:13,Electronics,UPI,55353.30,Success,false
+TXN-001469,2026-07-25 22:35:26,Groceries,UPI,2008.69,Success,false
+TXN-001470,2026-05-05 08:56:43,Groceries,NetBanking,5870.90,Success,false
+TXN-001471,2026-10-30 13:48:29,Utilities,UPI,5890.51,Success,false
+TXN-001472,2025-01-03 15:21:48,Electronics,Credit Card,24024.88,Success,false
+TXN-001473,2025-11-21 13:40:01,Groceries,Credit Card,5914.02,Success,false
+TXN-001474,2026-07-23 13:01:20,Groceries,Credit Card,4097.90,Pending,false
+TXN-001475,2025-01-18 19:56:50,Groceries,Credit Card,4133.13,Success,false
+TXN-001476,2025-10-14 18:15:11,Dining,Credit Card,7363.81,Success,false
+TXN-001477,2025-01-24 10:29:29,Utilities,UPI,3796.19,Success,false
+TXN-001478,2026-01-24 17:51:38,Dining,IMPS,8414.41,Success,false
+TXN-001479,2025-02-24 01:02:43,Gaming,Debit Card,11370.00,Success,false
+TXN-001480,2025-11-20 22:56:45,Gaming,Credit Card,12444.62,Success,false
+TXN-001481,2025-12-07 15:46:03,Utilities,UPI,11023.84,Pending,false
+TXN-001482,2026-07-11 21:40:41,SaaS,UPI,26402.77,Success,false
+TXN-001483,2026-03-27 19:07:46,Utilities,UPI,2089.31,Success,false
+TXN-001484,2025-06-13 11:21:41,SaaS,Debit Card,11204.13,Failed,false
+TXN-001485,2025-09-23 11:28:21,SaaS,Debit Card,22835.82,Success,false
+TXN-001486,2025-04-25 15:01:14,Utilities,IMPS,10336.10,Success,false
+TXN-001487,2026-03-17 17:30:45,Dining,UPI,6118.84,Success,false
+TXN-001488,2025-08-16 20:16:40,Travel,UPI,63524.84,Success,false
+TXN-001489,2025-10-10 18:47:55,Gaming,NetBanking,7331.64,Success,true
+TXN-001490,2025-05-02 16:32:20,SaaS,Credit Card,19981.11,Success,false
+TXN-001491,2026-01-10 09:57:24,SaaS,UPI,29671.52,Success,false
+TXN-001492,2025-08-05 17:46:50,Electronics,UPI,50629.66,Success,false
+TXN-001493,2025-01-10 20:54:52,Groceries,Debit Card,3332.35,Success,false
+TXN-001494,2025-11-06 17:21:32,Dining,UPI,2080.05,Success,false
+TXN-001495,2026-09-12 06:36:33,Dining,UPI,4629.15,Success,false
+TXN-001496,2025-07-10 10:45:29,Travel,UPI,63164.72,Success,false
+TXN-001497,2026-07-24 20:04:57,Electronics,IMPS,39637.04,Success,false
+TXN-001498,2026-03-28 14:06:34,Dining,IMPS,686.40,Success,false
+TXN-001499,2025-12-10 07:12:06,Groceries,Credit Card,5172.90,Success,false
+TXN-001500,2026-10-31 21:46:56,Groceries,UPI,3259.30,Success,false
+TXN-001501,2025-01-01 10:26:38,Dining,UPI,5079.96,Success,false
+TXN-001502,2026-05-17 11:55:34,Dining,UPI,2914.28,Success,false
+TXN-001503,2026-08-11 22:31:00,Travel,UPI,48233.95,Success,false
+TXN-001504,2025-12-02 18:06:59,Electronics,IMPS,69017.66,Success,false
+TXN-001505,2025-03-26 19:13:19,Travel,Credit Card,58767.16,Success,false
+TXN-001506,2026-04-19 10:43:09,Travel,UPI,45647.48,Success,false
+TXN-001507,2026-05-30 09:33:30,Groceries,Credit Card,2684.24,Success,false
+TXN-001508,2026-01-02 21:53:19,Utilities,UPI,14090.65,Success,false
+TXN-001509,2025-08-28 13:25:48,Travel,UPI,62098.27,Success,false
+TXN-001510,2026-09-18 09:29:49,Utilities,UPI,7422.44,Pending,false
+TXN-001511,2026-10-09 12:20:27,Gaming,Debit Card,2606.64,Success,false
+TXN-001512,2026-01-26 14:17:06,Travel,UPI,48125.68,Success,false
+TXN-001513,2025-02-05 19:24:44,Groceries,NetBanking,4748.41,Failed,false
+TXN-001514,2025-02-16 08:40:21,Utilities,UPI,4684.77,Pending,false
+TXN-001515,2026-08-06 07:49:46,SaaS,UPI,29593.52,Success,false
+TXN-001516,2025-03-10 14:20:36,Groceries,Credit Card,1130.65,Success,false
+TXN-001517,2025-04-20 19:04:55,Utilities,Debit Card,10130.97,Success,false
+TXN-001518,2025-12-13 19:13:11,Utilities,UPI,5822.81,Success,false
+TXN-001519,2025-07-21 10:47:59,Travel,UPI,31552.68,Success,false
+TXN-001520,2025-02-07 20:03:58,Groceries,NetBanking,2776.12,Success,false
+TXN-001521,2026-11-10 19:50:34,SaaS,Credit Card,18319.58,Pending,false
+TXN-001522,2026-03-10 19:34:10,Dining,Debit Card,5457.99,Success,false
+TXN-001523,2025-05-29 19:49:43,Gaming,UPI,1186.94,Failed,false
+TXN-001524,2026-05-21 12:11:41,Travel,Credit Card,39017.98,Success,false
+TXN-001525,2026-11-22 03:36:18,SaaS,UPI,25104.84,Success,false
+TXN-001526,2025-07-21 20:37:43,Gaming,Debit Card,333.03,Success,false
+TXN-001527,2025-10-03 21:45:55,Dining,Credit Card,5618.06,Success,false
+TXN-001528,2026-02-19 17:54:02,Groceries,Debit Card,1117.15,Success,false
+TXN-001529,2025-06-28 17:12:19,Dining,UPI,8122.78,Success,false
+TXN-001530,2025-01-22 08:57:28,Electronics,UPI,34932.46,Failed,false
+TXN-001531,2025-06-12 13:28:28,Electronics,UPI,5148.33,Success,false
+TXN-001532,2025-05-17 15:37:46,Groceries,Credit Card,2584.79,Success,false
+TXN-001533,2025-10-06 19:20:26,Groceries,UPI,1504.91,Failed,false
+TXN-001534,2025-03-28 22:01:00,Electronics,UPI,116270.04,Success,false
+TXN-001535,2025-08-29 20:27:54,SaaS,Credit Card,30789.38,Success,false
+TXN-001536,2026-11-12 14:17:46,Travel,Credit Card,59961.73,Success,false
+TXN-001537,2025-04-10 15:08:44,Travel,Credit Card,12993.66,Success,false
+TXN-001538,2025-08-16 12:26:52,Groceries,UPI,3948.01,Success,false
+TXN-001539,2026-09-22 18:23:56,Groceries,NetBanking,6097.36,Pending,false
+TXN-001540,2025-10-17 21:16:39,Utilities,UPI,782.15,Success,false
+TXN-001541,2026-11-09 09:26:02,Utilities,Credit Card,6135.58,Success,false
+TXN-001542,2025-09-28 21:05:26,Utilities,NetBanking,13074.78,Success,false
+TXN-001543,2026-02-21 14:54:38,Groceries,IMPS,3186.36,Pending,false
+TXN-001544,2025-09-08 17:23:39,Groceries,Credit Card,3189.86,Success,false
+TXN-001545,2025-04-08 10:08:51,Groceries,NetBanking,3294.51,Success,false
+TXN-001546,2026-11-20 17:15:14,Travel,UPI,8087.44,Success,false
+TXN-001547,2026-04-04 15:36:56,Utilities,UPI,5594.67,Success,false
+TXN-001548,2026-07-26 21:02:47,Electronics,IMPS,48559.97,Success,false
+TXN-001549,2025-04-22 17:53:50,SaaS,UPI,2011.63,Success,false
+TXN-001550,2025-05-26 17:52:36,SaaS,UPI,867.96,Success,false
+TXN-001551,2026-08-02 11:49:32,Electronics,NetBanking,66533.28,Success,false
+TXN-001552,2026-01-14 19:29:42,Travel,UPI,75993.75,Success,false
+TXN-001553,2025-11-28 17:34:08,Gaming,UPI,9564.30,Success,false
+TXN-001554,2025-04-09 20:19:28,Electronics,UPI,120616.19,Success,false
+TXN-001555,2025-11-05 20:56:32,Electronics,UPI,13405.80,Success,false
+TXN-001556,2025-10-02 15:49:09,Gaming,Credit Card,2850.25,Success,false
+TXN-001557,2026-06-23 22:33:10,Dining,UPI,571.00,Success,false
+TXN-001558,2026-10-17 21:45:09,Groceries,Credit Card,1226.82,Success,false
+TXN-001559,2025-11-08 11:57:33,Electronics,NetBanking,62346.26,Success,false
+TXN-001560,2025-01-01 07:45:35,Electronics,Credit Card,68658.60,Success,false
+TXN-001561,2026-08-10 13:09:30,Groceries,IMPS,4815.47,Success,false
+TXN-001562,2026-09-03 09:26:25,Utilities,Credit Card,14574.04,Failed,false
+TXN-001563,2025-04-20 21:07:46,Travel,Debit Card,30564.13,Success,false
+TXN-001564,2026-08-14 12:40:07,Electronics,Credit Card,23289.93,Success,false
+TXN-001565,2025-12-07 11:07:34,Dining,Debit Card,6600.19,Success,false
+TXN-001566,2025-09-23 20:02:24,SaaS,IMPS,2716.76,Pending,false
+TXN-001567,2026-07-06 18:50:31,Travel,Debit Card,53734.08,Success,false
+TXN-001568,2026-04-11 20:15:55,Travel,IMPS,9835.60,Pending,false
+TXN-001569,2025-03-23 20:17:53,Dining,Debit Card,6017.30,Success,false
+TXN-001570,2026-10-12 10:22:05,Travel,UPI,22290.01,Success,false
+TXN-001571,2025-12-03 17:06:49,Utilities,IMPS,8868.49,Success,false
+TXN-001572,2026-11-08 21:24:02,Dining,Credit Card,5227.25,Success,false
+TXN-001573,2025-04-02 22:15:23,Dining,Credit Card,6782.75,Failed,false
+TXN-001574,2025-01-31 12:50:28,Utilities,IMPS,10967.55,Success,false
+TXN-001575,2026-05-03 19:27:42,Dining,IMPS,4529.41,Failed,false
+TXN-001576,2025-08-16 21:51:01,Groceries,Debit Card,1322.26,Success,false
+TXN-001577,2025-07-13 11:50:03,Gaming,UPI,3242.83,Success,false
+TXN-001578,2026-03-10 19:35:41,Utilities,UPI,11517.83,Success,false
+TXN-001579,2026-10-28 07:22:39,SaaS,Credit Card,11478.33,Success,false
+TXN-001580,2026-07-15 07:25:20,Gaming,Credit Card,12077.17,Success,false
+TXN-001581,2026-01-13 12:51:28,Dining,IMPS,6474.62,Success,false
+TXN-001582,2026-03-28 11:32:44,Utilities,Credit Card,17277.72,Success,false
+TXN-001583,2025-02-28 10:05:45,Travel,Credit Card,48121.40,Success,false
+TXN-001584,2026-02-18 12:08:58,Gaming,UPI,5116.90,Success,false
+TXN-001585,2026-04-22 16:05:20,Gaming,NetBanking,9229.64,Success,false
+TXN-001586,2025-08-01 04:14:53,SaaS,Debit Card,1783.39,Success,false
+TXN-001587,2025-04-23 01:15:01,Groceries,IMPS,5710.86,Success,false
+TXN-001588,2025-05-30 13:54:33,Dining,Credit Card,3832.06,Success,false
+TXN-001589,2026-07-03 19:23:51,Dining,IMPS,7573.19,Pending,false
+TXN-001590,2026-02-24 12:44:08,SaaS,UPI,11981.57,Failed,false
+TXN-001591,2025-03-17 22:50:32,Gaming,Debit Card,8809.89,Success,false
+TXN-001592,2025-09-28 18:41:35,Dining,IMPS,1052.00,Success,false
+TXN-001593,2025-12-07 15:27:04,Travel,NetBanking,23753.38,Success,false
+TXN-001594,2025-09-27 14:45:09,Groceries,UPI,3718.94,Success,false
+TXN-001595,2026-11-28 18:45:38,Travel,Credit Card,81206.73,Success,false
+TXN-001596,2025-12-18 11:44:43,Utilities,UPI,16983.78,Pending,false
+TXN-001597,2026-08-19 16:43:37,Travel,UPI,68107.29,Success,false
+TXN-001598,2025-04-03 19:04:39,Groceries,UPI,4032.64,Success,false
+TXN-001599,2026-08-24 19:11:53,SaaS,UPI,5577.19,Success,false
+TXN-001600,2025-11-10 16:43:24,Dining,IMPS,4298.19,Success,false
+TXN-001601,2025-08-30 12:45:27,SaaS,IMPS,15443.31,Success,false
+TXN-001602,2026-05-18 17:21:28,Dining,Debit Card,1715.59,Success,false
+TXN-001603,2025-02-15 18:06:10,Dining,UPI,349.73,Success,false
+TXN-001604,2026-09-14 21:36:23,Electronics,IMPS,3305.01,Success,false
+TXN-001605,2025-06-19 22:06:55,Electronics,Debit Card,28547.18,Success,false
+TXN-001606,2026-10-20 20:11:32,Groceries,UPI,2544.74,Success,false
+TXN-001607,2026-09-09 21:51:59,Gaming,UPI,475.27,Success,false
+TXN-001608,2025-03-19 15:38:09,Travel,NetBanking,30450.73,Success,false
+TXN-001609,2025-10-30 19:07:42,Electronics,Credit Card,136076.92,Failed,false
+TXN-001610,2025-05-27 19:02:22,Travel,UPI,31845.12,Success,false
+TXN-001611,2026-08-10 20:06:54,Electronics,Credit Card,70440.76,Success,false
+TXN-001612,2026-02-18 15:48:34,Utilities,Credit Card,5939.82,Success,false
+TXN-001613,2026-05-02 13:27:24,Travel,UPI,12552.86,Success,false
+TXN-001614,2025-08-26 15:50:49,Groceries,UPI,839.29,Success,false
+TXN-001615,2025-03-11 11:37:47,Utilities,IMPS,1228.30,Success,false
+TXN-001616,2025-02-06 22:24:12,Dining,UPI,5512.56,Success,false
+TXN-001617,2026-01-30 15:11:32,Dining,UPI,7033.57,Success,false
+TXN-001618,2026-11-25 10:20:04,Utilities,Debit Card,16414.25,Success,false
+TXN-001619,2025-10-24 10:44:07,Dining,NetBanking,4931.93,Success,false
+TXN-001620,2025-05-18 23:52:14,Groceries,UPI,1699.25,Success,false
+TXN-001621,2026-06-04 11:59:27,Gaming,Debit Card,654.03,Success,false
+TXN-001622,2026-05-23 18:17:26,Utilities,Debit Card,16262.06,Success,false
+TXN-001623,2026-09-27 19:16:38,SaaS,UPI,13529.07,Success,false
+TXN-001624,2026-06-20 10:40:07,Utilities,UPI,991.94,Success,false
+TXN-001625,2026-07-29 10:43:45,Electronics,NetBanking,71605.03,Success,false
+TXN-001626,2025-03-26 19:25:52,SaaS,IMPS,17391.73,Success,false
+TXN-001627,2026-02-07 23:30:30,Groceries,UPI,726.70,Success,false
+TXN-001628,2026-09-19 07:27:39,Travel,UPI,71013.34,Success,false
+TXN-001629,2026-01-27 19:12:49,Utilities,UPI,8095.92,Success,false
+TXN-001630,2025-07-14 21:22:29,Travel,UPI,48865.55,Failed,false
+TXN-001631,2025-02-19 10:40:12,Dining,UPI,3435.71,Success,false
+TXN-001632,2026-04-13 15:35:10,Utilities,UPI,699.25,Success,false
+TXN-001633,2026-02-19 02:46:10,Electronics,Debit Card,9638.33,Success,false
+TXN-001634,2025-01-05 13:36:03,Travel,IMPS,4420.44,Success,false
+TXN-001635,2026-03-14 16:01:41,Utilities,IMPS,2373.65,Success,false
+TXN-001636,2025-10-28 14:47:15,Dining,Debit Card,4934.81,Success,false
+TXN-001637,2026-11-29 09:34:56,Dining,UPI,3051.62,Pending,false
+TXN-001638,2025-07-19 20:23:47,Groceries,UPI,4206.43,Success,false
+TXN-001639,2026-02-25 20:25:08,Gaming,IMPS,1884.54,Success,false
+TXN-001640,2026-07-24 14:24:29,Travel,UPI,80129.64,Success,false
+TXN-001641,2025-06-18 18:36:12,Travel,NetBanking,34626.40,Success,false
+TXN-001642,2026-11-01 19:26:23,Utilities,Credit Card,14168.23,Success,false
+TXN-001643,2025-08-22 21:49:55,Groceries,Credit Card,1073.22,Success,false
+TXN-001644,2025-10-26 21:27:11,Groceries,NetBanking,1552.57,Success,false
+TXN-001645,2026-08-03 18:49:09,Groceries,Credit Card,1484.78,Success,false
+TXN-001646,2025-07-10 20:08:48,Dining,NetBanking,6842.96,Success,false
+TXN-001647,2026-11-12 05:06:50,Travel,UPI,79387.09,Success,false
+TXN-001648,2025-03-11 11:57:22,Groceries,UPI,5995.49,Success,false
+TXN-001649,2025-09-03 16:53:28,Groceries,Credit Card,1526.23,Success,false
+TXN-001650,2026-11-15 09:26:07,Utilities,Credit Card,5392.90,Success,false
+TXN-001651,2025-08-07 18:57:15,Dining,NetBanking,1496.89,Success,false
+TXN-001652,2025-04-16 20:30:24,Utilities,Credit Card,2852.97,Success,false
+TXN-001653,2025-12-09 16:11:28,Utilities,IMPS,10654.61,Pending,false
+TXN-001654,2025-03-08 20:04:11,Electronics,UPI,137337.69,Success,false
+TXN-001655,2026-09-07 22:12:40,Travel,UPI,34185.00,Success,false
+TXN-001656,2026-09-13 15:39:57,Utilities,Credit Card,17090.52,Success,false
+TXN-001657,2026-02-09 21:01:31,Electronics,UPI,53908.49,Success,false
+TXN-001658,2025-12-03 12:17:47,Groceries,NetBanking,4284.24,Success,false
+TXN-001659,2026-11-09 22:39:00,Utilities,Debit Card,11954.54,Success,false
+TXN-001660,2025-01-28 18:17:44,Groceries,UPI,2585.84,Success,false
+TXN-001661,2026-07-04 12:22:46,SaaS,UPI,16645.92,Pending,false
+TXN-001662,2026-06-06 07:42:58,Groceries,UPI,1959.97,Success,false
+TXN-001663,2025-03-25 10:11:23,Dining,UPI,1124.53,Success,false
+TXN-001664,2026-07-16 02:51:21,Dining,IMPS,2151.39,Success,false
+TXN-001665,2025-12-24 17:21:50,Dining,Credit Card,1479.95,Success,false
+TXN-001666,2025-03-05 09:45:05,Dining,UPI,647.30,Success,false
+TXN-001667,2025-09-06 17:12:30,Utilities,IMPS,4387.09,Success,false
+TXN-001668,2026-07-23 18:55:55,Utilities,UPI,9041.58,Success,false
+TXN-001669,2025-04-22 20:36:12,Groceries,Debit Card,219.90,Success,false
+TXN-001670,2025-06-26 09:40:53,Utilities,Credit Card,1595.09,Success,false
+TXN-001671,2026-10-03 12:15:33,Dining,UPI,4395.37,Success,false
+TXN-001672,2025-02-17 06:22:57,Electronics,Debit Card,99586.70,Success,false
+TXN-001673,2026-07-11 14:47:43,Dining,UPI,6983.29,Success,false
+TXN-001674,2026-06-11 22:36:16,Dining,Debit Card,7803.89,Success,false
+TXN-001675,2025-08-22 19:20:34,Travel,NetBanking,31209.83,Success,false
+TXN-001676,2025-12-28 20:20:59,Groceries,Debit Card,3891.29,Success,false
+TXN-001677,2025-04-29 09:48:24,Electronics,UPI,59365.18,Success,false
+TXN-001678,2026-05-07 09:23:00,Groceries,UPI,1061.21,Success,false
+TXN-001679,2025-06-18 08:25:30,Gaming,UPI,11326.40,Success,false
+TXN-001680,2026-10-26 16:14:12,Travel,Credit Card,3016.84,Success,false
+TXN-001681,2026-06-02 06:06:04,Utilities,NetBanking,7933.20,Failed,false
+TXN-001682,2026-01-19 19:26:31,Utilities,UPI,11038.76,Success,false
+TXN-001683,2025-11-30 17:38:08,Travel,Credit Card,14490.88,Success,false
+TXN-001684,2026-03-16 22:04:01,Travel,UPI,32487.12,Success,false
+TXN-001685,2026-11-09 21:40:58,SaaS,IMPS,7097.07,Success,false
+TXN-001686,2026-06-27 09:08:20,Dining,Debit Card,2514.02,Success,false
+TXN-001687,2026-09-24 20:31:36,Dining,Credit Card,7762.69,Success,false
+TXN-001688,2026-04-30 12:33:31,Groceries,Credit Card,3409.27,Success,false
+TXN-001689,2025-10-30 19:50:49,Electronics,UPI,137415.20,Success,false
+TXN-001690,2026-05-07 00:22:52,Groceries,Credit Card,5537.92,Success,false
+TXN-001691,2025-09-02 17:34:12,Dining,IMPS,6700.25,Failed,false
+TXN-001692,2026-07-24 06:56:12,Dining,Credit Card,8148.28,Success,false
+TXN-001693,2026-10-25 01:16:13,Dining,UPI,2245.24,Success,false
+TXN-001694,2025-12-28 19:09:28,Groceries,Credit Card,4298.33,Success,false
+TXN-001695,2025-08-01 14:12:45,Dining,Credit Card,5120.79,Success,false
+TXN-001696,2025-02-10 20:35:30,Travel,UPI,50347.05,Success,true
+TXN-001697,2026-05-18 12:11:20,Travel,Credit Card,61578.00,Success,false
+TXN-001698,2025-01-31 20:03:46,Utilities,Debit Card,11674.27,Success,false
+TXN-001699,2026-02-11 09:45:15,Groceries,UPI,583.71,Success,false
+TXN-001700,2025-02-24 15:34:03,SaaS,Credit Card,11747.41,Success,false
+TXN-001701,2026-09-25 10:10:07,Dining,Debit Card,3474.64,Success,false
+TXN-001702,2025-01-19 06:53:44,Gaming,UPI,2918.94,Success,false
+TXN-001703,2026-11-08 08:20:20,Groceries,UPI,1564.09,Success,false
+TXN-001704,2025-01-19 18:44:26,Dining,Credit Card,3473.13,Success,false
+TXN-001705,2025-01-06 12:05:37,Groceries,IMPS,3906.71,Success,false
+TXN-001706,2025-01-06 21:47:39,Dining,UPI,7077.59,Success,false
+TXN-001707,2026-04-17 10:12:20,Dining,IMPS,4430.52,Success,false
+TXN-001708,2026-05-21 18:49:25,SaaS,UPI,20989.22,Success,false
+TXN-001709,2025-06-09 10:36:47,Groceries,Debit Card,2628.70,Success,false
+TXN-001710,2025-10-08 14:41:40,Gaming,UPI,8459.83,Success,false
+TXN-001711,2025-01-10 10:11:55,Electronics,UPI,122551.17,Success,true
+TXN-001712,2025-10-31 17:10:58,Dining,Credit Card,6169.92,Success,false
+TXN-001713,2025-07-13 07:06:56,Dining,UPI,2554.05,Pending,false
+TXN-001714,2025-01-01 11:24:46,Groceries,Credit Card,496.18,Success,false
+TXN-001715,2025-11-25 18:23:04,Groceries,UPI,518.36,Success,false
+TXN-001716,2025-04-21 11:59:59,Utilities,IMPS,5530.09,Success,false
+TXN-001717,2026-06-14 19:56:59,Gaming,NetBanking,2637.06,Failed,false
+TXN-001718,2026-11-20 16:35:17,Groceries,UPI,891.55,Success,false
+TXN-001719,2025-02-20 13:24:01,Utilities,UPI,8765.12,Success,false
+TXN-001720,2026-11-29 06:04:49,SaaS,IMPS,15169.07,Success,true
+TXN-001721,2026-06-06 11:55:12,Utilities,UPI,13009.96,Success,false
+TXN-001722,2026-10-11 20:35:44,SaaS,Credit Card,560.38,Success,false
+TXN-001723,2026-04-10 12:52:30,Travel,Credit Card,72300.66,Success,false
+TXN-001724,2025-09-07 18:22:26,SaaS,UPI,28907.26,Success,false
+TXN-001725,2026-09-25 18:56:31,SaaS,Debit Card,15225.22,Success,false
+TXN-001726,2025-04-17 12:22:41,SaaS,Credit Card,30783.63,Success,false
+TXN-001727,2026-01-29 21:40:09,Utilities,Credit Card,15546.95,Success,false
+TXN-001728,2025-04-19 22:50:13,Dining,IMPS,7102.35,Success,false
+TXN-001729,2026-02-27 05:06:36,SaaS,UPI,26438.29,Success,false
+TXN-001730,2026-07-06 19:31:07,Electronics,UPI,96875.40,Success,false
+TXN-001731,2026-09-29 13:36:22,Gaming,Debit Card,4728.57,Failed,false
+TXN-001732,2025-05-01 20:57:48,Utilities,UPI,17786.12,Success,false
+TXN-001733,2025-04-23 21:44:19,Groceries,UPI,5195.51,Success,false
+TXN-001734,2026-09-25 09:01:01,SaaS,UPI,26494.63,Success,false
+TXN-001735,2025-12-18 22:27:22,Groceries,Credit Card,5410.79,Success,false
+TXN-001736,2025-08-24 14:37:58,Groceries,Credit Card,3956.58,Success,false
+TXN-001737,2025-09-06 12:16:44,Dining,Credit Card,528.40,Success,false
+TXN-001738,2026-04-02 17:22:43,Utilities,Credit Card,13614.29,Success,false
+TXN-001739,2026-01-04 10:05:05,Groceries,UPI,424.40,Success,false
+TXN-001740,2025-09-20 10:30:02,Gaming,UPI,7927.74,Success,false
+TXN-001741,2025-03-15 01:08:37,Dining,IMPS,6037.61,Success,false
+TXN-001742,2025-12-26 11:36:24,Utilities,IMPS,16855.80,Success,false
+TXN-001743,2026-02-06 15:57:28,Dining,UPI,6206.43,Success,false
+TXN-001744,2025-05-01 22:04:12,Groceries,Credit Card,2014.61,Success,false
+TXN-001745,2025-05-18 19:02:19,Travel,UPI,33656.05,Success,false
+TXN-001746,2025-12-12 19:58:07,Travel,UPI,58438.18,Success,false
+TXN-001747,2025-12-07 15:50:44,Groceries,UPI,4859.05,Failed,false
+TXN-001748,2025-11-22 14:17:27,Utilities,Credit Card,16183.99,Success,false
+TXN-001749,2025-10-05 14:32:58,SaaS,UPI,2552.09,Success,false
+TXN-001750,2025-05-26 17:28:42,Electronics,NetBanking,21235.16,Success,false
+TXN-001751,2025-05-25 16:07:35,SaaS,UPI,8783.97,Success,false
+TXN-001752,2025-10-16 06:50:00,Groceries,UPI,2078.17,Success,false
+TXN-001753,2025-04-17 11:15:55,Utilities,Credit Card,10643.92,Success,false
+TXN-001754,2025-05-14 13:40:40,Groceries,Credit Card,4376.71,Success,false
+TXN-001755,2026-10-31 19:30:32,Gaming,NetBanking,1910.94,Success,false
+TXN-001756,2026-05-01 12:14:52,Groceries,UPI,1221.11,Success,false
+TXN-001757,2025-01-22 09:46:59,Groceries,UPI,2909.42,Success,false
+TXN-001758,2026-01-08 17:50:32,SaaS,IMPS,26845.57,Success,false
+TXN-001759,2025-08-12 15:04:27,Dining,Credit Card,6465.18,Success,false
+TXN-001760,2026-08-24 17:23:17,SaaS,UPI,18192.69,Success,false
+TXN-001761,2026-02-20 17:58:19,Dining,IMPS,6892.67,Failed,false
+TXN-001762,2026-04-03 18:59:43,Dining,Credit Card,4238.39,Success,false
+TXN-001763,2026-01-16 22:34:33,Utilities,Credit Card,10438.29,Success,false
+TXN-001764,2026-04-07 15:20:59,Groceries,IMPS,4156.05,Failed,false
+TXN-001765,2026-10-04 12:43:26,Electronics,UPI,82723.14,Success,false
+TXN-001766,2026-09-04 09:49:44,Dining,UPI,5751.78,Success,false
+TXN-001767,2026-09-12 14:33:11,Utilities,UPI,6666.39,Success,false
+TXN-001768,2026-05-08 20:11:56,Utilities,Credit Card,5423.43,Success,false
+TXN-001769,2026-03-18 14:21:09,Dining,UPI,2223.67,Success,false
+TXN-001770,2025-11-02 00:12:51,Groceries,NetBanking,966.39,Success,false
+TXN-001771,2025-08-04 15:26:12,Electronics,UPI,66758.14,Pending,false
+TXN-001772,2025-12-06 13:07:08,Electronics,UPI,91634.18,Success,false
+TXN-001773,2025-08-04 08:34:17,SaaS,UPI,25740.74,Success,false
+TXN-001774,2026-05-28 16:00:07,Groceries,UPI,4875.91,Success,false
+TXN-001775,2026-04-26 17:48:17,Dining,NetBanking,2486.09,Success,false
+TXN-001776,2026-08-16 10:51:52,Travel,UPI,21007.16,Success,false
+TXN-001777,2026-04-23 22:17:51,Dining,Credit Card,325.11,Success,false
+TXN-001778,2025-05-09 21:58:14,Groceries,UPI,5522.82,Success,false
+TXN-001779,2026-10-22 13:13:14,Groceries,UPI,4421.74,Success,false
+TXN-001780,2025-10-26 20:48:24,Groceries,UPI,4682.53,Success,false
+TXN-001781,2026-11-11 15:20:01,Utilities,Credit Card,3891.04,Success,false
+TXN-001782,2026-07-01 07:53:44,Dining,Debit Card,7153.98,Success,false
+TXN-001783,2025-08-01 10:18:57,Groceries,UPI,2733.32,Success,false
+TXN-001784,2025-07-09 17:04:28,Dining,Debit Card,4088.01,Success,false
+TXN-001785,2025-12-05 18:58:27,Groceries,UPI,3792.87,Success,true
+TXN-001786,2026-01-07 09:14:54,Travel,Credit Card,20353.06,Success,false
+TXN-001787,2025-10-24 12:48:14,Dining,UPI,4597.39,Success,false
+TXN-001788,2025-03-03 15:16:28,Electronics,UPI,14756.07,Success,false
+TXN-001789,2025-11-15 11:33:04,Groceries,UPI,2934.85,Success,false
+TXN-001790,2026-11-05 21:11:18,Groceries,Credit Card,509.57,Success,false
+TXN-001791,2025-06-01 17:04:04,Electronics,Debit Card,129921.31,Success,false
+TXN-001792,2026-03-06 19:46:11,Travel,UPI,66827.43,Success,false
+TXN-001793,2026-08-19 11:52:01,Electronics,Credit Card,36750.28,Success,false
+TXN-001794,2026-10-20 08:55:38,Electronics,IMPS,58011.11,Success,false
+TXN-001795,2025-03-27 18:10:40,Dining,Credit Card,2503.59,Success,false
+TXN-001796,2026-02-15 19:43:48,Groceries,UPI,6391.65,Success,false
+TXN-001797,2026-02-08 12:38:36,Dining,Debit Card,3540.44,Success,false
+TXN-001798,2026-01-26 20:08:51,Utilities,UPI,13591.45,Success,false
+TXN-001799,2025-11-17 13:19:23,Groceries,UPI,6466.60,Success,false
+TXN-001800,2026-08-06 09:55:37,Dining,Debit Card,6422.59,Success,false
+TXN-001801,2025-01-13 21:57:28,Utilities,UPI,11771.02,Success,false
+TXN-001802,2025-04-12 13:03:15,SaaS,NetBanking,22955.76,Success,false
+TXN-001803,2025-12-28 21:56:41,Electronics,IMPS,133914.16,Success,false
+TXN-001804,2025-02-01 21:55:54,Groceries,Credit Card,2037.77,Success,false
+TXN-001805,2025-03-20 09:45:35,Travel,UPI,17413.57,Failed,false
+TXN-001806,2025-11-10 12:39:29,Groceries,UPI,1562.14,Success,true
+TXN-001807,2026-11-18 14:31:27,Travel,Debit Card,32035.68,Success,false
+TXN-001808,2025-02-22 23:09:59,Groceries,IMPS,5105.23,Success,false
+TXN-001809,2025-04-22 09:58:12,Travel,UPI,61055.92,Success,false
+TXN-001810,2025-04-14 09:36:12,SaaS,UPI,12922.98,Success,false
+TXN-001811,2025-06-13 00:04:10,Gaming,IMPS,1979.57,Success,false
+TXN-001812,2025-05-09 21:31:07,Travel,UPI,41647.29,Success,false
+TXN-001813,2026-10-23 14:16:36,SaaS,Credit Card,28831.17,Success,false
+TXN-001814,2026-02-14 09:43:53,Electronics,Debit Card,118363.59,Success,false
+TXN-001815,2025-06-25 19:27:30,Dining,UPI,2500.99,Success,false
+TXN-001816,2025-02-09 22:19:51,Electronics,IMPS,44631.64,Pending,false
+TXN-001817,2026-11-16 22:29:57,Groceries,UPI,1115.18,Success,false
+TXN-001818,2025-11-22 16:19:05,Groceries,UPI,3606.76,Success,false
+TXN-001819,2026-11-22 06:25:52,Dining,UPI,8071.45,Success,false
+TXN-001820,2025-08-28 10:56:31,SaaS,NetBanking,31318.27,Success,false
+TXN-001821,2025-07-08 17:10:21,SaaS,UPI,7241.11,Success,false
+TXN-001822,2026-09-11 18:09:34,Travel,UPI,32779.83,Success,false
+TXN-001823,2025-04-28 23:00:30,Electronics,UPI,135582.70,Success,false
+TXN-001824,2026-10-05 18:42:36,Groceries,UPI,6396.99,Success,false
+TXN-001825,2025-03-05 23:39:00,Groceries,IMPS,2137.73,Success,false
+TXN-001826,2025-03-25 11:18:39,Groceries,IMPS,1253.99,Success,false
+TXN-001827,2026-10-25 11:41:49,Groceries,Debit Card,4052.50,Success,false
+TXN-001828,2026-10-24 12:10:44,Groceries,Credit Card,4012.98,Success,false
+TXN-001829,2026-09-25 13:51:59,SaaS,UPI,30478.65,Success,false
+TXN-001830,2025-04-26 18:02:05,Electronics,UPI,45888.29,Success,false
+TXN-001831,2026-07-16 07:49:21,Gaming,Debit Card,1930.38,Pending,false
+TXN-001832,2026-05-16 18:42:35,Dining,Debit Card,6159.09,Success,false
+TXN-001833,2025-10-10 09:12:22,Travel,UPI,60623.48,Success,false
+TXN-001834,2026-01-22 14:25:50,Groceries,Debit Card,5571.39,Success,false
+TXN-001835,2025-11-25 17:58:48,Travel,Credit Card,12337.29,Success,false
+TXN-001836,2025-11-19 07:56:21,Utilities,UPI,382.04,Success,false
+TXN-001837,2025-06-07 18:26:02,Electronics,Debit Card,35943.35,Success,false
+TXN-001838,2025-01-03 08:49:52,Dining,NetBanking,6098.56,Success,false
+TXN-001839,2026-08-01 15:33:25,Groceries,IMPS,1114.13,Success,false
+TXN-001840,2026-07-22 19:29:46,Electronics,Credit Card,89388.55,Success,false
+TXN-001841,2025-01-14 13:40:50,Travel,UPI,84731.01,Success,false
+TXN-001842,2026-03-21 10:20:53,Gaming,Credit Card,5273.26,Success,false
+TXN-001843,2025-06-28 18:37:16,SaaS,UPI,9958.20,Success,false
+TXN-001844,2025-07-05 13:27:03,Groceries,NetBanking,1628.68,Success,false
+TXN-001845,2025-11-20 02:55:46,Gaming,Debit Card,3492.34,Success,false
+TXN-001846,2026-03-27 10:42:35,Dining,UPI,2727.62,Success,false
+TXN-001847,2025-09-13 09:41:12,Groceries,UPI,1664.15,Pending,false
+TXN-001848,2025-03-19 08:47:46,SaaS,UPI,10855.74,Success,false
+TXN-001849,2025-06-08 18:23:06,Utilities,Debit Card,12174.64,Success,false
+TXN-001850,2025-03-01 23:55:07,Travel,IMPS,84822.77,Success,false
+TXN-001851,2025-07-29 22:07:48,Groceries,UPI,1693.96,Success,false
+TXN-001852,2025-04-05 15:39:17,Groceries,Debit Card,5021.12,Success,false
+TXN-001853,2026-02-28 22:46:01,Travel,NetBanking,8912.12,Success,false
+TXN-001854,2025-05-07 09:10:33,Dining,IMPS,8245.59,Success,false
+TXN-001855,2025-01-24 12:24:50,Dining,Debit Card,4162.70,Failed,false
+TXN-001856,2025-05-28 17:30:49,Groceries,Credit Card,3418.49,Success,false
+TXN-001857,2026-08-30 15:49:29,Utilities,UPI,17576.44,Success,false
+TXN-001858,2025-01-03 16:01:42,Dining,NetBanking,1836.62,Success,false
+TXN-001859,2026-11-01 14:08:53,Dining,UPI,3637.24,Success,false
+TXN-001860,2026-03-06 23:46:48,Dining,UPI,6554.16,Success,false
+TXN-001861,2025-08-31 16:27:18,Dining,UPI,450.23,Success,false
+TXN-001862,2026-06-25 11:24:09,Groceries,UPI,6114.79,Success,false
+TXN-001863,2026-01-23 11:19:26,Gaming,UPI,12268.23,Pending,false
+TXN-001864,2026-02-12 17:54:06,Electronics,UPI,48532.68,Success,false
+TXN-001865,2025-05-22 16:37:51,Groceries,UPI,1849.74,Success,false
+TXN-001866,2026-10-30 07:45:35,Groceries,NetBanking,2148.61,Success,false
+TXN-001867,2025-03-20 21:48:59,Gaming,UPI,6870.75,Success,false
+TXN-001868,2025-02-10 08:06:37,Electronics,UPI,61794.56,Success,false
+TXN-001869,2025-03-25 11:37:35,Electronics,IMPS,7602.32,Success,false
+TXN-001870,2026-06-29 20:40:51,Travel,UPI,29194.47,Success,false
+TXN-001871,2026-11-02 18:15:26,Groceries,UPI,4655.58,Success,false
+TXN-001872,2025-05-26 15:15:03,Dining,UPI,2453.98,Success,false
+TXN-001873,2025-04-16 13:37:26,Dining,NetBanking,3411.83,Success,false
+TXN-001874,2025-11-23 10:38:31,Travel,UPI,22068.77,Success,false
+TXN-001875,2026-03-24 09:41:37,Groceries,UPI,3913.46,Success,false
+TXN-001876,2026-08-02 06:04:43,Utilities,UPI,2600.96,Success,false
+TXN-001877,2025-06-13 18:53:44,Electronics,UPI,41184.79,Success,true
+TXN-001878,2026-09-03 08:23:20,Groceries,NetBanking,1484.03,Success,false
+TXN-001879,2026-10-29 17:13:24,SaaS,UPI,16843.80,Success,false
+TXN-001880,2025-08-01 14:16:00,Gaming,UPI,10740.47,Success,false
+TXN-001881,2026-02-12 11:26:07,Groceries,IMPS,5118.40,Success,false
+TXN-001882,2026-09-03 19:04:37,Groceries,UPI,1945.35,Success,true
+TXN-001883,2026-10-15 14:24:17,Travel,UPI,19997.66,Success,false
+TXN-001884,2026-01-13 13:35:32,Travel,Credit Card,77022.79,Success,false
+TXN-001885,2025-03-18 11:42:33,Groceries,Debit Card,1871.71,Success,false
+TXN-001886,2025-07-07 21:16:51,Utilities,UPI,610.32,Success,false
+TXN-001887,2026-02-16 21:40:31,Electronics,NetBanking,135151.83,Success,false
+TXN-001888,2026-03-07 13:21:00,Groceries,Credit Card,6238.49,Success,false
+TXN-001889,2026-06-25 19:37:12,Groceries,Credit Card,4810.15,Success,false
+TXN-001890,2025-10-23 14:12:56,Utilities,UPI,17301.61,Success,false
+TXN-001891,2025-09-16 15:27:35,Groceries,UPI,2304.46,Success,false
+TXN-001892,2025-02-04 10:26:34,Groceries,NetBanking,3751.80,Success,false
+TXN-001893,2025-04-16 10:13:13,Groceries,UPI,4483.67,Pending,false
+TXN-001894,2025-08-06 17:56:28,Groceries,IMPS,253.93,Success,false
+TXN-001895,2025-07-14 19:34:47,Groceries,Credit Card,6016.94,Success,false
+TXN-001896,2026-05-26 19:46:00,Utilities,NetBanking,1034.03,Success,false
+TXN-001897,2025-03-19 07:37:14,Dining,NetBanking,8435.58,Success,false
+TXN-001898,2025-12-18 16:10:01,Travel,Debit Card,36991.46,Success,false
+TXN-001899,2026-10-01 09:47:02,Electronics,Debit Card,83539.56,Success,false
+TXN-001900,2026-05-29 14:39:08,Groceries,UPI,1501.33,Success,false
+TXN-001901,2026-08-15 11:43:27,Utilities,UPI,13102.10,Success,false
+TXN-001902,2025-10-18 05:11:43,Groceries,IMPS,5875.31,Success,true
+TXN-001903,2025-11-19 08:14:44,SaaS,IMPS,3171.15,Success,false
+TXN-001904,2026-04-05 21:58:37,Travel,NetBanking,44797.94,Success,false
+TXN-001905,2026-03-17 10:28:27,Electronics,UPI,24086.49,Pending,false
+TXN-001906,2026-07-24 19:53:01,Gaming,UPI,5618.38,Success,false
+TXN-001907,2026-03-28 08:44:08,Travel,IMPS,65940.37,Success,false
+TXN-001908,2026-01-08 13:41:37,Travel,Debit Card,59882.59,Failed,false
+TXN-001909,2026-09-13 08:58:03,Gaming,Credit Card,754.17,Success,false
+TXN-001910,2025-09-21 15:05:16,Dining,UPI,7538.38,Success,false
+TXN-001911,2026-10-13 10:51:50,Dining,UPI,7069.88,Success,false
+TXN-001912,2026-07-14 17:05:47,Dining,Debit Card,4489.39,Success,false
+TXN-001913,2025-01-26 19:49:01,Dining,Debit Card,5848.74,Pending,false
+TXN-001914,2025-05-09 19:51:40,Utilities,Credit Card,15566.22,Success,false
+TXN-001915,2026-09-01 21:41:23,Groceries,UPI,1383.47,Failed,false
+TXN-001916,2025-10-02 11:43:07,Dining,Debit Card,8239.12,Success,false
+TXN-001917,2026-02-28 19:38:42,Dining,Credit Card,2591.65,Success,false
+TXN-001918,2025-05-17 20:18:32,Dining,Credit Card,4266.28,Failed,false
+TXN-001919,2025-01-21 06:03:00,Groceries,Credit Card,2578.09,Success,false
+TXN-001920,2026-07-17 15:33:09,Electronics,UPI,55728.04,Success,false
+TXN-001921,2025-06-26 23:23:42,Dining,UPI,2141.87,Success,false
+TXN-001922,2026-03-06 18:40:30,Travel,UPI,15465.75,Success,false
+TXN-001923,2026-04-26 12:01:49,Groceries,Credit Card,2772.36,Success,false
+TXN-001924,2025-02-20 06:51:03,Dining,NetBanking,7989.13,Failed,false
+TXN-001925,2026-02-16 18:16:40,Gaming,Debit Card,3234.16,Success,false
+TXN-001926,2026-11-15 21:33:12,Electronics,UPI,93882.06,Success,false
+TXN-001927,2025-05-01 18:09:44,Utilities,UPI,9627.70,Success,false
+TXN-001928,2026-06-03 18:26:19,Utilities,UPI,13136.32,Success,false
+TXN-001929,2026-07-18 20:27:13,Travel,UPI,36379.22,Success,false
+TXN-001930,2025-10-31 11:40:24,Electronics,UPI,37640.46,Success,false
+TXN-001931,2025-05-25 13:14:46,Electronics,Debit Card,55120.92,Success,false
+TXN-001932,2026-07-21 03:05:30,Travel,UPI,58450.77,Success,false
+TXN-001933,2026-09-25 15:58:58,SaaS,UPI,9312.59,Success,false
+TXN-001934,2026-02-07 09:17:21,Travel,Debit Card,10331.28,Success,false
+TXN-001935,2025-09-22 05:43:40,Groceries,UPI,4035.80,Success,false
+TXN-001936,2026-08-18 20:12:53,Gaming,Credit Card,3060.57,Failed,false
+TXN-001937,2026-09-19 09:06:05,Dining,UPI,7530.56,Success,false
+TXN-001938,2026-02-27 06:12:15,Dining,Credit Card,4558.08,Success,false
+TXN-001939,2025-09-08 23:02:56,Dining,UPI,1827.28,Success,false
+TXN-001940,2026-08-15 15:48:20,Groceries,NetBanking,665.63,Success,false
+TXN-001941,2026-07-14 20:57:00,Groceries,UPI,6251.88,Success,false
+TXN-001942,2025-03-24 12:26:07,Groceries,Credit Card,5364.60,Pending,true
+TXN-001943,2025-09-17 14:44:31,Gaming,UPI,6595.51,Success,false
+TXN-001944,2025-11-19 21:56:39,Travel,Debit Card,83240.35,Success,false
+TXN-001945,2025-03-01 11:04:51,SaaS,UPI,19706.50,Success,false
+TXN-001946,2025-06-25 10:33:30,Dining,UPI,6601.94,Success,false
+TXN-001947,2026-09-25 18:13:38,Groceries,Credit Card,1060.34,Pending,false
+TXN-001948,2025-03-01 07:59:02,Groceries,Debit Card,1697.70,Success,false
+TXN-001949,2026-08-04 05:23:40,Gaming,UPI,3744.25,Success,false
+TXN-001950,2026-09-07 19:33:44,Utilities,UPI,4468.26,Failed,false
+TXN-001951,2025-05-30 20:03:33,Utilities,IMPS,7820.66,Success,false
+TXN-001952,2026-08-16 04:09:43,SaaS,UPI,13031.05,Success,false
+TXN-001953,2025-06-19 10:21:22,Travel,UPI,63644.52,Success,false
+TXN-001954,2026-05-02 20:27:48,SaaS,Credit Card,17833.73,Success,false
+TXN-001955,2025-08-14 19:02:07,Electronics,UPI,90639.14,Pending,false
+TXN-001956,2025-05-31 12:15:30,Electronics,IMPS,2211.62,Success,false
+TXN-001957,2025-06-14 10:23:39,Electronics,Debit Card,107210.44,Success,false
+TXN-001958,2026-04-16 20:32:23,Groceries,NetBanking,4395.60,Success,false
+TXN-001959,2025-01-13 18:28:16,Dining,Credit Card,719.47,Success,false
+TXN-001960,2026-05-02 13:39:36,Groceries,IMPS,4959.30,Success,false
+TXN-001961,2026-08-13 17:46:43,Gaming,Debit Card,8243.62,Success,false
+TXN-001962,2026-02-20 19:37:24,Electronics,Credit Card,66965.02,Success,false
+TXN-001963,2026-08-23 15:19:36,Dining,Credit Card,1402.47,Success,false
+TXN-001964,2025-05-24 20:51:52,Electronics,UPI,29403.72,Success,false
+TXN-001965,2025-02-12 13:44:01,Utilities,NetBanking,14028.77,Success,false
+TXN-001966,2026-11-24 04:28:11,Dining,Debit Card,3491.31,Success,false
+TXN-001967,2025-06-21 12:42:38,Travel,IMPS,80226.04,Success,false
+TXN-001968,2026-03-12 19:53:52,Utilities,NetBanking,16198.76,Success,false
+TXN-001969,2025-04-02 23:57:44,Gaming,Credit Card,11225.81,Failed,false
+TXN-001970,2025-11-12 16:22:34,SaaS,Debit Card,1442.14,Success,false
+TXN-001971,2025-10-21 12:40:04,SaaS,NetBanking,8879.48,Success,false
+TXN-001972,2026-10-08 18:09:49,Groceries,UPI,3730.54,Success,false
+TXN-001973,2025-07-15 20:49:17,Dining,UPI,4934.94,Pending,false
+TXN-001974,2025-07-31 17:02:54,Groceries,UPI,3893.70,Success,false
+TXN-001975,2026-10-24 15:38:25,Electronics,IMPS,70152.89,Success,true
+TXN-001976,2025-10-28 15:04:05,SaaS,Credit Card,31950.97,Success,false
+TXN-001977,2025-02-07 22:24:33,Gaming,UPI,4251.36,Pending,false
+TXN-001978,2026-07-28 12:29:26,Dining,Debit Card,846.47,Success,false
+TXN-001979,2026-05-14 13:09:03,Gaming,Debit Card,6569.94,Success,false
+TXN-001980,2025-12-10 17:25:10,Travel,UPI,24647.26,Success,false
+TXN-001981,2025-11-16 18:38:08,Electronics,UPI,128560.00,Success,false
+TXN-001982,2026-10-04 14:24:59,Dining,UPI,946.02,Success,false
+TXN-001983,2025-07-24 03:59:33,Groceries,Debit Card,4599.45,Success,false
+TXN-001984,2025-03-11 21:59:20,Travel,UPI,82510.89,Success,false
+TXN-001985,2025-12-29 16:05:29,Electronics,UPI,30575.77,Failed,false
+TXN-001986,2026-04-14 09:24:07,Gaming,UPI,11248.91,Success,false
+TXN-001987,2025-12-30 15:36:22,SaaS,UPI,26492.60,Pending,false
+TXN-001988,2025-08-27 11:03:46,Groceries,NetBanking,3008.13,Success,false
+TXN-001989,2026-02-01 05:52:06,Gaming,UPI,4104.80,Success,false
+TXN-001990,2026-10-09 08:30:34,Travel,UPI,5633.03,Success,false
+TXN-001991,2025-05-13 21:04:00,Groceries,IMPS,3107.46,Success,false
+TXN-001992,2026-10-05 09:40:12,Dining,UPI,7486.47,Success,false
+TXN-001993,2026-10-07 15:46:43,Electronics,Credit Card,61751.02,Success,false
+TXN-001994,2026-02-23 10:07:54,Travel,Credit Card,36900.52,Success,false
+TXN-001995,2026-03-21 19:47:01,Dining,Credit Card,8466.01,Success,false
+TXN-001996,2025-04-03 14:44:03,Utilities,UPI,9916.62,Success,false
+TXN-001997,2025-04-24 20:00:23,Electronics,Debit Card,35358.81,Success,false
+TXN-001998,2025-06-23 17:20:43,SaaS,UPI,5023.47,Success,false
+TXN-001999,2025-09-18 16:28:59,Electronics,UPI,98900.21,Success,true
+TXN-002000,2026-08-22 21:04:36,Travel,UPI,48918.38,Success,false
+TXN-002001,2026-03-10 16:49:43,Dining,UPI,8241.39,Success,false
+TXN-002002,2025-01-13 22:08:57,SaaS,NetBanking,19681.89,Success,false
+TXN-002003,2025-06-28 17:34:27,Gaming,NetBanking,9999.77,Failed,false
+TXN-002004,2025-04-11 11:38:21,Dining,IMPS,5932.50,Success,false
+TXN-002005,2025-09-27 14:34:32,Dining,UPI,4785.46,Success,false
+TXN-002006,2025-10-05 21:15:57,Gaming,Credit Card,11420.11,Success,false
+TXN-002007,2025-05-26 04:39:28,SaaS,UPI,15543.92,Success,false
+TXN-002008,2025-12-25 15:34:31,Utilities,UPI,17352.54,Success,false
+TXN-002009,2026-07-13 20:53:53,Groceries,UPI,4121.41,Failed,false
+TXN-002010,2026-05-15 15:43:33,Dining,UPI,1812.00,Pending,false
+TXN-002011,2026-06-25 11:01:42,Dining,IMPS,5857.06,Success,false
+TXN-002012,2026-06-17 14:02:01,SaaS,Debit Card,31825.89,Success,false
+TXN-002013,2026-10-25 12:16:11,Groceries,NetBanking,5866.53,Success,false
+TXN-002014,2026-09-26 17:11:40,SaaS,UPI,19197.83,Success,false
+TXN-002015,2026-09-06 13:55:14,Electronics,IMPS,99585.92,Success,false
+TXN-002016,2025-09-22 13:16:05,Groceries,Debit Card,6250.20,Failed,false
+TXN-002017,2026-01-11 09:21:24,Electronics,UPI,28277.36,Success,false
+TXN-002018,2025-06-22 12:38:50,Dining,Debit Card,3538.38,Success,false
+TXN-002019,2026-07-06 13:23:01,Groceries,NetBanking,5618.05,Failed,false
+TXN-002020,2025-09-09 02:20:48,Dining,Credit Card,2366.91,Success,false
+TXN-002021,2026-05-03 17:56:43,Utilities,IMPS,14891.30,Success,false
+TXN-002022,2026-04-11 15:03:12,Gaming,Credit Card,1022.99,Success,false
+TXN-002023,2026-10-14 12:25:19,Utilities,UPI,10580.09,Success,false
+TXN-002024,2025-06-18 18:23:39,Travel,IMPS,10210.40,Success,false
+TXN-002025,2025-07-04 19:28:54,Gaming,UPI,6000.09,Success,false
+TXN-002026,2026-11-03 17:06:18,Groceries,NetBanking,4103.27,Failed,false
+TXN-002027,2026-04-24 15:07:44,Utilities,Credit Card,874.66,Success,false
+TXN-002028,2026-01-07 01:23:08,Dining,UPI,680.38,Success,false
+TXN-002029,2026-11-23 08:21:35,Dining,IMPS,4820.94,Success,false
+TXN-002030,2026-08-24 16:26:50,Gaming,Debit Card,5408.51,Success,false
+TXN-002031,2026-07-03 12:21:47,Dining,IMPS,2505.76,Success,false
+TXN-002032,2025-10-10 19:20:50,Travel,Debit Card,54176.05,Success,false
+TXN-002033,2025-04-03 22:51:44,Dining,UPI,1659.09,Success,false
+TXN-002034,2025-02-03 09:19:23,Travel,Credit Card,12607.30,Success,false
+TXN-002035,2026-05-15 20:56:52,Dining,UPI,7488.35,Success,false
+TXN-002036,2026-01-09 05:13:40,Travel,Credit Card,27796.19,Success,false
+TXN-002037,2026-10-24 15:39:24,Dining,UPI,1695.48,Success,false
+TXN-002038,2026-06-21 23:14:27,Dining,UPI,6143.26,Success,false
+TXN-002039,2025-04-27 19:08:23,Dining,IMPS,3849.65,Failed,false
+TXN-002040,2025-02-24 15:51:52,Electronics,UPI,102478.70,Failed,false
+TXN-002041,2025-02-18 08:38:09,Dining,IMPS,6972.08,Success,false
+TXN-002042,2026-07-28 01:05:33,Dining,UPI,5395.91,Success,false
+TXN-002043,2025-01-19 15:49:30,Travel,UPI,14620.64,Success,false
+TXN-002044,2025-09-29 15:20:16,Utilities,Debit Card,12056.54,Success,false
+TXN-002045,2026-11-02 16:02:20,SaaS,UPI,20273.27,Success,false
+TXN-002046,2025-10-25 21:35:15,Groceries,Debit Card,5341.34,Success,false
+TXN-002047,2025-04-04 17:11:04,SaaS,UPI,17804.83,Success,false
+TXN-002048,2026-03-15 17:11:53,Groceries,NetBanking,2979.12,Success,false
+TXN-002049,2026-04-23 10:26:56,Travel,UPI,15659.18,Success,false
+TXN-002050,2025-02-28 17:15:35,Groceries,Credit Card,2879.27,Success,false
+TXN-002051,2025-07-09 19:54:57,Travel,Credit Card,15158.05,Success,false
+TXN-002052,2026-07-17 17:47:47,Travel,IMPS,79946.54,Success,false
+TXN-002053,2026-03-20 12:55:16,Groceries,Credit Card,5288.09,Success,false
+TXN-002054,2026-11-25 14:52:54,Electronics,IMPS,72979.84,Success,false
+TXN-002055,2025-02-13 12:42:57,SaaS,Credit Card,6383.22,Success,false
+TXN-002056,2026-07-04 21:20:08,Utilities,Credit Card,16414.28,Success,false
+TXN-002057,2026-09-23 18:06:08,Dining,Debit Card,7792.64,Success,false
+TXN-002058,2025-05-15 05:02:16,SaaS,Debit Card,25403.24,Success,false
+TXN-002059,2026-01-27 15:36:28,Dining,UPI,6926.13,Success,false
+TXN-002060,2026-02-04 12:15:40,Groceries,Credit Card,4856.68,Success,false
+TXN-002061,2026-09-24 19:12:01,Electronics,UPI,116112.31,Failed,false
+TXN-002062,2026-10-27 19:20:07,Travel,Credit Card,78509.24,Success,false
+TXN-002063,2026-03-20 21:55:05,Travel,UPI,74258.95,Failed,false
+TXN-002064,2026-04-01 19:42:01,Groceries,UPI,3827.83,Success,false
+TXN-002065,2025-02-14 17:12:58,Groceries,UPI,1931.80,Success,false
+TXN-002066,2025-03-14 17:07:09,SaaS,UPI,15307.51,Success,false
+TXN-002067,2026-11-05 18:44:29,Dining,UPI,6268.21,Success,false
+TXN-002068,2026-06-08 07:07:24,Utilities,UPI,2728.52,Success,false
+TXN-002069,2025-12-13 08:21:42,Groceries,Debit Card,1322.07,Success,false
+TXN-002070,2026-08-04 18:02:18,Dining,Credit Card,3821.14,Success,false
+TXN-002071,2025-12-20 17:42:51,SaaS,UPI,11124.70,Success,false
+TXN-002072,2025-03-11 11:50:35,Dining,Debit Card,1424.94,Success,false
+TXN-002073,2026-06-01 12:08:09,Dining,Credit Card,1349.89,Success,true
+TXN-002074,2026-10-20 12:22:46,SaaS,UPI,1038.14,Success,false
+TXN-002075,2025-06-16 18:36:38,Utilities,UPI,14635.75,Success,true
+TXN-002076,2025-06-27 22:07:09,Utilities,UPI,10606.40,Success,false
+TXN-002077,2025-08-27 19:08:13,SaaS,IMPS,11808.37,Success,false
+TXN-002078,2025-04-20 23:59:03,Travel,UPI,7480.73,Success,false
+TXN-002079,2025-02-16 09:39:03,SaaS,UPI,5600.71,Success,false
+TXN-002080,2025-11-17 10:08:55,Utilities,UPI,1765.38,Success,false
+TXN-002081,2026-11-03 09:56:43,Utilities,Credit Card,16244.88,Success,false
+TXN-002082,2025-02-15 08:39:23,Groceries,IMPS,4611.59,Success,false
+TXN-002083,2025-10-14 13:50:19,SaaS,Credit Card,16135.69,Failed,false
+TXN-002084,2025-08-10 13:11:15,SaaS,UPI,19088.46,Success,false
+TXN-002085,2025-01-03 08:35:03,Gaming,Debit Card,1796.19,Success,false
+TXN-002086,2026-07-27 19:35:14,Utilities,UPI,9376.75,Success,true
+TXN-002087,2026-02-06 05:00:33,SaaS,UPI,24548.26,Success,false
+TXN-002088,2026-11-06 18:21:45,Utilities,UPI,6750.83,Success,false
+TXN-002089,2025-02-11 14:14:21,Groceries,UPI,3392.85,Success,false
+TXN-002090,2025-08-03 15:12:51,Groceries,UPI,5679.85,Success,false
+TXN-002091,2025-09-29 15:33:43,Groceries,UPI,1422.22,Success,false
+TXN-002092,2025-04-04 16:21:12,SaaS,NetBanking,14028.20,Success,true
+TXN-002093,2026-09-22 21:28:59,Gaming,UPI,9734.64,Success,false
+TXN-002094,2026-03-31 07:15:53,SaaS,UPI,12898.55,Success,false
+TXN-002095,2025-11-19 13:19:21,Gaming,Credit Card,334.38,Success,false
+TXN-002096,2026-01-13 17:07:58,Groceries,UPI,608.57,Success,false
+TXN-002097,2026-03-05 07:45:36,Groceries,Debit Card,4320.25,Success,false
+TXN-002098,2025-07-13 18:45:04,Gaming,UPI,7924.96,Success,true
+TXN-002099,2026-04-03 11:53:38,Groceries,IMPS,1794.90,Success,false
+TXN-002100,2026-05-12 10:04:12,Electronics,Credit Card,58182.53,Success,false
+TXN-002101,2026-08-06 11:26:58,SaaS,UPI,4287.88,Success,false
+TXN-002102,2026-01-08 16:15:14,Groceries,IMPS,1546.91,Success,false
+TXN-002103,2026-02-05 18:38:18,Utilities,Credit Card,8004.86,Success,false
+TXN-002104,2026-07-07 20:16:10,Electronics,IMPS,144378.73,Success,true
+TXN-002105,2025-02-09 15:52:57,Gaming,Credit Card,11951.31,Success,false
+TXN-002106,2026-06-01 17:40:51,Groceries,Credit Card,742.62,Success,false
+TXN-002107,2026-09-13 07:23:43,Travel,Debit Card,72398.10,Success,false
+TXN-002108,2026-03-31 14:09:57,Dining,UPI,4447.79,Success,false
+TXN-002109,2026-05-02 16:18:59,Electronics,Credit Card,139621.51,Success,false
+TXN-002110,2025-11-06 21:19:34,Groceries,UPI,5364.60,Success,false
+TXN-002111,2026-02-03 18:14:36,Utilities,NetBanking,8260.42,Success,false
+TXN-002112,2025-02-17 19:16:34,Electronics,UPI,55140.20,Failed,false
+TXN-002113,2026-10-17 09:36:05,Dining,UPI,4117.65,Success,false
+TXN-002114,2026-02-01 21:43:52,SaaS,Credit Card,24584.97,Success,false
+TXN-002115,2025-04-27 14:48:25,Utilities,Credit Card,10898.26,Success,false
+TXN-002116,2025-07-27 05:22:14,Electronics,Debit Card,134985.85,Success,false
+TXN-002117,2025-10-03 13:31:57,Travel,Credit Card,67441.46,Success,false
+TXN-002118,2026-03-06 16:21:46,Travel,UPI,42053.07,Success,false
+TXN-002119,2026-05-27 18:25:11,Groceries,UPI,6063.98,Success,false
+TXN-002120,2026-10-11 17:24:34,Groceries,UPI,4002.00,Success,false
+TXN-002121,2025-08-31 09:28:00,Travel,UPI,52469.17,Success,false
+TXN-002122,2026-03-27 19:52:40,Travel,UPI,33541.37,Success,false
+TXN-002123,2026-09-06 19:17:34,Dining,UPI,1220.48,Success,false
+TXN-002124,2025-07-20 13:09:48,Utilities,Credit Card,4296.15,Success,false
+TXN-002125,2025-03-11 11:13:53,Dining,UPI,747.01,Success,false
+TXN-002126,2026-04-11 17:10:52,Electronics,IMPS,144170.72,Success,false
+TXN-002127,2026-11-26 00:11:15,Utilities,UPI,2166.30,Success,false
+TXN-002128,2026-10-07 18:58:10,Travel,UPI,47817.42,Success,false
+TXN-002129,2026-04-24 08:20:41,Electronics,UPI,109193.37,Success,false
+TXN-002130,2025-11-09 20:30:48,Groceries,Debit Card,2007.44,Success,false
+TXN-002131,2026-06-28 11:34:36,Electronics,Debit Card,135149.87,Success,false
+TXN-002132,2026-11-04 13:53:35,Dining,UPI,4728.58,Failed,false
+TXN-002133,2025-03-23 19:53:20,Travel,Credit Card,38310.91,Success,false
+TXN-002134,2026-04-24 17:39:51,Electronics,NetBanking,91415.68,Failed,false
+TXN-002135,2025-08-31 21:24:36,Utilities,UPI,10576.41,Success,false
+TXN-002136,2025-09-01 19:03:07,Electronics,UPI,14457.46,Success,false
+TXN-002137,2026-08-30 14:23:15,Groceries,Debit Card,3966.36,Success,false
+TXN-002138,2025-03-03 13:46:03,SaaS,UPI,22384.84,Success,false
+TXN-002139,2025-11-24 11:26:45,Dining,Credit Card,6442.52,Success,false
+TXN-002140,2025-10-22 15:03:01,Groceries,Credit Card,3840.98,Success,false
+TXN-002141,2026-03-27 10:03:18,Utilities,NetBanking,5595.11,Success,false
+TXN-002142,2026-11-01 16:27:27,Electronics,Credit Card,99425.61,Success,false
+TXN-002143,2026-09-07 21:20:27,Groceries,IMPS,5167.60,Success,true
+TXN-002144,2025-12-17 19:19:49,Dining,UPI,3866.56,Success,true
+TXN-002145,2025-04-12 10:50:23,Travel,UPI,66669.55,Success,true
+TXN-002146,2026-08-22 13:44:18,SaaS,UPI,12509.08,Success,false
+TXN-002147,2025-02-11 01:59:43,SaaS,UPI,11020.40,Success,false
+TXN-002148,2026-08-15 19:27:56,Gaming,Credit Card,1567.46,Success,false
+TXN-002149,2025-02-22 13:06:05,Utilities,UPI,5763.44,Success,false
+TXN-002150,2026-01-26 19:16:34,Utilities,Debit Card,2023.49,Success,false
+TXN-002151,2026-02-21 02:30:37,Dining,Credit Card,8444.87,Success,false
+TXN-002152,2026-11-11 07:36:38,SaaS,IMPS,22895.17,Pending,false
+TXN-002153,2025-08-01 14:45:26,Travel,Debit Card,79194.77,Success,false
+TXN-002154,2025-03-28 21:03:13,Gaming,Credit Card,8018.20,Success,false
+TXN-002155,2025-09-26 18:46:24,Travel,IMPS,64864.72,Success,false
+TXN-002156,2025-05-12 12:16:32,Dining,UPI,4017.22,Success,false
+TXN-002157,2025-09-09 20:23:51,Groceries,Debit Card,4425.45,Success,false
+TXN-002158,2025-08-26 17:18:41,Electronics,Credit Card,8265.89,Success,false
+TXN-002159,2025-04-19 22:09:59,Utilities,Debit Card,15690.20,Success,false
+TXN-002160,2026-01-17 18:39:46,SaaS,IMPS,24746.92,Success,false
+TXN-002161,2025-07-08 17:41:41,Groceries,Debit Card,2950.61,Success,false
+TXN-002162,2026-02-23 13:10:52,Groceries,UPI,1252.64,Success,false
+TXN-002163,2026-10-20 07:50:24,Dining,NetBanking,6122.28,Success,false
+TXN-002164,2025-10-28 17:50:14,Gaming,UPI,3260.39,Success,false
+TXN-002165,2025-09-15 20:56:19,Dining,UPI,7083.47,Success,false
+TXN-002166,2026-02-04 07:55:25,Gaming,UPI,10803.83,Success,false
+TXN-002167,2025-05-14 11:16:58,Dining,Debit Card,4458.05,Success,false
+TXN-002168,2026-09-29 16:23:44,Travel,UPI,23146.18,Success,false
+TXN-002169,2025-01-13 17:41:48,Dining,NetBanking,1989.12,Success,false
+TXN-002170,2026-02-21 14:32:32,Utilities,Credit Card,5938.85,Success,false
+TXN-002171,2025-11-27 23:33:32,Gaming,Debit Card,9217.97,Success,false
+TXN-002172,2025-09-02 15:44:08,Electronics,IMPS,111181.95,Success,false
+TXN-002173,2025-06-30 05:05:55,Groceries,Debit Card,5487.19,Success,false
+TXN-002174,2025-07-28 08:13:53,Dining,Credit Card,6400.86,Success,false
+TXN-002175,2026-09-08 08:07:41,Travel,Credit Card,38870.65,Success,false
+TXN-002176,2026-03-17 10:11:33,Dining,IMPS,3440.58,Success,false
+TXN-002177,2025-04-24 08:52:07,Electronics,UPI,103627.61,Success,false
+TXN-002178,2025-10-27 14:24:07,Travel,UPI,75695.15,Success,false
+TXN-002179,2026-09-15 18:45:24,Groceries,UPI,5496.86,Success,false
+TXN-002180,2025-03-14 11:58:46,Dining,UPI,6984.34,Success,false
+TXN-002181,2025-03-08 16:48:03,Dining,Debit Card,7905.59,Success,false
+TXN-002182,2025-04-18 10:19:26,Travel,IMPS,66818.62,Success,false
+TXN-002183,2025-06-04 18:01:29,Dining,IMPS,7102.72,Success,false
+TXN-002184,2025-09-13 22:37:24,SaaS,UPI,6244.13,Success,false
+TXN-002185,2026-11-28 18:27:17,Groceries,UPI,303.53,Success,false
+TXN-002186,2025-03-09 18:45:53,Groceries,IMPS,4270.97,Failed,false
+TXN-002187,2025-09-09 08:39:52,Electronics,NetBanking,143103.15,Success,false
+TXN-002188,2025-01-12 12:35:48,Dining,UPI,6606.58,Success,false
+TXN-002189,2026-07-18 16:39:25,SaaS,UPI,6871.72,Success,false
+TXN-002190,2026-03-10 16:57:40,Dining,Credit Card,6710.46,Success,false
+TXN-002191,2026-04-23 07:01:23,Dining,IMPS,8458.45,Success,false
+TXN-002192,2026-11-28 12:44:38,SaaS,UPI,11934.54,Success,false
+TXN-002193,2025-10-06 14:40:33,Groceries,Credit Card,729.68,Success,false
+TXN-002194,2026-03-06 20:48:57,Gaming,Credit Card,2415.16,Success,false
+TXN-002195,2026-02-01 11:07:29,Electronics,Credit Card,136496.93,Success,false
+TXN-002196,2025-10-27 17:50:04,Travel,UPI,8759.79,Success,false
+TXN-002197,2026-04-18 18:25:08,Utilities,UPI,15067.45,Success,false
+TXN-002198,2026-04-02 07:03:51,Groceries,Debit Card,1070.57,Failed,false
+TXN-002199,2025-04-13 08:35:22,Electronics,Debit Card,128336.71,Success,false
+TXN-002200,2026-01-28 08:54:36,SaaS,UPI,26753.16,Success,false
+TXN-002201,2025-01-15 21:03:04,Gaming,Credit Card,4652.26,Success,false
+TXN-002202,2025-02-11 14:13:52,Groceries,UPI,4630.08,Success,false
+TXN-002203,2026-03-11 17:56:46,Gaming,IMPS,5927.50,Success,false
+TXN-002204,2026-09-27 15:10:44,Travel,UPI,6094.82,Success,false
+TXN-002205,2026-02-26 21:50:49,SaaS,UPI,3336.91,Pending,false
+TXN-002206,2026-06-27 19:03:05,Dining,UPI,670.19,Success,false
+TXN-002207,2026-09-20 08:52:42,SaaS,UPI,531.31,Success,false
+TXN-002208,2025-06-26 22:55:50,Groceries,UPI,691.10,Success,false
+TXN-002209,2026-09-21 14:20:43,Gaming,UPI,1787.57,Success,false
+TXN-002210,2025-03-09 20:36:50,Electronics,UPI,38297.09,Success,false
+TXN-002211,2026-09-12 16:29:26,Utilities,Credit Card,12659.50,Success,false
+TXN-002212,2025-07-19 11:30:49,Dining,UPI,7378.50,Success,false
+TXN-002213,2025-04-20 22:12:51,Gaming,UPI,1191.41,Success,false
+TXN-002214,2025-01-28 10:02:09,Dining,UPI,1953.97,Success,false
+TXN-002215,2025-12-30 21:13:56,Dining,Debit Card,5261.64,Success,false
+TXN-002216,2025-07-07 12:58:09,Utilities,UPI,8021.84,Success,false
+TXN-002217,2026-08-02 14:12:37,Groceries,Credit Card,5628.12,Pending,false
+TXN-002218,2026-01-26 10:19:11,Electronics,UPI,144491.42,Success,false
+TXN-002219,2026-10-23 11:58:08,Travel,Credit Card,78391.31,Success,false
+TXN-002220,2026-07-02 06:23:28,Travel,Credit Card,5647.51,Success,false
+TXN-002221,2025-05-22 18:00:38,Travel,UPI,31721.81,Success,false
+TXN-002222,2026-05-04 18:46:01,Electronics,Credit Card,130981.96,Success,false
+TXN-002223,2025-03-19 14:32:24,Dining,UPI,7580.50,Success,false
+TXN-002224,2025-12-12 18:03:43,Electronics,Debit Card,4240.36,Success,false
+TXN-002225,2025-07-01 11:58:59,Groceries,UPI,330.37,Success,false
+TXN-002226,2026-06-02 08:28:57,Electronics,UPI,99451.37,Pending,false
+TXN-002227,2025-05-03 20:48:51,Utilities,Debit Card,10294.55,Success,false
+TXN-002228,2025-05-23 21:22:51,Groceries,Credit Card,2199.29,Success,false
+TXN-002229,2025-01-25 14:02:53,Utilities,Credit Card,4858.43,Success,false
+TXN-002230,2026-03-04 06:22:45,Utilities,Debit Card,12749.27,Success,false
+TXN-002231,2026-10-07 07:00:25,Utilities,UPI,11679.46,Failed,false
+TXN-002232,2025-06-07 18:37:07,Utilities,UPI,4088.11,Success,false
+TXN-002233,2026-01-29 17:48:18,Travel,UPI,79778.23,Success,false
+TXN-002234,2026-05-23 12:39:39,Dining,IMPS,5395.48,Success,false
+TXN-002235,2025-10-18 18:21:09,Electronics,UPI,53041.49,Success,false
+TXN-002236,2026-03-25 02:01:25,SaaS,Credit Card,1546.65,Success,false
+TXN-002237,2025-10-28 18:30:16,Electronics,UPI,131917.57,Success,false
+TXN-002238,2026-06-13 08:56:13,Utilities,Credit Card,4539.04,Success,false
+TXN-002239,2025-10-19 20:01:00,Dining,UPI,2584.28,Success,false
+TXN-002240,2025-01-07 10:40:22,SaaS,IMPS,24400.79,Success,false
+TXN-002241,2026-11-30 13:18:06,Groceries,UPI,1523.10,Success,false
+TXN-002242,2026-03-21 18:09:14,Travel,Debit Card,49981.07,Success,false
+TXN-002243,2025-01-25 16:41:57,Travel,IMPS,72933.76,Success,false
+TXN-002244,2026-02-25 16:26:32,Gaming,UPI,674.34,Success,false
+TXN-002245,2025-12-11 10:08:39,Groceries,NetBanking,5782.04,Success,false
+TXN-002246,2025-12-21 12:56:36,Travel,Credit Card,58044.75,Failed,false
+TXN-002247,2025-03-10 09:47:37,Electronics,Debit Card,66239.68,Success,false
+TXN-002248,2025-11-22 18:56:11,Travel,Debit Card,34321.22,Success,false
+TXN-002249,2025-03-02 10:29:56,Electronics,UPI,21800.27,Success,false
+TXN-002250,2025-09-25 20:14:45,Dining,Debit Card,189.13,Success,false
+TXN-002251,2026-05-18 19:46:42,Groceries,UPI,1374.77,Success,false
+TXN-002252,2026-01-15 18:43:23,Travel,Credit Card,77490.33,Success,false
+TXN-002253,2025-10-16 12:35:05,SaaS,Debit Card,24843.05,Success,false
+TXN-002254,2025-05-11 18:06:24,Electronics,Credit Card,83147.92,Success,false
+TXN-002255,2025-07-03 15:48:51,Groceries,Debit Card,498.17,Pending,false
+TXN-002256,2025-05-01 15:37:30,Gaming,IMPS,931.96,Pending,false
+TXN-002257,2025-02-11 17:32:08,Gaming,UPI,3523.05,Failed,false
+TXN-002258,2026-04-23 11:08:40,Utilities,NetBanking,3134.62,Success,false
+TXN-002259,2025-03-10 11:31:17,Electronics,Credit Card,20911.29,Failed,false
+TXN-002260,2025-02-21 13:23:36,Utilities,Credit Card,16660.85,Success,false
+TXN-002261,2025-01-11 08:40:13,Groceries,NetBanking,244.51,Success,false
+TXN-002262,2025-04-12 18:31:22,Travel,IMPS,61066.23,Success,false
+TXN-002263,2025-02-02 21:48:08,Groceries,Credit Card,5715.12,Success,false
+TXN-002264,2025-01-03 18:52:03,SaaS,UPI,28419.47,Success,false
+TXN-002265,2025-10-04 13:37:06,Utilities,Credit Card,4346.86,Success,false
+TXN-002266,2026-04-10 07:43:56,Travel,IMPS,65550.45,Success,false
+TXN-002267,2025-02-01 20:10:37,Electronics,Debit Card,12122.95,Success,false
+TXN-002268,2026-10-17 22:34:52,Dining,UPI,1172.84,Success,false
+TXN-002269,2026-11-06 10:07:26,Dining,Credit Card,3440.46,Success,false
+TXN-002270,2026-10-16 13:58:25,Dining,Credit Card,3232.55,Success,false
+TXN-002271,2025-04-29 07:32:51,Utilities,UPI,16063.91,Success,false
+TXN-002272,2025-07-17 11:02:28,SaaS,NetBanking,10050.00,Success,false
+TXN-002273,2026-07-12 10:26:22,SaaS,UPI,6684.13,Success,false
+TXN-002274,2025-05-12 13:27:56,Dining,IMPS,3316.05,Success,false
+TXN-002275,2026-06-01 08:53:47,Groceries,UPI,6301.92,Success,false
+TXN-002276,2026-06-12 15:32:40,Utilities,IMPS,12593.82,Success,false
+TXN-002277,2026-06-18 17:47:39,Groceries,NetBanking,4824.90,Failed,false
+TXN-002278,2025-03-07 17:36:43,Groceries,UPI,1697.45,Success,false
+TXN-002279,2026-07-14 22:18:29,Travel,NetBanking,48103.33,Success,false
+TXN-002280,2025-06-24 10:12:52,Groceries,UPI,2490.80,Success,false
+TXN-002281,2026-06-04 15:25:01,Utilities,UPI,1626.48,Success,false
+TXN-002282,2026-06-20 16:17:31,Utilities,UPI,6813.86,Success,false
+TXN-002283,2025-07-28 18:57:58,SaaS,Credit Card,18984.62,Success,false
+TXN-002284,2026-01-02 23:17:25,Electronics,UPI,53230.69,Success,false
+TXN-002285,2025-12-01 10:17:08,Utilities,UPI,14040.34,Success,false
+TXN-002286,2026-03-21 12:53:59,Travel,Credit Card,32200.90,Success,false
+TXN-002287,2025-11-06 16:20:50,Electronics,NetBanking,74404.54,Success,false
+TXN-002288,2026-10-25 21:00:29,Dining,IMPS,3483.66,Success,false
+TXN-002289,2025-04-03 11:24:07,Travel,NetBanking,21278.26,Success,false
+TXN-002290,2026-03-30 10:50:57,Travel,UPI,84806.95,Failed,false
+TXN-002291,2025-06-15 18:03:28,SaaS,Credit Card,4163.95,Success,false
+TXN-002292,2026-06-13 21:01:34,Travel,Credit Card,65752.81,Success,false
+TXN-002293,2025-05-10 09:07:05,Utilities,UPI,9048.36,Success,false
+TXN-002294,2025-05-02 10:52:42,Dining,UPI,948.59,Failed,false
+TXN-002295,2025-07-21 11:43:41,Electronics,IMPS,63627.69,Success,false
+TXN-002296,2026-11-07 17:52:43,Dining,UPI,1115.41,Success,false
+TXN-002297,2025-06-22 21:29:28,Dining,UPI,6807.98,Success,false
+TXN-002298,2025-01-03 08:58:03,SaaS,Credit Card,21981.69,Success,false
+TXN-002299,2026-09-24 14:34:04,Groceries,UPI,5003.37,Success,false
+TXN-002300,2025-01-29 04:09:30,Electronics,IMPS,48206.90,Success,false
+TXN-002301,2026-05-30 20:12:07,Groceries,UPI,989.11,Success,false
+TXN-002302,2026-08-21 21:48:25,Dining,Credit Card,2066.22,Success,false
+TXN-002303,2025-06-04 08:24:39,Dining,UPI,902.55,Pending,false
+TXN-002304,2025-01-21 17:11:36,Utilities,Debit Card,9446.23,Success,false
+TXN-002305,2026-04-23 12:57:55,Gaming,Credit Card,9822.54,Success,false
+TXN-002306,2026-08-22 19:14:44,Groceries,Credit Card,1662.87,Success,false
+TXN-002307,2026-10-25 14:44:53,Electronics,IMPS,88086.43,Success,false
+TXN-002308,2025-11-28 07:22:02,Gaming,Credit Card,9794.83,Success,false
+TXN-002309,2025-05-26 13:31:50,Groceries,NetBanking,489.40,Pending,false
+TXN-002310,2025-01-30 08:31:07,Utilities,UPI,14572.93,Success,false
+TXN-002311,2025-06-22 21:35:43,Groceries,Credit Card,4255.17,Failed,false
+TXN-002312,2026-09-09 20:27:59,Electronics,Debit Card,102823.48,Failed,false
+TXN-002313,2025-09-09 14:16:08,Travel,UPI,73228.55,Success,false
+TXN-002314,2025-04-21 22:58:45,Electronics,Credit Card,139858.75,Pending,false
+TXN-002315,2025-09-26 16:42:54,Dining,Debit Card,6456.45,Success,false
+TXN-002316,2025-05-24 09:22:25,Groceries,UPI,5335.14,Pending,false
+TXN-002317,2025-10-16 17:57:24,Groceries,UPI,5794.86,Pending,false
+TXN-002318,2025-02-21 20:07:34,Electronics,UPI,114916.06,Success,false
+TXN-002319,2025-01-05 15:20:14,SaaS,IMPS,25478.75,Success,false
+TXN-002320,2025-01-11 21:04:14,Electronics,Debit Card,112306.43,Success,false
+TXN-002321,2025-11-07 10:53:46,Groceries,Credit Card,4358.14,Success,false
+TXN-002322,2025-02-04 12:16:36,SaaS,UPI,2491.68,Success,false
+TXN-002323,2026-07-14 11:04:36,Groceries,Debit Card,4137.64,Success,false
+TXN-002324,2026-06-05 07:46:24,Utilities,Credit Card,6106.58,Success,false
+TXN-002325,2025-05-24 06:51:00,Groceries,IMPS,2208.98,Success,false
+TXN-002326,2025-02-25 17:41:31,Groceries,UPI,1246.36,Pending,false
+TXN-002327,2026-03-20 10:45:27,Utilities,IMPS,1844.05,Success,false
+TXN-002328,2025-01-29 16:33:30,Dining,UPI,4030.14,Success,false
+TXN-002329,2026-04-13 23:11:08,Groceries,UPI,3280.27,Success,false
+TXN-002330,2026-03-24 22:34:39,SaaS,Credit Card,24585.94,Success,false
+TXN-002331,2026-05-06 18:57:58,Dining,Debit Card,3112.11,Success,false
+TXN-002332,2025-09-13 11:01:32,Travel,Debit Card,10861.15,Success,false
+TXN-002333,2025-02-05 09:37:04,Utilities,UPI,11555.58,Success,false
+TXN-002334,2025-08-08 16:29:51,Groceries,NetBanking,2386.35,Success,false
+TXN-002335,2026-03-12 14:19:19,Dining,Credit Card,6095.24,Success,false
+TXN-002336,2025-12-16 21:56:05,Utilities,UPI,9061.31,Success,false
+TXN-002337,2025-07-19 20:02:01,Groceries,UPI,5808.13,Success,false
+TXN-002338,2026-07-29 13:17:36,Travel,UPI,59778.85,Success,false
+TXN-002339,2026-03-16 17:08:36,Groceries,Debit Card,3115.03,Success,false
+TXN-002340,2026-07-13 01:23:22,Travel,UPI,18453.47,Success,false
+TXN-002341,2025-07-02 23:54:20,Dining,Credit Card,4029.44,Success,false
+TXN-002342,2025-09-18 17:22:59,Electronics,UPI,90579.77,Success,false
+TXN-002343,2026-11-11 21:59:18,Utilities,Debit Card,4652.24,Pending,false
+TXN-002344,2026-04-21 08:36:59,Travel,Credit Card,22769.94,Success,false
+TXN-002345,2025-07-20 11:28:18,Travel,UPI,52105.23,Success,false
+TXN-002346,2026-06-10 20:44:35,Electronics,UPI,127360.04,Success,false
+TXN-002347,2026-07-16 14:59:13,Travel,NetBanking,50920.30,Success,false
+TXN-002348,2026-10-29 21:06:15,Utilities,UPI,9713.92,Success,false
+TXN-002349,2025-02-17 18:07:55,Electronics,Credit Card,144670.86,Success,false
+TXN-002350,2025-05-30 11:45:50,Groceries,UPI,2245.52,Success,false
+TXN-002351,2025-01-29 10:02:19,Travel,UPI,68269.57,Success,false
+TXN-002352,2026-04-20 10:03:52,SaaS,UPI,10087.48,Failed,false
+TXN-002353,2025-06-08 18:29:21,Electronics,IMPS,127011.07,Success,false
+TXN-002354,2026-03-29 12:43:53,Gaming,Credit Card,6656.21,Success,false
+TXN-002355,2026-03-22 17:04:16,Groceries,Debit Card,6120.30,Pending,false
+TXN-002356,2025-06-21 07:14:59,Dining,Credit Card,1753.75,Success,false
+TXN-002357,2026-10-06 13:59:42,SaaS,Debit Card,28377.95,Success,false
+TXN-002358,2025-07-25 13:41:06,Groceries,UPI,1751.54,Success,false
+TXN-002359,2026-06-23 18:42:25,Travel,Debit Card,38973.88,Success,false
+TXN-002360,2026-05-21 11:45:57,Dining,UPI,413.13,Success,false
+TXN-002361,2026-11-20 19:05:41,Gaming,Credit Card,4829.10,Success,false
+TXN-002362,2025-01-30 11:53:20,Dining,UPI,7578.71,Success,false
+TXN-002363,2025-05-07 09:35:39,Travel,NetBanking,67732.11,Success,false
+TXN-002364,2026-11-09 19:48:10,SaaS,UPI,11157.06,Success,false
+TXN-002365,2025-04-16 02:21:25,Groceries,Credit Card,6462.18,Success,false
+TXN-002366,2025-06-03 10:29:28,Groceries,UPI,1471.88,Success,true
+TXN-002367,2026-09-26 01:54:27,Utilities,UPI,12148.31,Success,false
+TXN-002368,2026-11-29 19:11:17,Dining,Credit Card,5254.88,Success,false
+TXN-002369,2026-07-25 16:49:16,Groceries,IMPS,674.49,Success,false
+TXN-002370,2026-09-08 08:08:34,Groceries,UPI,363.55,Success,false
+TXN-002371,2026-08-22 02:29:45,Groceries,UPI,6324.34,Success,false
+TXN-002372,2025-02-15 14:56:46,Groceries,UPI,5217.47,Success,false
+TXN-002373,2025-03-20 20:30:41,Gaming,Credit Card,8290.53,Success,false
+TXN-002374,2026-10-09 17:55:11,Dining,NetBanking,7042.67,Success,false
+TXN-002375,2025-12-09 09:43:30,Groceries,Credit Card,2453.69,Success,false
+TXN-002376,2026-04-11 05:37:50,Travel,Debit Card,74291.19,Success,false
+TXN-002377,2026-01-29 18:09:15,SaaS,Credit Card,24384.62,Success,false
+TXN-002378,2025-05-25 08:05:05,Dining,NetBanking,3935.39,Success,false
+TXN-002379,2025-09-27 23:35:26,Groceries,IMPS,3073.86,Success,false
+TXN-002380,2025-02-27 14:03:55,Utilities,IMPS,1137.44,Failed,false
+TXN-002381,2025-04-28 12:37:39,Travel,Credit Card,4221.30,Success,false
+TXN-002382,2026-08-17 08:06:11,Utilities,UPI,3413.10,Success,false
+TXN-002383,2026-03-10 14:10:01,Electronics,UPI,137157.22,Success,false
+TXN-002384,2025-09-06 18:16:37,Travel,IMPS,13295.86,Success,false
+TXN-002385,2025-01-02 18:52:12,SaaS,UPI,30680.55,Success,false
+TXN-002386,2025-08-25 15:33:31,Travel,Credit Card,26511.11,Success,false
+TXN-002387,2025-05-10 01:23:39,Dining,Debit Card,2930.54,Success,true
+TXN-002388,2025-09-01 09:43:28,Utilities,Credit Card,12397.30,Success,false
+TXN-002389,2025-06-12 09:56:38,Dining,Debit Card,7699.40,Success,false
+TXN-002390,2025-09-05 19:10:58,SaaS,UPI,8941.50,Success,false
+TXN-002391,2025-03-07 09:38:08,Groceries,UPI,2824.04,Success,false
+TXN-002392,2025-04-01 07:59:55,SaaS,NetBanking,23341.25,Success,false
+TXN-002393,2026-08-12 17:37:25,Utilities,UPI,4126.00,Success,false
+TXN-002394,2025-05-14 20:46:18,Travel,Credit Card,57209.83,Success,false
+TXN-002395,2025-07-21 17:01:41,Electronics,Credit Card,7633.96,Success,false
+TXN-002396,2026-02-23 19:02:02,Travel,UPI,17501.76,Success,false
+TXN-002397,2026-09-29 17:11:54,Dining,UPI,7260.25,Success,false
+TXN-002398,2026-02-02 17:56:07,Electronics,Debit Card,26310.54,Success,false
+TXN-002399,2025-11-08 11:00:06,Dining,Debit Card,7416.16,Success,false
+TXN-002400,2025-08-29 23:48:08,Groceries,IMPS,2244.85,Success,false
+TXN-002401,2026-01-26 21:31:28,Utilities,Credit Card,1005.80,Success,false
+TXN-002402,2025-10-29 17:18:55,Dining,UPI,7101.48,Success,false
+TXN-002403,2025-06-19 11:11:07,Travel,Credit Card,63660.81,Success,false
+TXN-002404,2025-05-23 02:44:04,Utilities,UPI,7991.11,Success,false
+TXN-002405,2025-08-07 18:32:58,Groceries,IMPS,1778.55,Success,false
+TXN-002406,2026-04-23 14:52:48,Utilities,UPI,12675.32,Success,false
+TXN-002407,2025-03-16 17:32:44,Dining,UPI,8306.68,Success,false
+TXN-002408,2025-11-15 03:44:47,Utilities,UPI,603.27,Success,false
+TXN-002409,2026-02-23 12:34:25,Groceries,UPI,214.02,Failed,false
+TXN-002410,2025-07-29 10:33:57,Groceries,UPI,2213.56,Success,false
+TXN-002411,2025-11-21 20:39:10,Utilities,Credit Card,16851.89,Success,false
+TXN-002412,2026-06-26 14:52:29,Dining,Debit Card,5267.39,Success,false
+TXN-002413,2026-11-22 10:55:32,Electronics,Credit Card,124593.52,Success,false
+TXN-002414,2026-01-11 13:47:05,SaaS,Credit Card,25372.31,Failed,false
+TXN-002415,2026-08-06 20:25:11,Dining,UPI,7528.83,Failed,false
+TXN-002416,2025-01-01 22:12:09,Groceries,Credit Card,2923.22,Success,false
+TXN-002417,2025-03-19 18:54:32,Utilities,Debit Card,3819.97,Success,false
+TXN-002418,2026-10-27 07:30:20,Travel,Debit Card,76428.22,Success,false
+TXN-002419,2026-01-10 15:06:41,Utilities,UPI,16952.30,Success,false
+TXN-002420,2026-05-09 21:34:33,Utilities,UPI,13089.49,Success,false
+TXN-002421,2025-12-29 17:26:07,Utilities,Credit Card,4978.62,Success,false
+TXN-002422,2026-10-25 15:15:34,Dining,Debit Card,1100.77,Pending,false
+TXN-002423,2026-07-11 20:09:44,Travel,UPI,42888.70,Success,true
+TXN-002424,2025-05-13 17:22:36,SaaS,IMPS,30530.20,Success,false
+TXN-002425,2026-03-16 21:10:21,Groceries,UPI,3012.73,Success,false
+TXN-002426,2025-12-12 18:56:08,Dining,Credit Card,5764.07,Success,true
+TXN-002427,2026-04-25 13:37:19,Dining,UPI,3882.83,Success,false
+TXN-002428,2026-03-06 19:29:19,SaaS,Debit Card,19989.80,Success,false
+TXN-002429,2025-08-09 13:04:32,Dining,UPI,4832.13,Success,false
+TXN-002430,2025-07-08 11:29:33,Dining,NetBanking,4373.85,Success,false
+TXN-002431,2025-03-24 23:18:49,Travel,Credit Card,34608.38,Success,false
+TXN-002432,2026-05-30 17:51:25,Groceries,IMPS,2012.90,Success,false
+TXN-002433,2025-05-08 13:29:02,Travel,UPI,15521.53,Success,false
+TXN-002434,2025-05-20 11:53:16,Travel,UPI,51633.30,Success,false
+TXN-002435,2026-03-08 09:42:51,Groceries,UPI,1579.50,Success,false
+TXN-002436,2026-04-08 18:16:53,Dining,IMPS,5727.42,Success,false
+TXN-002437,2025-01-12 09:28:50,Electronics,UPI,80903.17,Success,false
+TXN-002438,2025-10-31 19:25:06,Groceries,Credit Card,183.99,Success,false
+TXN-002439,2025-10-05 13:06:35,Gaming,UPI,7495.46,Success,true
+TXN-002440,2026-11-28 23:27:28,Dining,Credit Card,7047.89,Pending,false
+TXN-002441,2025-04-02 15:10:26,Dining,IMPS,4172.37,Success,true
+TXN-002442,2025-10-17 21:07:03,Gaming,UPI,486.28,Success,false
+TXN-002443,2026-04-08 21:25:30,Electronics,UPI,44982.81,Pending,false
+TXN-002444,2025-10-18 09:02:24,Travel,UPI,36558.53,Success,false
+TXN-002445,2025-12-05 20:08:20,Utilities,NetBanking,2323.72,Failed,false
+TXN-002446,2025-01-07 12:13:59,Utilities,Credit Card,3520.20,Success,false
+TXN-002447,2026-01-09 21:19:34,Utilities,UPI,8052.49,Success,false
+TXN-002448,2025-05-13 08:52:52,Utilities,UPI,6859.49,Success,false
+TXN-002449,2025-08-12 12:22:13,Travel,UPI,1711.74,Success,false
+TXN-002450,2025-07-13 13:42:11,Utilities,NetBanking,15547.89,Success,true
+TXN-002451,2026-08-28 17:40:29,Electronics,Credit Card,11256.49,Success,false
+TXN-002452,2026-04-25 12:20:45,SaaS,Debit Card,9026.32,Success,false
+TXN-002453,2026-06-14 20:08:45,Dining,IMPS,1602.46,Success,false
+TXN-002454,2026-04-23 07:04:03,Groceries,UPI,910.95,Success,false
+TXN-002455,2025-03-14 11:29:19,Groceries,UPI,5562.61,Success,false
+TXN-002456,2025-08-20 14:33:46,Travel,Debit Card,31880.98,Success,false
+TXN-002457,2025-10-04 16:44:51,Utilities,NetBanking,2240.40,Success,false
+TXN-002458,2025-01-29 12:31:32,SaaS,Credit Card,8687.92,Success,false
+TXN-002459,2026-09-04 07:12:15,Travel,IMPS,11659.23,Success,false
+TXN-002460,2026-02-03 14:34:56,Dining,UPI,5179.28,Success,false
+TXN-002461,2026-01-05 10:18:52,Electronics,Credit Card,11303.54,Success,false
+TXN-002462,2026-06-22 11:20:53,Groceries,Credit Card,4504.59,Success,false
+TXN-002463,2026-02-02 06:32:36,Electronics,IMPS,106102.68,Success,false
+TXN-002464,2025-10-24 15:47:30,Travel,UPI,58649.85,Success,false
+TXN-002465,2025-02-20 23:14:13,SaaS,IMPS,5620.60,Success,false
+TXN-002466,2026-09-09 14:57:21,Groceries,UPI,4001.08,Success,false
+TXN-002467,2025-02-07 15:35:21,Dining,Credit Card,5054.17,Success,false
+TXN-002468,2026-07-05 12:06:45,Dining,UPI,4600.35,Success,false
+TXN-002469,2026-05-21 11:17:47,Dining,NetBanking,5700.91,Success,false
+TXN-002470,2026-06-05 17:29:37,Utilities,UPI,5531.35,Success,false
+TXN-002471,2026-01-16 12:45:36,Groceries,UPI,5936.50,Success,false
+TXN-002472,2025-02-09 09:04:28,Dining,Debit Card,8046.13,Success,false
+TXN-002473,2026-05-06 20:52:08,Dining,UPI,4662.93,Success,false
+TXN-002474,2025-03-05 14:59:21,Dining,Debit Card,5498.96,Success,false
+TXN-002475,2025-03-18 19:50:59,Dining,UPI,7800.32,Success,false
+TXN-002476,2026-02-11 08:11:46,Dining,UPI,7450.42,Success,false
+TXN-002477,2026-02-21 08:05:36,Groceries,UPI,3517.99,Success,false
+TXN-002478,2025-09-19 16:56:52,Electronics,UPI,72056.67,Success,false
+TXN-002479,2026-03-21 17:10:53,Utilities,UPI,11906.27,Success,false
+TXN-002480,2025-11-27 21:37:13,Dining,UPI,570.99,Success,false
+TXN-002481,2026-01-27 16:01:48,Utilities,Debit Card,1837.39,Success,false
+TXN-002482,2025-04-09 18:01:47,Electronics,Debit Card,3206.03,Success,false
+TXN-002483,2026-10-29 15:54:36,Groceries,NetBanking,1703.95,Success,true
+TXN-002484,2026-07-16 13:36:03,Travel,Debit Card,55361.47,Success,false
+TXN-002485,2025-04-06 05:20:03,Travel,IMPS,46033.96,Success,false
+TXN-002486,2025-09-24 21:50:50,Travel,Credit Card,61086.30,Success,false
+TXN-002487,2025-06-18 18:32:46,Groceries,Credit Card,4967.56,Success,false
+TXN-002488,2026-07-02 01:21:34,Dining,UPI,1918.76,Success,false
+TXN-002489,2026-05-07 22:28:42,Gaming,UPI,9415.57,Pending,false
+TXN-002490,2026-01-14 16:22:22,Utilities,Debit Card,15528.74,Success,false
+TXN-002491,2026-04-22 05:08:53,Groceries,Credit Card,2580.53,Success,false
+TXN-002492,2026-02-28 16:49:41,Travel,UPI,41940.13,Success,false
+TXN-002493,2025-10-21 19:16:04,Groceries,IMPS,5957.19,Success,false
+TXN-002494,2026-06-26 14:20:40,Utilities,IMPS,1608.65,Success,false
+TXN-002495,2026-10-06 11:23:07,Travel,UPI,74289.72,Success,false
+TXN-002496,2025-01-07 11:31:26,Utilities,UPI,9956.82,Success,false
+TXN-002497,2025-07-21 18:29:07,Groceries,Credit Card,5597.60,Success,false
+TXN-002498,2026-03-23 13:51:02,Dining,UPI,5105.25,Success,false
+TXN-002499,2026-04-17 17:44:58,SaaS,UPI,22397.63,Success,false
+TXN-002500,2026-04-22 15:48:17,Groceries,IMPS,3375.75,Success,false

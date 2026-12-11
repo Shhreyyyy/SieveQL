@@ -1,0 +1,2501 @@
+order_id,order_date,city,category,payment_method,order_value_inr,discount_inr,order_status
+ORD-000001,2025-07-10,Bengaluru,Electronics,Debit Card,4813.49,240.67,Delivered
+ORD-000002,2025-01-25,Mumbai,Sports,UPI,3256.04,227.92,Delivered
+ORD-000003,2026-05-20,Hyderabad,Electronics,UPI,54415.17,6529.82,Delivered
+ORD-000004,2026-08-13,Chennai,Home & Kitchen,Credit Card,28520.64,0.00,Delivered
+ORD-000005,2025-09-19,Mumbai,Apparel,UPI,3133.05,469.96,Delivered
+ORD-000006,2025-02-03,Hyderabad,Home & Kitchen,Credit Card,21526.69,3229.00,Cancelled
+ORD-000007,2026-10-07,Pune,Beauty,COD,1084.34,54.22,Delivered
+ORD-000008,2026-05-29,Bengaluru,Apparel,UPI,8661.66,0.00,Delivered
+ORD-000009,2025-08-04,Delhi,Apparel,Debit Card,10491.27,734.39,Delivered
+ORD-000010,2026-06-30,Kolkata,Home & Kitchen,Credit Card,8123.24,406.16,Delivered
+ORD-000011,2025-05-07,Delhi,Apparel,UPI,6735.78,202.07,Returned
+ORD-000012,2026-10-17,Hyderabad,Sports,UPI,6851.57,342.58,Delivered
+ORD-000013,2025-06-13,Kolkata,Home & Kitchen,Credit Card,14639.60,0.00,Delivered
+ORD-000014,2026-11-19,Kolkata,Apparel,UPI,8106.46,567.45,Delivered
+ORD-000015,2025-07-24,Hyderabad,Apparel,UPI,9118.38,911.84,Delivered
+ORD-000016,2026-01-31,Delhi,Home & Kitchen,Debit Card,8456.91,253.71,Returned
+ORD-000017,2026-06-13,Delhi,Apparel,UPI,7790.14,1168.52,Delivered
+ORD-000018,2026-10-31,Ahmedabad,Beauty,Credit Card,4709.37,470.94,Delivered
+ORD-000019,2026-05-13,Bengaluru,Sports,UPI,21248.79,3187.32,Delivered
+ORD-000020,2025-07-24,Ahmedabad,Electronics,Debit Card,90727.97,10887.36,Delivered
+ORD-000021,2026-10-16,Pune,Electronics,Credit Card,83022.97,4151.15,Delivered
+ORD-000022,2026-02-16,Kolkata,Apparel,Credit Card,6794.98,1019.25,Delivered
+ORD-000023,2026-09-19,Bengaluru,Electronics,UPI,88441.62,13266.24,Returned
+ORD-000024,2026-09-26,Mumbai,Electronics,Debit Card,10422.94,729.61,Delivered
+ORD-000025,2025-05-09,Bengaluru,Apparel,Debit Card,8155.18,815.52,Delivered
+ORD-000026,2026-07-21,Hyderabad,Apparel,Credit Card,11196.72,1679.51,Delivered
+ORD-000027,2025-12-17,Mumbai,Home & Kitchen,UPI,15895.40,1589.54,Delivered
+ORD-000028,2025-06-21,Mumbai,Sports,Credit Card,15911.27,1591.13,Delivered
+ORD-000029,2025-09-14,Mumbai,Electronics,UPI,86251.35,12937.70,Delivered
+ORD-000030,2026-11-17,Pune,Apparel,UPI,6793.34,815.20,Delivered
+ORD-000031,2026-05-27,Delhi,Beauty,UPI,1982.80,0.00,Delivered
+ORD-000032,2025-03-18,Mumbai,Electronics,Credit Card,64786.22,7774.35,Delivered
+ORD-000033,2026-02-21,Delhi,Electronics,UPI,25500.71,765.02,Delivered
+ORD-000034,2025-12-11,Chennai,Apparel,Debit Card,10581.69,0.00,Delivered
+ORD-000035,2026-08-09,Chennai,Sports,UPI,23556.35,0.00,Delivered
+ORD-000036,2025-05-08,Bengaluru,Apparel,COD,10470.55,0.00,Delivered
+ORD-000037,2026-07-22,Ahmedabad,Beauty,Credit Card,2746.26,329.55,Delivered
+ORD-000038,2025-02-15,Pune,Apparel,Credit Card,2845.85,85.38,Delivered
+ORD-000039,2026-01-26,Kolkata,Electronics,Credit Card,7138.17,499.67,Delivered
+ORD-000040,2025-02-23,Pune,Sports,Credit Card,3071.02,92.13,Delivered
+ORD-000041,2025-07-11,Pune,Electronics,UPI,89597.64,8959.76,Delivered
+ORD-000042,2025-07-22,Bengaluru,Sports,Credit Card,16217.65,810.88,Delivered
+ORD-000043,2025-08-22,Delhi,Beauty,COD,1503.57,180.43,Cancelled
+ORD-000044,2025-03-19,Mumbai,Electronics,UPI,44891.41,4489.14,Delivered
+ORD-000045,2025-10-15,Bengaluru,Home & Kitchen,UPI,30949.38,928.48,Delivered
+ORD-000046,2026-05-23,Delhi,Home & Kitchen,Credit Card,21797.04,3269.56,Delivered
+ORD-000047,2025-07-25,Mumbai,Electronics,UPI,89351.03,2680.53,Delivered
+ORD-000048,2026-07-12,Bengaluru,Home & Kitchen,Credit Card,10579.71,317.39,Returned
+ORD-000049,2025-02-09,Mumbai,Sports,UPI,14139.21,2120.88,Delivered
+ORD-000050,2026-05-10,Ahmedabad,Electronics,UPI,33353.98,1000.62,Delivered
+ORD-000051,2025-02-28,Ahmedabad,Beauty,Credit Card,4965.30,0.00,Delivered
+ORD-000052,2026-03-06,Mumbai,Electronics,UPI,79700.04,7970.00,Delivered
+ORD-000053,2026-06-14,Bengaluru,Electronics,UPI,85650.53,2569.52,Delivered
+ORD-000054,2025-05-01,Kolkata,Beauty,UPI,8289.39,994.73,Delivered
+ORD-000055,2025-05-20,Hyderabad,Apparel,UPI,10660.00,0.00,Cancelled
+ORD-000056,2026-06-29,Mumbai,Apparel,Debit Card,3714.90,557.24,Returned
+ORD-000057,2025-09-29,Bengaluru,Apparel,Debit Card,2955.17,206.86,Delivered
+ORD-000058,2025-09-12,Bengaluru,Electronics,UPI,63553.07,4448.71,Delivered
+ORD-000059,2026-06-12,Ahmedabad,Home & Kitchen,Credit Card,22810.38,1596.73,Cancelled
+ORD-000060,2025-05-19,Pune,Electronics,COD,83626.05,4181.30,Delivered
+ORD-000061,2026-09-03,Bengaluru,Sports,Credit Card,12676.68,1521.20,Delivered
+ORD-000062,2025-07-17,Mumbai,Beauty,UPI,7691.01,230.73,Delivered
+ORD-000063,2026-07-27,Hyderabad,Sports,UPI,19513.83,2341.66,Delivered
+ORD-000064,2026-10-21,Mumbai,Home & Kitchen,COD,22187.28,2662.47,Delivered
+ORD-000065,2025-08-18,Delhi,Beauty,UPI,3075.77,369.09,Delivered
+ORD-000066,2026-04-24,Pune,Beauty,UPI,5902.41,177.07,Delivered
+ORD-000067,2026-09-03,Pune,Home & Kitchen,Credit Card,10755.07,752.85,Delivered
+ORD-000068,2026-01-03,Chennai,Beauty,COD,5888.80,588.88,Delivered
+ORD-000069,2026-05-07,Pune,Electronics,UPI,28750.24,3450.03,Cancelled
+ORD-000070,2026-09-19,Mumbai,Apparel,UPI,8302.59,249.08,Delivered
+ORD-000071,2025-02-26,Delhi,Beauty,COD,5370.76,805.61,Delivered
+ORD-000072,2025-04-25,Pune,Beauty,UPI,4429.74,132.89,Delivered
+ORD-000073,2025-05-17,Chennai,Electronics,Credit Card,74503.89,2235.12,Delivered
+ORD-000074,2025-04-05,Delhi,Sports,Debit Card,7653.27,1147.99,Delivered
+ORD-000075,2026-11-24,Delhi,Sports,Debit Card,17036.76,2555.51,Returned
+ORD-000076,2025-12-13,Kolkata,Beauty,Debit Card,7136.08,713.61,Delivered
+ORD-000077,2026-05-11,Bengaluru,Home & Kitchen,Debit Card,26560.41,3984.06,Delivered
+ORD-000078,2026-07-09,Bengaluru,Apparel,UPI,3802.95,0.00,Delivered
+ORD-000079,2025-06-29,Bengaluru,Sports,UPI,3083.65,92.51,Delivered
+ORD-000080,2025-12-28,Delhi,Beauty,UPI,3731.17,373.12,Delivered
+ORD-000081,2026-10-28,Kolkata,Sports,Credit Card,26538.28,0.00,Delivered
+ORD-000082,2026-10-25,Kolkata,Home & Kitchen,Debit Card,11152.83,780.70,Delivered
+ORD-000083,2026-01-15,Bengaluru,Sports,UPI,22576.43,677.29,Delivered
+ORD-000084,2025-11-11,Hyderabad,Home & Kitchen,Debit Card,23741.70,3561.26,Returned
+ORD-000085,2026-04-05,Pune,Sports,UPI,15374.75,1076.23,Delivered
+ORD-000086,2025-02-09,Bengaluru,Apparel,UPI,10495.42,314.86,Delivered
+ORD-000087,2025-08-05,Hyderabad,Home & Kitchen,Debit Card,26881.81,1881.73,Delivered
+ORD-000088,2026-02-23,Mumbai,Electronics,COD,46003.38,5520.41,Delivered
+ORD-000089,2025-02-01,Hyderabad,Electronics,COD,74764.06,8971.69,Delivered
+ORD-000090,2025-04-09,Delhi,Electronics,UPI,59973.55,1799.21,Cancelled
+ORD-000091,2025-10-14,Mumbai,Beauty,Credit Card,6080.69,912.10,Delivered
+ORD-000092,2025-08-30,Mumbai,Electronics,UPI,74445.75,2233.37,Delivered
+ORD-000093,2025-06-04,Mumbai,Beauty,Credit Card,3643.07,437.17,Delivered
+ORD-000094,2026-10-23,Hyderabad,Electronics,Debit Card,66990.35,3349.52,Delivered
+ORD-000095,2026-02-18,Delhi,Sports,UPI,22109.42,1105.47,Delivered
+ORD-000096,2026-10-01,Delhi,Home & Kitchen,UPI,1430.17,100.11,Delivered
+ORD-000097,2025-05-17,Hyderabad,Beauty,COD,6143.83,430.07,Delivered
+ORD-000098,2025-12-05,Chennai,Sports,Credit Card,21892.78,1532.49,Delivered
+ORD-000099,2025-08-05,Kolkata,Apparel,UPI,10087.26,0.00,Delivered
+ORD-000100,2025-01-23,Delhi,Sports,UPI,19007.91,950.40,Delivered
+ORD-000101,2025-08-06,Kolkata,Home & Kitchen,Credit Card,28126.30,1406.32,Delivered
+ORD-000102,2025-03-08,Bengaluru,Electronics,UPI,50288.02,1508.64,Delivered
+ORD-000103,2026-07-07,Delhi,Apparel,Debit Card,8503.89,1020.47,Delivered
+ORD-000104,2025-08-26,Pune,Apparel,UPI,5269.73,158.09,Delivered
+ORD-000105,2026-03-04,Bengaluru,Home & Kitchen,Credit Card,15467.13,1856.06,Delivered
+ORD-000106,2025-05-30,Bengaluru,Home & Kitchen,Debit Card,8838.29,1060.59,Cancelled
+ORD-000107,2026-01-12,Bengaluru,Apparel,Credit Card,2864.41,343.73,Delivered
+ORD-000108,2026-10-09,Mumbai,Sports,UPI,8569.26,0.00,Delivered
+ORD-000109,2025-08-02,Mumbai,Electronics,UPI,67991.71,2039.75,Delivered
+ORD-000110,2026-01-17,Mumbai,Apparel,UPI,7907.93,1186.19,Delivered
+ORD-000111,2025-02-09,Bengaluru,Beauty,Debit Card,3995.77,119.87,Delivered
+ORD-000112,2026-03-25,Pune,Electronics,UPI,39565.44,0.00,Delivered
+ORD-000113,2025-07-12,Mumbai,Sports,Debit Card,26621.30,0.00,Delivered
+ORD-000114,2025-10-23,Delhi,Sports,UPI,7016.12,701.61,Returned
+ORD-000115,2025-02-16,Pune,Beauty,Debit Card,2908.31,290.83,Cancelled
+ORD-000116,2026-05-28,Mumbai,Apparel,UPI,7768.32,388.42,Delivered
+ORD-000117,2026-06-20,Pune,Apparel,UPI,730.24,51.12,Delivered
+ORD-000118,2025-02-25,Hyderabad,Home & Kitchen,COD,24901.58,1743.11,Delivered
+ORD-000119,2025-11-27,Mumbai,Sports,UPI,18818.06,564.54,Delivered
+ORD-000120,2025-02-16,Mumbai,Home & Kitchen,UPI,29105.46,0.00,Delivered
+ORD-000121,2025-04-07,Delhi,Sports,UPI,25864.32,1810.50,Delivered
+ORD-000122,2025-12-07,Mumbai,Home & Kitchen,UPI,18016.05,1261.12,Delivered
+ORD-000123,2025-03-12,Bengaluru,Home & Kitchen,Credit Card,21526.26,0.00,Returned
+ORD-000124,2026-06-07,Chennai,Sports,Credit Card,26666.31,3999.95,Delivered
+ORD-000125,2025-12-10,Kolkata,Apparel,UPI,6016.66,722.00,Delivered
+ORD-000126,2025-09-28,Delhi,Beauty,UPI,8250.89,577.56,Delivered
+ORD-000127,2026-01-20,Bengaluru,Apparel,COD,4426.78,531.21,Delivered
+ORD-000128,2025-09-02,Bengaluru,Sports,UPI,1894.49,0.00,Delivered
+ORD-000129,2026-05-26,Chennai,Sports,UPI,23255.53,0.00,Delivered
+ORD-000130,2026-01-23,Pune,Sports,Debit Card,10704.22,1605.63,Delivered
+ORD-000131,2025-12-07,Kolkata,Sports,Credit Card,4450.46,222.52,Delivered
+ORD-000132,2025-05-04,Bengaluru,Sports,UPI,22561.40,2707.37,Delivered
+ORD-000133,2025-12-25,Ahmedabad,Apparel,Credit Card,11912.51,0.00,Delivered
+ORD-000134,2025-11-19,Chennai,Home & Kitchen,COD,18301.65,915.08,Delivered
+ORD-000135,2026-04-11,Delhi,Sports,Debit Card,4819.80,144.59,Returned
+ORD-000136,2025-11-19,Bengaluru,Home & Kitchen,Debit Card,27270.95,4090.64,Delivered
+ORD-000137,2026-10-13,Pune,Electronics,COD,28662.61,1433.13,Delivered
+ORD-000138,2025-09-26,Bengaluru,Apparel,Debit Card,5745.99,402.22,Delivered
+ORD-000139,2025-07-05,Pune,Home & Kitchen,UPI,30566.46,3667.98,Delivered
+ORD-000140,2026-07-02,Kolkata,Electronics,UPI,31931.31,2235.19,Cancelled
+ORD-000141,2025-04-09,Delhi,Apparel,Credit Card,6297.21,0.00,Returned
+ORD-000142,2025-01-12,Hyderabad,Beauty,UPI,1252.68,87.69,Delivered
+ORD-000143,2025-07-25,Bengaluru,Apparel,Credit Card,1545.56,231.83,Delivered
+ORD-000144,2026-02-19,Bengaluru,Home & Kitchen,UPI,29979.61,4496.94,Delivered
+ORD-000145,2026-04-25,Mumbai,Beauty,Credit Card,7472.68,0.00,Returned
+ORD-000146,2025-03-18,Hyderabad,Apparel,Credit Card,9138.46,639.69,Delivered
+ORD-000147,2025-02-05,Bengaluru,Apparel,UPI,8542.21,0.00,Delivered
+ORD-000148,2025-11-17,Pune,Beauty,Debit Card,1621.84,162.18,Delivered
+ORD-000149,2026-04-27,Hyderabad,Electronics,Credit Card,58877.99,4121.46,Delivered
+ORD-000150,2025-12-23,Bengaluru,Apparel,UPI,5910.99,295.55,Delivered
+ORD-000151,2025-02-27,Delhi,Home & Kitchen,UPI,24038.77,721.16,Delivered
+ORD-000152,2026-10-19,Bengaluru,Beauty,COD,6007.02,420.49,Returned
+ORD-000153,2025-10-06,Pune,Electronics,COD,24441.53,2444.15,Delivered
+ORD-000154,2026-11-03,Hyderabad,Beauty,Debit Card,2659.57,265.96,Delivered
+ORD-000155,2025-08-11,Hyderabad,Sports,UPI,21094.17,3164.13,Delivered
+ORD-000156,2025-07-14,Hyderabad,Apparel,Credit Card,7893.78,789.38,Delivered
+ORD-000157,2026-05-18,Mumbai,Apparel,Debit Card,7799.20,935.90,Delivered
+ORD-000158,2025-08-18,Bengaluru,Home & Kitchen,UPI,25900.23,0.00,Delivered
+ORD-000159,2026-02-17,Delhi,Sports,UPI,24652.08,1232.60,Delivered
+ORD-000160,2026-08-03,Kolkata,Beauty,Debit Card,8237.44,411.87,Delivered
+ORD-000161,2026-10-31,Hyderabad,Electronics,Credit Card,15520.02,465.60,Delivered
+ORD-000162,2025-11-03,Mumbai,Sports,Credit Card,10812.50,1621.88,Delivered
+ORD-000163,2026-05-11,Ahmedabad,Home & Kitchen,UPI,20875.04,3131.26,Delivered
+ORD-000164,2025-09-12,Kolkata,Electronics,UPI,59808.09,5980.81,Delivered
+ORD-000165,2026-05-20,Delhi,Beauty,UPI,7770.57,388.53,Cancelled
+ORD-000166,2025-03-17,Bengaluru,Home & Kitchen,Credit Card,34861.53,0.00,Delivered
+ORD-000167,2026-06-25,Ahmedabad,Home & Kitchen,UPI,23796.53,2855.58,Delivered
+ORD-000168,2025-03-18,Chennai,Apparel,Credit Card,10705.18,1284.62,Cancelled
+ORD-000169,2025-06-18,Delhi,Home & Kitchen,COD,2112.35,105.62,Returned
+ORD-000170,2026-02-27,Kolkata,Electronics,Credit Card,93235.81,4661.79,Delivered
+ORD-000171,2026-10-21,Chennai,Home & Kitchen,UPI,7453.49,0.00,Delivered
+ORD-000172,2026-09-04,Bengaluru,Sports,COD,27216.63,0.00,Delivered
+ORD-000173,2026-03-07,Bengaluru,Apparel,UPI,1475.29,221.29,Returned
+ORD-000174,2026-04-08,Mumbai,Home & Kitchen,Debit Card,27328.53,4099.28,Delivered
+ORD-000175,2025-05-16,Mumbai,Apparel,Debit Card,6804.43,1020.66,Delivered
+ORD-000176,2026-04-03,Bengaluru,Home & Kitchen,UPI,27859.48,835.78,Delivered
+ORD-000177,2025-02-19,Delhi,Beauty,Debit Card,4684.99,562.20,Delivered
+ORD-000178,2026-04-23,Mumbai,Electronics,Debit Card,44310.50,1329.32,Returned
+ORD-000179,2025-01-25,Mumbai,Sports,UPI,9074.18,1088.90,Delivered
+ORD-000180,2025-02-27,Kolkata,Electronics,UPI,47849.87,3349.49,Delivered
+ORD-000181,2026-03-31,Delhi,Apparel,UPI,3807.68,456.92,Cancelled
+ORD-000182,2026-04-16,Delhi,Sports,Debit Card,8891.73,889.17,Delivered
+ORD-000183,2025-12-01,Delhi,Sports,UPI,20434.76,613.04,Delivered
+ORD-000184,2025-03-15,Bengaluru,Beauty,UPI,3659.78,439.17,Delivered
+ORD-000185,2025-02-22,Mumbai,Apparel,UPI,8461.08,592.28,Delivered
+ORD-000186,2025-02-16,Pune,Home & Kitchen,Credit Card,28600.16,2860.02,Delivered
+ORD-000187,2026-06-01,Ahmedabad,Electronics,UPI,40499.80,6074.97,Returned
+ORD-000188,2025-08-31,Bengaluru,Electronics,Credit Card,92076.87,9207.69,Delivered
+ORD-000189,2025-09-29,Chennai,Beauty,UPI,2255.17,0.00,Delivered
+ORD-000190,2026-10-19,Pune,Sports,Debit Card,7028.91,492.02,Delivered
+ORD-000191,2026-10-07,Hyderabad,Sports,UPI,1611.48,193.38,Delivered
+ORD-000192,2025-01-05,Mumbai,Home & Kitchen,UPI,32332.28,1616.61,Delivered
+ORD-000193,2025-01-24,Mumbai,Electronics,Credit Card,15623.41,1874.81,Delivered
+ORD-000194,2025-08-31,Hyderabad,Beauty,Debit Card,3194.21,159.71,Delivered
+ORD-000195,2025-05-03,Hyderabad,Electronics,UPI,84209.15,2526.27,Delivered
+ORD-000196,2026-04-17,Delhi,Beauty,UPI,5778.61,404.50,Delivered
+ORD-000197,2025-08-09,Hyderabad,Electronics,Credit Card,34428.49,0.00,Delivered
+ORD-000198,2026-04-11,Mumbai,Home & Kitchen,UPI,2544.19,178.09,Cancelled
+ORD-000199,2025-09-12,Mumbai,Apparel,Credit Card,9335.02,466.75,Delivered
+ORD-000200,2025-06-28,Delhi,Apparel,Debit Card,4996.34,599.56,Delivered
+ORD-000201,2025-02-02,Delhi,Electronics,UPI,39229.08,4707.49,Delivered
+ORD-000202,2025-11-11,Hyderabad,Home & Kitchen,UPI,20575.81,2057.58,Delivered
+ORD-000203,2026-09-15,Ahmedabad,Electronics,UPI,91873.47,2756.20,Delivered
+ORD-000204,2025-03-24,Bengaluru,Home & Kitchen,Credit Card,3996.42,599.46,Delivered
+ORD-000205,2025-09-21,Bengaluru,Beauty,Debit Card,7457.72,894.93,Delivered
+ORD-000206,2026-08-26,Bengaluru,Electronics,Credit Card,51580.95,1547.43,Delivered
+ORD-000207,2025-07-18,Mumbai,Apparel,Credit Card,3369.84,101.10,Delivered
+ORD-000208,2026-05-03,Delhi,Electronics,Debit Card,18886.02,2832.90,Delivered
+ORD-000209,2026-05-15,Pune,Beauty,Credit Card,5933.12,593.31,Returned
+ORD-000210,2025-12-31,Delhi,Home & Kitchen,UPI,6132.55,0.00,Delivered
+ORD-000211,2025-08-30,Delhi,Electronics,UPI,35054.66,0.00,Delivered
+ORD-000212,2026-10-27,Mumbai,Home & Kitchen,Credit Card,3608.85,541.33,Delivered
+ORD-000213,2026-07-28,Kolkata,Sports,UPI,15921.97,2388.30,Delivered
+ORD-000214,2026-01-25,Mumbai,Apparel,UPI,4333.25,303.33,Delivered
+ORD-000215,2026-01-27,Pune,Home & Kitchen,UPI,34401.11,0.00,Delivered
+ORD-000216,2025-05-04,Bengaluru,Beauty,COD,4668.75,466.88,Delivered
+ORD-000217,2026-09-06,Pune,Home & Kitchen,UPI,24082.52,0.00,Delivered
+ORD-000218,2025-07-15,Hyderabad,Sports,Credit Card,19284.08,964.20,Returned
+ORD-000219,2026-05-31,Mumbai,Apparel,UPI,4466.99,446.70,Cancelled
+ORD-000220,2025-03-07,Bengaluru,Beauty,UPI,1488.06,178.57,Delivered
+ORD-000221,2026-07-28,Ahmedabad,Apparel,COD,8272.32,1240.85,Delivered
+ORD-000222,2025-10-09,Bengaluru,Beauty,COD,4543.33,0.00,Delivered
+ORD-000223,2025-05-01,Mumbai,Beauty,Debit Card,1995.64,59.87,Delivered
+ORD-000224,2025-01-30,Pune,Sports,Debit Card,23531.75,2353.18,Delivered
+ORD-000225,2025-05-21,Chennai,Sports,Debit Card,11109.11,333.27,Delivered
+ORD-000226,2025-11-16,Bengaluru,Apparel,Credit Card,8849.37,0.00,Cancelled
+ORD-000227,2026-09-01,Delhi,Sports,Credit Card,8621.55,1034.59,Delivered
+ORD-000228,2025-10-13,Hyderabad,Beauty,Credit Card,7726.99,231.81,Delivered
+ORD-000229,2026-02-14,Delhi,Home & Kitchen,UPI,27456.22,2745.62,Delivered
+ORD-000230,2025-02-10,Pune,Sports,Debit Card,4650.60,232.53,Delivered
+ORD-000231,2026-10-24,Mumbai,Electronics,UPI,68304.59,6830.46,Delivered
+ORD-000232,2026-10-08,Delhi,Beauty,COD,7737.71,232.13,Delivered
+ORD-000233,2025-11-19,Mumbai,Beauty,Credit Card,7571.27,0.00,Delivered
+ORD-000234,2025-09-05,Kolkata,Electronics,Debit Card,37179.42,0.00,Delivered
+ORD-000235,2026-10-07,Delhi,Apparel,Debit Card,2254.88,112.74,Delivered
+ORD-000236,2025-03-03,Mumbai,Beauty,UPI,4061.24,0.00,Delivered
+ORD-000237,2026-08-26,Bengaluru,Sports,UPI,15202.61,0.00,Delivered
+ORD-000238,2025-12-22,Mumbai,Beauty,Debit Card,5593.56,559.36,Delivered
+ORD-000239,2026-03-23,Bengaluru,Sports,UPI,1345.40,134.54,Delivered
+ORD-000240,2025-11-20,Mumbai,Sports,Credit Card,10461.31,1046.13,Delivered
+ORD-000241,2026-02-27,Delhi,Home & Kitchen,COD,3301.10,330.11,Delivered
+ORD-000242,2026-05-09,Bengaluru,Beauty,UPI,7480.32,0.00,Delivered
+ORD-000243,2025-07-07,Hyderabad,Home & Kitchen,Credit Card,27809.68,1390.48,Delivered
+ORD-000244,2026-03-01,Bengaluru,Home & Kitchen,Credit Card,5535.93,276.80,Delivered
+ORD-000245,2026-05-06,Mumbai,Beauty,UPI,8345.59,584.19,Delivered
+ORD-000246,2025-02-04,Chennai,Beauty,COD,747.72,22.43,Delivered
+ORD-000247,2026-02-26,Delhi,Home & Kitchen,UPI,18523.04,2778.46,Delivered
+ORD-000248,2025-02-07,Chennai,Home & Kitchen,UPI,13137.12,1970.57,Delivered
+ORD-000249,2026-08-01,Delhi,Home & Kitchen,COD,15856.35,1109.94,Delivered
+ORD-000250,2025-10-13,Kolkata,Apparel,Credit Card,6307.10,441.50,Delivered
+ORD-000251,2026-10-01,Mumbai,Beauty,UPI,1085.36,108.54,Delivered
+ORD-000252,2025-12-13,Pune,Home & Kitchen,UPI,23471.25,1173.56,Delivered
+ORD-000253,2026-11-07,Kolkata,Home & Kitchen,Credit Card,16202.41,1944.29,Delivered
+ORD-000254,2025-11-12,Bengaluru,Electronics,Debit Card,9441.31,1132.96,Delivered
+ORD-000255,2026-06-11,Chennai,Electronics,UPI,15707.10,1570.71,Delivered
+ORD-000256,2025-01-26,Pune,Home & Kitchen,Credit Card,13313.12,1331.31,Cancelled
+ORD-000257,2026-03-22,Mumbai,Home & Kitchen,UPI,16093.94,0.00,Delivered
+ORD-000258,2025-01-21,Hyderabad,Home & Kitchen,Credit Card,9486.80,0.00,Delivered
+ORD-000259,2025-07-22,Hyderabad,Sports,UPI,4091.32,613.70,Delivered
+ORD-000260,2026-10-25,Mumbai,Beauty,UPI,2061.44,61.84,Delivered
+ORD-000261,2025-09-06,Pune,Electronics,Credit Card,77472.47,11620.87,Delivered
+ORD-000262,2025-05-03,Hyderabad,Home & Kitchen,COD,31305.28,4695.79,Delivered
+ORD-000263,2025-06-06,Chennai,Home & Kitchen,UPI,18297.70,0.00,Delivered
+ORD-000264,2025-12-30,Chennai,Home & Kitchen,Credit Card,19836.73,991.84,Delivered
+ORD-000265,2026-07-11,Hyderabad,Electronics,Credit Card,8581.70,600.72,Delivered
+ORD-000266,2026-05-14,Mumbai,Sports,UPI,2898.64,144.93,Delivered
+ORD-000267,2026-03-05,Pune,Apparel,UPI,10620.95,1593.14,Cancelled
+ORD-000268,2025-02-13,Chennai,Beauty,Credit Card,4498.05,674.71,Delivered
+ORD-000269,2025-06-25,Bengaluru,Apparel,COD,4346.07,521.53,Returned
+ORD-000270,2026-03-04,Bengaluru,Electronics,Credit Card,25680.99,3081.72,Delivered
+ORD-000271,2026-04-05,Ahmedabad,Electronics,UPI,48988.02,1469.64,Delivered
+ORD-000272,2025-02-01,Chennai,Sports,UPI,10049.49,1004.95,Delivered
+ORD-000273,2026-08-19,Pune,Sports,Credit Card,8072.18,242.17,Delivered
+ORD-000274,2026-01-11,Bengaluru,Sports,Debit Card,8750.10,437.51,Delivered
+ORD-000275,2025-05-03,Delhi,Beauty,Credit Card,1037.43,0.00,Delivered
+ORD-000276,2026-07-12,Bengaluru,Sports,COD,4793.42,719.01,Delivered
+ORD-000277,2026-02-04,Pune,Beauty,UPI,1502.67,75.13,Delivered
+ORD-000278,2025-03-17,Mumbai,Home & Kitchen,COD,16286.26,488.59,Returned
+ORD-000279,2025-05-05,Chennai,Beauty,COD,2448.58,367.29,Delivered
+ORD-000280,2026-02-04,Delhi,Apparel,Debit Card,9323.27,652.63,Delivered
+ORD-000281,2025-12-22,Ahmedabad,Electronics,UPI,89934.03,8993.40,Delivered
+ORD-000282,2026-11-17,Chennai,Electronics,Credit Card,28525.46,2852.55,Delivered
+ORD-000283,2025-04-15,Kolkata,Electronics,Credit Card,80863.44,5660.44,Delivered
+ORD-000284,2026-03-19,Pune,Home & Kitchen,UPI,2538.24,0.00,Delivered
+ORD-000285,2026-03-04,Bengaluru,Beauty,COD,4509.26,676.39,Delivered
+ORD-000286,2025-11-02,Bengaluru,Electronics,COD,14401.36,0.00,Delivered
+ORD-000287,2026-04-13,Delhi,Home & Kitchen,Credit Card,26668.82,800.06,Delivered
+ORD-000288,2026-01-03,Delhi,Apparel,UPI,8763.59,1314.54,Returned
+ORD-000289,2025-09-05,Mumbai,Apparel,COD,4406.01,440.60,Delivered
+ORD-000290,2026-10-06,Delhi,Home & Kitchen,Credit Card,21186.64,2118.66,Delivered
+ORD-000291,2025-09-15,Hyderabad,Beauty,COD,7016.78,350.84,Delivered
+ORD-000292,2026-05-25,Chennai,Electronics,Debit Card,57714.14,2885.71,Delivered
+ORD-000293,2026-02-12,Pune,Electronics,Credit Card,56475.90,1694.28,Returned
+ORD-000294,2025-01-25,Pune,Apparel,Credit Card,9984.77,299.54,Delivered
+ORD-000295,2025-11-17,Hyderabad,Beauty,UPI,2975.22,89.26,Delivered
+ORD-000296,2026-07-19,Mumbai,Beauty,UPI,7476.18,897.14,Delivered
+ORD-000297,2026-02-13,Bengaluru,Home & Kitchen,COD,34936.18,2445.53,Delivered
+ORD-000298,2026-06-09,Hyderabad,Sports,Credit Card,10177.06,508.85,Delivered
+ORD-000299,2025-07-11,Bengaluru,Home & Kitchen,UPI,21742.60,652.28,Cancelled
+ORD-000300,2025-06-10,Hyderabad,Home & Kitchen,Credit Card,27219.93,3266.39,Delivered
+ORD-000301,2026-07-15,Bengaluru,Sports,UPI,26203.28,3930.49,Delivered
+ORD-000302,2026-09-28,Bengaluru,Beauty,Debit Card,7660.87,536.26,Delivered
+ORD-000303,2025-03-03,Bengaluru,Electronics,UPI,29105.81,3492.70,Delivered
+ORD-000304,2026-02-23,Bengaluru,Beauty,Credit Card,2172.59,325.89,Delivered
+ORD-000305,2025-07-05,Bengaluru,Electronics,Credit Card,59450.13,5945.01,Delivered
+ORD-000306,2025-09-14,Hyderabad,Apparel,UPI,1293.15,90.52,Delivered
+ORD-000307,2025-11-13,Pune,Electronics,COD,91717.99,2751.54,Delivered
+ORD-000308,2025-09-07,Bengaluru,Apparel,UPI,9241.79,462.09,Delivered
+ORD-000309,2026-07-16,Chennai,Sports,UPI,7193.17,863.18,Returned
+ORD-000310,2025-01-29,Ahmedabad,Beauty,UPI,7552.07,226.56,Delivered
+ORD-000311,2025-08-20,Pune,Home & Kitchen,UPI,30809.27,0.00,Cancelled
+ORD-000312,2026-02-26,Delhi,Home & Kitchen,COD,16447.87,1973.74,Delivered
+ORD-000313,2026-09-21,Mumbai,Sports,UPI,13583.36,407.50,Delivered
+ORD-000314,2026-07-27,Bengaluru,Home & Kitchen,UPI,25432.34,0.00,Delivered
+ORD-000315,2026-05-12,Kolkata,Apparel,Debit Card,2683.09,402.46,Delivered
+ORD-000316,2025-05-24,Ahmedabad,Electronics,UPI,39577.08,0.00,Cancelled
+ORD-000317,2025-12-13,Hyderabad,Electronics,COD,26622.64,798.68,Delivered
+ORD-000318,2025-10-07,Hyderabad,Sports,UPI,1209.91,145.19,Delivered
+ORD-000319,2026-01-26,Kolkata,Home & Kitchen,COD,6430.37,771.64,Delivered
+ORD-000320,2025-10-13,Pune,Electronics,UPI,61580.80,3079.04,Delivered
+ORD-000321,2025-10-18,Delhi,Apparel,Credit Card,5841.26,584.13,Delivered
+ORD-000322,2025-06-19,Hyderabad,Sports,Credit Card,22634.06,3395.11,Delivered
+ORD-000323,2026-07-01,Bengaluru,Electronics,COD,51109.37,5110.94,Delivered
+ORD-000324,2026-03-21,Delhi,Sports,UPI,25368.27,761.05,Returned
+ORD-000325,2026-07-11,Pune,Beauty,UPI,1385.73,41.57,Delivered
+ORD-000326,2025-11-19,Delhi,Electronics,UPI,44442.49,4444.25,Delivered
+ORD-000327,2025-07-17,Chennai,Home & Kitchen,Debit Card,25591.52,1791.41,Delivered
+ORD-000328,2025-02-19,Delhi,Electronics,UPI,41692.01,5003.04,Returned
+ORD-000329,2025-05-20,Hyderabad,Beauty,Debit Card,705.47,49.38,Cancelled
+ORD-000330,2025-12-15,Chennai,Beauty,COD,3464.41,242.51,Delivered
+ORD-000331,2025-09-28,Mumbai,Sports,COD,4504.02,675.60,Delivered
+ORD-000332,2026-10-11,Mumbai,Apparel,UPI,8924.80,267.74,Delivered
+ORD-000333,2026-10-02,Bengaluru,Sports,UPI,12393.87,867.57,Delivered
+ORD-000334,2026-08-18,Mumbai,Apparel,Debit Card,11292.74,1355.13,Delivered
+ORD-000335,2025-03-20,Pune,Electronics,UPI,24761.63,0.00,Delivered
+ORD-000336,2025-11-09,Delhi,Electronics,Credit Card,25137.91,0.00,Delivered
+ORD-000337,2025-07-01,Chennai,Electronics,Debit Card,15462.54,773.13,Delivered
+ORD-000338,2025-09-07,Bengaluru,Sports,Debit Card,21835.79,3275.37,Cancelled
+ORD-000339,2025-08-02,Mumbai,Sports,COD,6890.26,344.51,Returned
+ORD-000340,2026-03-08,Delhi,Apparel,COD,7773.72,544.16,Cancelled
+ORD-000341,2026-06-25,Delhi,Beauty,UPI,6775.73,338.79,Delivered
+ORD-000342,2025-06-25,Bengaluru,Sports,Credit Card,13732.36,2059.85,Delivered
+ORD-000343,2026-03-09,Delhi,Electronics,UPI,54520.70,3816.45,Delivered
+ORD-000344,2026-10-20,Bengaluru,Home & Kitchen,Credit Card,22988.00,1609.16,Delivered
+ORD-000345,2026-04-15,Pune,Electronics,Debit Card,27332.70,3279.92,Delivered
+ORD-000346,2025-06-18,Delhi,Sports,Debit Card,20528.67,2052.87,Delivered
+ORD-000347,2026-07-30,Mumbai,Electronics,COD,22092.22,662.77,Delivered
+ORD-000348,2025-06-08,Delhi,Apparel,UPI,8560.58,1027.27,Delivered
+ORD-000349,2026-05-19,Bengaluru,Home & Kitchen,UPI,13942.50,1394.25,Delivered
+ORD-000350,2026-07-16,Delhi,Beauty,Debit Card,4201.33,630.20,Returned
+ORD-000351,2026-03-13,Chennai,Home & Kitchen,Debit Card,11639.35,0.00,Delivered
+ORD-000352,2026-07-14,Delhi,Sports,UPI,26231.95,2623.20,Delivered
+ORD-000353,2026-01-23,Delhi,Beauty,COD,5036.81,151.10,Delivered
+ORD-000354,2026-07-29,Delhi,Beauty,UPI,8230.39,987.65,Delivered
+ORD-000355,2026-01-15,Mumbai,Apparel,COD,2281.53,228.15,Cancelled
+ORD-000356,2026-10-20,Mumbai,Electronics,Debit Card,50964.86,7644.73,Delivered
+ORD-000357,2026-05-05,Bengaluru,Electronics,Credit Card,40646.28,6096.94,Delivered
+ORD-000358,2026-04-25,Pune,Sports,COD,13257.86,0.00,Returned
+ORD-000359,2026-03-05,Delhi,Beauty,UPI,576.64,57.66,Delivered
+ORD-000360,2026-01-26,Chennai,Sports,Credit Card,27389.69,0.00,Delivered
+ORD-000361,2026-02-12,Mumbai,Apparel,UPI,1909.29,0.00,Delivered
+ORD-000362,2025-03-03,Bengaluru,Home & Kitchen,UPI,10089.04,706.23,Delivered
+ORD-000363,2026-10-21,Mumbai,Apparel,COD,4089.71,613.46,Delivered
+ORD-000364,2025-10-20,Delhi,Electronics,UPI,11148.80,780.42,Delivered
+ORD-000365,2025-12-04,Pune,Apparel,UPI,1634.35,245.15,Cancelled
+ORD-000366,2025-06-28,Bengaluru,Electronics,Debit Card,85268.19,0.00,Returned
+ORD-000367,2026-06-16,Kolkata,Beauty,COD,2632.32,0.00,Delivered
+ORD-000368,2025-09-02,Mumbai,Electronics,UPI,19090.29,2863.54,Delivered
+ORD-000369,2025-05-07,Pune,Beauty,Credit Card,7927.44,396.37,Returned
+ORD-000370,2026-07-29,Mumbai,Sports,COD,9889.88,1483.48,Delivered
+ORD-000371,2025-02-11,Mumbai,Sports,UPI,21101.87,1055.09,Delivered
+ORD-000372,2025-11-05,Ahmedabad,Sports,UPI,21740.05,2174.01,Delivered
+ORD-000373,2026-03-06,Ahmedabad,Beauty,UPI,4399.36,219.97,Delivered
+ORD-000374,2025-08-18,Chennai,Beauty,Credit Card,1139.84,113.98,Delivered
+ORD-000375,2026-05-08,Mumbai,Apparel,UPI,4994.00,749.10,Delivered
+ORD-000376,2025-12-12,Bengaluru,Electronics,UPI,2980.56,149.03,Delivered
+ORD-000377,2026-03-07,Delhi,Apparel,UPI,5570.07,557.01,Delivered
+ORD-000378,2026-09-02,Bengaluru,Sports,UPI,3422.04,342.20,Delivered
+ORD-000379,2026-03-11,Kolkata,Beauty,COD,6722.31,806.68,Delivered
+ORD-000380,2025-04-18,Bengaluru,Apparel,UPI,8444.07,253.32,Delivered
+ORD-000381,2025-08-21,Delhi,Apparel,UPI,5611.84,392.83,Delivered
+ORD-000382,2026-04-07,Pune,Apparel,UPI,8846.16,619.23,Delivered
+ORD-000383,2026-10-16,Pune,Electronics,Debit Card,90266.17,4513.31,Delivered
+ORD-000384,2026-10-30,Pune,Home & Kitchen,Credit Card,15640.95,2346.14,Delivered
+ORD-000385,2026-01-08,Bengaluru,Sports,COD,26571.26,797.14,Cancelled
+ORD-000386,2026-01-17,Ahmedabad,Home & Kitchen,Debit Card,25985.73,3118.29,Delivered
+ORD-000387,2025-10-11,Mumbai,Home & Kitchen,Credit Card,28760.81,2013.26,Delivered
+ORD-000388,2026-03-04,Mumbai,Sports,Credit Card,5776.03,866.40,Cancelled
+ORD-000389,2026-10-08,Hyderabad,Apparel,Debit Card,5654.54,282.73,Delivered
+ORD-000390,2026-05-07,Bengaluru,Beauty,UPI,5867.47,176.02,Delivered
+ORD-000391,2025-12-15,Ahmedabad,Beauty,UPI,6802.07,0.00,Delivered
+ORD-000392,2026-06-22,Delhi,Sports,UPI,25926.73,3889.01,Cancelled
+ORD-000393,2025-03-26,Hyderabad,Sports,Credit Card,16992.52,0.00,Delivered
+ORD-000394,2026-06-11,Pune,Sports,COD,2100.44,252.05,Delivered
+ORD-000395,2025-07-20,Bengaluru,Beauty,Debit Card,1302.85,0.00,Delivered
+ORD-000396,2025-10-31,Delhi,Sports,Credit Card,6889.96,344.50,Delivered
+ORD-000397,2026-01-10,Mumbai,Apparel,UPI,4598.13,0.00,Cancelled
+ORD-000398,2025-04-21,Bengaluru,Electronics,UPI,79396.89,9527.63,Delivered
+ORD-000399,2025-03-17,Delhi,Sports,Credit Card,13987.29,979.11,Delivered
+ORD-000400,2025-03-31,Mumbai,Home & Kitchen,UPI,2519.22,302.31,Delivered
+ORD-000401,2025-07-09,Delhi,Apparel,Credit Card,11208.12,1344.97,Delivered
+ORD-000402,2026-09-12,Delhi,Beauty,UPI,8165.62,244.97,Delivered
+ORD-000403,2026-04-22,Kolkata,Beauty,UPI,3634.44,436.13,Delivered
+ORD-000404,2025-08-05,Hyderabad,Electronics,Debit Card,67688.04,2030.64,Delivered
+ORD-000405,2025-05-26,Bengaluru,Electronics,UPI,76453.97,7645.40,Delivered
+ORD-000406,2025-09-01,Pune,Beauty,Credit Card,4698.11,563.77,Delivered
+ORD-000407,2026-04-25,Mumbai,Home & Kitchen,Credit Card,12967.49,907.72,Delivered
+ORD-000408,2025-04-15,Bengaluru,Sports,UPI,16893.56,2027.23,Delivered
+ORD-000409,2025-10-29,Delhi,Home & Kitchen,UPI,24576.84,2457.68,Delivered
+ORD-000410,2026-06-23,Kolkata,Apparel,COD,6199.37,619.94,Delivered
+ORD-000411,2025-05-26,Bengaluru,Apparel,UPI,6232.95,186.99,Delivered
+ORD-000412,2025-04-17,Mumbai,Home & Kitchen,UPI,33362.63,2335.38,Delivered
+ORD-000413,2025-11-19,Hyderabad,Beauty,UPI,3743.53,262.05,Delivered
+ORD-000414,2025-06-21,Bengaluru,Sports,UPI,1736.33,260.45,Delivered
+ORD-000415,2026-07-31,Hyderabad,Apparel,Credit Card,9522.36,952.24,Delivered
+ORD-000416,2026-02-26,Chennai,Sports,UPI,3995.00,599.25,Delivered
+ORD-000417,2026-03-01,Bengaluru,Electronics,UPI,72800.38,5096.03,Delivered
+ORD-000418,2025-12-16,Bengaluru,Apparel,Debit Card,4064.11,0.00,Delivered
+ORD-000419,2025-06-13,Chennai,Electronics,Credit Card,74245.93,2227.38,Delivered
+ORD-000420,2026-04-24,Mumbai,Sports,UPI,18048.08,541.44,Delivered
+ORD-000421,2025-08-07,Pune,Electronics,UPI,55231.88,5523.19,Cancelled
+ORD-000422,2026-10-29,Delhi,Home & Kitchen,COD,10837.33,541.87,Delivered
+ORD-000423,2025-11-16,Kolkata,Apparel,COD,11579.32,1736.90,Returned
+ORD-000424,2025-07-13,Mumbai,Apparel,UPI,8626.12,258.78,Delivered
+ORD-000425,2026-05-07,Bengaluru,Beauty,UPI,4390.14,439.01,Delivered
+ORD-000426,2025-08-05,Hyderabad,Electronics,Debit Card,39763.70,4771.64,Delivered
+ORD-000427,2026-11-06,Hyderabad,Beauty,Debit Card,3084.68,0.00,Delivered
+ORD-000428,2025-10-06,Chennai,Beauty,Debit Card,5560.47,667.26,Delivered
+ORD-000429,2025-07-28,Bengaluru,Beauty,UPI,7090.02,496.30,Delivered
+ORD-000430,2026-09-05,Bengaluru,Apparel,Credit Card,7097.41,496.82,Delivered
+ORD-000431,2025-12-23,Mumbai,Electronics,COD,60421.61,9063.24,Delivered
+ORD-000432,2025-06-07,Ahmedabad,Beauty,COD,455.44,31.88,Returned
+ORD-000433,2025-03-14,Pune,Home & Kitchen,UPI,6405.23,320.26,Delivered
+ORD-000434,2025-08-26,Hyderabad,Apparel,Debit Card,1285.20,154.22,Delivered
+ORD-000435,2025-06-15,Delhi,Electronics,UPI,67592.07,0.00,Delivered
+ORD-000436,2025-09-24,Chennai,Beauty,COD,524.76,62.97,Delivered
+ORD-000437,2025-10-25,Mumbai,Apparel,Debit Card,6098.01,182.94,Delivered
+ORD-000438,2025-10-25,Hyderabad,Home & Kitchen,Debit Card,30953.63,928.61,Delivered
+ORD-000439,2025-01-07,Pune,Apparel,UPI,1473.05,147.31,Delivered
+ORD-000440,2025-11-16,Pune,Apparel,UPI,7797.30,233.92,Delivered
+ORD-000441,2026-04-03,Hyderabad,Electronics,UPI,15451.22,0.00,Delivered
+ORD-000442,2025-03-07,Bengaluru,Apparel,Credit Card,3499.99,420.00,Delivered
+ORD-000443,2025-01-21,Chennai,Home & Kitchen,Credit Card,27484.97,3298.20,Delivered
+ORD-000444,2026-08-04,Delhi,Sports,Credit Card,17347.72,520.43,Delivered
+ORD-000445,2025-07-07,Delhi,Apparel,Credit Card,6292.23,0.00,Delivered
+ORD-000446,2025-04-13,Bengaluru,Electronics,Debit Card,93786.63,4689.33,Delivered
+ORD-000447,2026-01-01,Ahmedabad,Sports,Debit Card,19407.73,2911.16,Delivered
+ORD-000448,2025-01-31,Kolkata,Electronics,COD,3775.89,113.28,Delivered
+ORD-000449,2026-08-19,Delhi,Home & Kitchen,Credit Card,22371.40,2237.14,Delivered
+ORD-000450,2025-08-04,Mumbai,Sports,UPI,15470.46,464.11,Returned
+ORD-000451,2026-04-01,Pune,Apparel,Debit Card,6761.21,473.28,Delivered
+ORD-000452,2026-07-21,Ahmedabad,Electronics,UPI,31190.68,2183.35,Delivered
+ORD-000453,2026-04-18,Mumbai,Beauty,Credit Card,1383.69,138.37,Delivered
+ORD-000454,2025-04-17,Hyderabad,Apparel,UPI,2049.71,245.97,Cancelled
+ORD-000455,2026-07-14,Bengaluru,Sports,UPI,14916.74,2237.51,Delivered
+ORD-000456,2026-08-23,Kolkata,Home & Kitchen,UPI,25919.82,0.00,Delivered
+ORD-000457,2026-03-24,Pune,Sports,Credit Card,2630.93,315.71,Delivered
+ORD-000458,2025-05-10,Bengaluru,Electronics,UPI,48713.93,4871.39,Delivered
+ORD-000459,2025-06-27,Hyderabad,Sports,UPI,19168.66,0.00,Returned
+ORD-000460,2025-10-10,Bengaluru,Electronics,UPI,25121.01,1758.47,Cancelled
+ORD-000461,2026-07-30,Pune,Electronics,UPI,53639.99,6436.80,Delivered
+ORD-000462,2026-03-20,Bengaluru,Home & Kitchen,Credit Card,10222.77,0.00,Returned
+ORD-000463,2025-02-05,Ahmedabad,Apparel,UPI,3221.99,322.20,Delivered
+ORD-000464,2025-09-12,Mumbai,Home & Kitchen,UPI,27299.93,1365.00,Delivered
+ORD-000465,2026-07-29,Pune,Home & Kitchen,UPI,20169.43,1008.47,Delivered
+ORD-000466,2025-06-01,Hyderabad,Beauty,Credit Card,8482.19,1272.33,Delivered
+ORD-000467,2025-01-19,Bengaluru,Apparel,UPI,772.07,54.04,Delivered
+ORD-000468,2026-08-13,Pune,Electronics,Debit Card,90466.60,0.00,Delivered
+ORD-000469,2025-11-23,Delhi,Electronics,UPI,21480.48,644.41,Cancelled
+ORD-000470,2026-11-28,Chennai,Home & Kitchen,UPI,4162.91,124.89,Returned
+ORD-000471,2026-03-28,Mumbai,Beauty,UPI,8295.17,0.00,Delivered
+ORD-000472,2025-12-04,Pune,Electronics,UPI,57250.36,0.00,Delivered
+ORD-000473,2026-06-29,Chennai,Home & Kitchen,UPI,32485.43,2273.98,Delivered
+ORD-000474,2025-04-16,Hyderabad,Apparel,Credit Card,1543.97,46.32,Delivered
+ORD-000475,2025-11-12,Mumbai,Apparel,UPI,5780.10,289.01,Delivered
+ORD-000476,2026-10-25,Mumbai,Beauty,UPI,2931.88,146.59,Delivered
+ORD-000477,2026-10-28,Bengaluru,Sports,UPI,1992.94,298.94,Delivered
+ORD-000478,2026-06-10,Bengaluru,Home & Kitchen,Debit Card,14472.31,0.00,Delivered
+ORD-000479,2026-08-05,Delhi,Beauty,UPI,7329.54,732.95,Delivered
+ORD-000480,2026-10-07,Chennai,Apparel,UPI,2072.42,0.00,Delivered
+ORD-000481,2026-05-16,Mumbai,Beauty,Credit Card,3446.53,413.58,Returned
+ORD-000482,2025-06-03,Kolkata,Electronics,UPI,4516.52,0.00,Delivered
+ORD-000483,2025-02-09,Mumbai,Home & Kitchen,Credit Card,5165.94,361.62,Delivered
+ORD-000484,2026-06-15,Delhi,Beauty,UPI,4443.82,311.07,Returned
+ORD-000485,2025-01-27,Pune,Home & Kitchen,Credit Card,10515.05,315.45,Delivered
+ORD-000486,2026-01-08,Mumbai,Beauty,UPI,3766.54,376.65,Delivered
+ORD-000487,2026-02-13,Bengaluru,Apparel,COD,7961.97,1194.30,Delivered
+ORD-000488,2026-07-09,Bengaluru,Electronics,Credit Card,94019.83,14102.97,Delivered
+ORD-000489,2025-07-30,Mumbai,Sports,UPI,14514.86,1016.04,Delivered
+ORD-000490,2026-02-16,Bengaluru,Home & Kitchen,Credit Card,2992.10,209.45,Delivered
+ORD-000491,2025-07-07,Bengaluru,Apparel,Debit Card,1831.52,219.78,Returned
+ORD-000492,2026-03-24,Chennai,Electronics,Debit Card,73174.60,2195.24,Delivered
+ORD-000493,2025-09-05,Chennai,Apparel,Credit Card,2689.93,268.99,Returned
+ORD-000494,2026-03-17,Pune,Electronics,Credit Card,67569.39,3378.47,Delivered
+ORD-000495,2026-01-16,Mumbai,Beauty,UPI,4814.10,144.42,Delivered
+ORD-000496,2025-09-15,Kolkata,Electronics,UPI,51196.49,0.00,Delivered
+ORD-000497,2026-11-06,Bengaluru,Apparel,UPI,11082.22,1662.33,Delivered
+ORD-000498,2026-02-13,Chennai,Apparel,COD,9450.34,1417.55,Delivered
+ORD-000499,2025-08-23,Bengaluru,Beauty,COD,5167.43,258.37,Delivered
+ORD-000500,2026-05-20,Bengaluru,Beauty,Credit Card,6824.33,477.70,Delivered
+ORD-000501,2026-06-01,Pune,Sports,UPI,22227.48,666.82,Delivered
+ORD-000502,2025-01-02,Ahmedabad,Home & Kitchen,COD,5329.84,639.58,Delivered
+ORD-000503,2025-09-05,Kolkata,Sports,COD,1777.57,177.76,Delivered
+ORD-000504,2025-04-20,Bengaluru,Sports,UPI,3721.39,260.50,Delivered
+ORD-000505,2026-10-01,Hyderabad,Home & Kitchen,Credit Card,6708.17,0.00,Returned
+ORD-000506,2025-07-13,Hyderabad,Beauty,UPI,541.73,16.25,Delivered
+ORD-000507,2026-07-24,Delhi,Electronics,UPI,6953.64,486.75,Delivered
+ORD-000508,2025-03-20,Chennai,Beauty,Debit Card,3277.41,229.42,Delivered
+ORD-000509,2026-09-13,Chennai,Apparel,UPI,2538.02,0.00,Delivered
+ORD-000510,2026-11-21,Bengaluru,Electronics,Debit Card,9363.54,280.91,Delivered
+ORD-000511,2026-11-25,Delhi,Electronics,UPI,33760.43,3376.04,Cancelled
+ORD-000512,2025-05-03,Mumbai,Apparel,UPI,7562.69,529.39,Cancelled
+ORD-000513,2026-07-21,Delhi,Beauty,Credit Card,6062.43,727.49,Delivered
+ORD-000514,2026-03-03,Chennai,Electronics,UPI,7091.28,709.13,Delivered
+ORD-000515,2026-05-30,Pune,Beauty,Credit Card,1155.41,173.31,Delivered
+ORD-000516,2025-03-05,Delhi,Apparel,UPI,2630.40,131.52,Delivered
+ORD-000517,2025-07-25,Mumbai,Beauty,Credit Card,4387.23,526.47,Delivered
+ORD-000518,2025-02-04,Bengaluru,Beauty,UPI,3423.68,239.66,Delivered
+ORD-000519,2026-08-08,Hyderabad,Home & Kitchen,UPI,20184.38,605.53,Delivered
+ORD-000520,2026-04-04,Bengaluru,Sports,UPI,12119.04,1817.86,Delivered
+ORD-000521,2026-06-18,Chennai,Sports,UPI,12244.93,1224.49,Returned
+ORD-000522,2026-10-26,Hyderabad,Beauty,Credit Card,2855.76,199.90,Returned
+ORD-000523,2025-04-25,Mumbai,Sports,Debit Card,19261.20,1926.12,Delivered
+ORD-000524,2025-05-30,Mumbai,Apparel,UPI,11685.46,1752.82,Cancelled
+ORD-000525,2026-05-03,Mumbai,Beauty,Credit Card,2075.45,311.32,Delivered
+ORD-000526,2025-11-05,Delhi,Electronics,Debit Card,10550.04,1055.00,Delivered
+ORD-000527,2026-04-02,Delhi,Electronics,UPI,75255.93,7525.59,Delivered
+ORD-000528,2026-08-13,Ahmedabad,Apparel,UPI,7102.51,710.25,Delivered
+ORD-000529,2026-02-21,Kolkata,Electronics,Debit Card,75181.47,11277.22,Delivered
+ORD-000530,2025-01-30,Mumbai,Beauty,UPI,5054.79,353.84,Delivered
+ORD-000531,2026-06-21,Bengaluru,Beauty,Debit Card,762.20,38.11,Returned
+ORD-000532,2026-09-09,Bengaluru,Home & Kitchen,UPI,1687.92,253.19,Delivered
+ORD-000533,2025-04-15,Bengaluru,Electronics,Debit Card,92455.94,2773.68,Delivered
+ORD-000534,2026-04-15,Pune,Home & Kitchen,UPI,10160.28,711.22,Delivered
+ORD-000535,2026-02-06,Chennai,Beauty,Debit Card,6414.61,962.19,Delivered
+ORD-000536,2026-01-29,Delhi,Apparel,Debit Card,1441.47,172.98,Delivered
+ORD-000537,2026-11-11,Chennai,Sports,Debit Card,1684.50,50.53,Delivered
+ORD-000538,2026-07-02,Mumbai,Beauty,UPI,857.00,42.85,Delivered
+ORD-000539,2026-06-14,Mumbai,Beauty,UPI,5565.05,0.00,Delivered
+ORD-000540,2026-04-01,Delhi,Apparel,UPI,11553.88,808.77,Delivered
+ORD-000541,2025-03-12,Bengaluru,Home & Kitchen,UPI,26464.68,3175.76,Delivered
+ORD-000542,2026-10-28,Bengaluru,Sports,UPI,22033.40,661.00,Delivered
+ORD-000543,2026-08-30,Ahmedabad,Beauty,Credit Card,4581.91,687.29,Delivered
+ORD-000544,2026-09-15,Mumbai,Apparel,UPI,8015.30,801.53,Delivered
+ORD-000545,2026-05-15,Bengaluru,Home & Kitchen,COD,25233.18,3027.98,Returned
+ORD-000546,2025-08-23,Hyderabad,Beauty,Debit Card,2478.59,173.50,Delivered
+ORD-000547,2026-10-17,Chennai,Electronics,Credit Card,3179.65,381.56,Delivered
+ORD-000548,2026-01-10,Mumbai,Home & Kitchen,COD,11148.18,0.00,Delivered
+ORD-000549,2026-11-25,Pune,Home & Kitchen,UPI,9878.99,1185.48,Delivered
+ORD-000550,2026-10-28,Chennai,Apparel,Credit Card,10866.46,1629.97,Delivered
+ORD-000551,2026-01-22,Ahmedabad,Apparel,UPI,8850.50,1062.06,Delivered
+ORD-000552,2026-07-04,Ahmedabad,Beauty,Debit Card,6380.69,638.07,Delivered
+ORD-000553,2026-09-02,Delhi,Apparel,COD,8455.39,1014.65,Delivered
+ORD-000554,2026-05-26,Kolkata,Home & Kitchen,UPI,29744.25,4461.64,Delivered
+ORD-000555,2026-09-20,Delhi,Apparel,COD,9072.38,1088.69,Cancelled
+ORD-000556,2025-10-03,Bengaluru,Home & Kitchen,Debit Card,23250.78,697.52,Delivered
+ORD-000557,2025-08-17,Delhi,Home & Kitchen,UPI,13637.20,1363.72,Delivered
+ORD-000558,2025-02-25,Delhi,Sports,UPI,16626.49,1662.65,Delivered
+ORD-000559,2025-02-11,Kolkata,Beauty,UPI,4715.20,330.06,Cancelled
+ORD-000560,2026-11-25,Kolkata,Home & Kitchen,UPI,14912.52,1491.25,Delivered
+ORD-000561,2025-09-16,Pune,Apparel,UPI,9502.04,665.14,Delivered
+ORD-000562,2026-08-15,Hyderabad,Electronics,Credit Card,44314.92,1329.45,Delivered
+ORD-000563,2026-05-08,Delhi,Electronics,UPI,14470.05,1012.90,Delivered
+ORD-000564,2026-07-22,Bengaluru,Electronics,UPI,5989.59,179.69,Delivered
+ORD-000565,2025-01-04,Pune,Sports,UPI,6064.63,727.76,Delivered
+ORD-000566,2025-10-25,Delhi,Home & Kitchen,UPI,11611.14,0.00,Delivered
+ORD-000567,2025-12-21,Hyderabad,Electronics,Credit Card,30083.71,1504.19,Delivered
+ORD-000568,2025-10-07,Hyderabad,Apparel,UPI,4572.88,320.10,Returned
+ORD-000569,2026-07-19,Ahmedabad,Beauty,UPI,603.95,18.12,Delivered
+ORD-000570,2026-07-07,Pune,Sports,UPI,5479.49,273.97,Returned
+ORD-000571,2025-02-07,Pune,Home & Kitchen,UPI,27222.49,2722.25,Delivered
+ORD-000572,2025-11-20,Delhi,Electronics,UPI,6961.74,0.00,Delivered
+ORD-000573,2026-05-05,Mumbai,Apparel,UPI,3022.09,362.65,Delivered
+ORD-000574,2026-06-29,Mumbai,Sports,Debit Card,8216.38,821.64,Delivered
+ORD-000575,2026-09-02,Mumbai,Sports,UPI,4090.61,0.00,Delivered
+ORD-000576,2025-10-06,Hyderabad,Home & Kitchen,UPI,29270.96,878.13,Delivered
+ORD-000577,2026-01-09,Bengaluru,Beauty,UPI,7778.37,933.40,Delivered
+ORD-000578,2026-01-19,Mumbai,Electronics,UPI,79758.98,9571.08,Delivered
+ORD-000579,2025-06-29,Delhi,Electronics,COD,86192.09,10343.05,Delivered
+ORD-000580,2026-11-10,Mumbai,Electronics,UPI,11732.32,351.97,Delivered
+ORD-000581,2025-03-15,Chennai,Home & Kitchen,COD,15483.84,0.00,Delivered
+ORD-000582,2025-09-13,Bengaluru,Apparel,UPI,8195.91,245.88,Delivered
+ORD-000583,2025-05-23,Mumbai,Electronics,UPI,36967.55,1848.38,Delivered
+ORD-000584,2026-09-14,Delhi,Beauty,COD,6003.71,420.26,Delivered
+ORD-000585,2026-10-18,Mumbai,Apparel,UPI,8566.72,0.00,Delivered
+ORD-000586,2026-04-20,Bengaluru,Sports,UPI,19284.45,578.53,Delivered
+ORD-000587,2025-03-29,Kolkata,Apparel,UPI,6158.80,431.12,Delivered
+ORD-000588,2026-06-11,Delhi,Home & Kitchen,Debit Card,1420.25,213.04,Delivered
+ORD-000589,2026-11-10,Bengaluru,Apparel,Credit Card,11750.22,1410.03,Delivered
+ORD-000590,2025-07-13,Delhi,Electronics,Credit Card,42538.43,5104.61,Delivered
+ORD-000591,2026-11-24,Ahmedabad,Apparel,UPI,10181.07,1018.11,Delivered
+ORD-000592,2026-10-24,Delhi,Apparel,UPI,6412.91,448.90,Delivered
+ORD-000593,2025-02-09,Delhi,Home & Kitchen,Credit Card,9190.32,459.52,Delivered
+ORD-000594,2026-09-15,Pune,Apparel,UPI,1590.79,111.36,Delivered
+ORD-000595,2026-08-02,Pune,Home & Kitchen,UPI,5036.03,352.52,Delivered
+ORD-000596,2025-03-12,Chennai,Sports,COD,15780.58,2367.09,Delivered
+ORD-000597,2026-06-06,Delhi,Sports,UPI,16139.21,1936.71,Delivered
+ORD-000598,2026-03-12,Hyderabad,Apparel,Credit Card,10240.79,512.04,Delivered
+ORD-000599,2025-03-17,Hyderabad,Home & Kitchen,UPI,25341.06,0.00,Delivered
+ORD-000600,2026-06-30,Mumbai,Home & Kitchen,COD,19621.48,981.07,Delivered
+ORD-000601,2025-06-02,Mumbai,Beauty,COD,1311.04,131.10,Delivered
+ORD-000602,2026-07-11,Bengaluru,Beauty,Debit Card,7087.66,212.63,Delivered
+ORD-000603,2025-12-22,Pune,Sports,COD,4239.24,296.75,Delivered
+ORD-000604,2025-02-07,Delhi,Beauty,UPI,484.92,58.19,Delivered
+ORD-000605,2026-06-22,Pune,Sports,Debit Card,22067.31,662.02,Delivered
+ORD-000606,2026-11-17,Bengaluru,Beauty,COD,5743.05,574.31,Delivered
+ORD-000607,2025-07-12,Bengaluru,Sports,COD,25721.17,3858.18,Cancelled
+ORD-000608,2025-11-17,Pune,Beauty,COD,6928.61,207.86,Delivered
+ORD-000609,2026-07-27,Kolkata,Sports,Credit Card,24225.17,2907.02,Delivered
+ORD-000610,2025-09-26,Kolkata,Sports,UPI,20259.82,2431.18,Delivered
+ORD-000611,2026-05-10,Bengaluru,Apparel,UPI,6394.00,767.28,Delivered
+ORD-000612,2026-07-06,Delhi,Beauty,Debit Card,5141.59,616.99,Returned
+ORD-000613,2026-09-20,Mumbai,Home & Kitchen,UPI,30834.23,2158.40,Delivered
+ORD-000614,2025-07-27,Hyderabad,Electronics,UPI,64498.51,1934.96,Delivered
+ORD-000615,2026-06-21,Chennai,Home & Kitchen,UPI,5978.57,0.00,Delivered
+ORD-000616,2026-04-24,Chennai,Home & Kitchen,Debit Card,28676.89,0.00,Returned
+ORD-000617,2026-09-02,Chennai,Sports,Credit Card,11438.83,1143.88,Delivered
+ORD-000618,2025-11-20,Ahmedabad,Electronics,COD,88199.85,6173.99,Delivered
+ORD-000619,2025-07-15,Bengaluru,Sports,Debit Card,2358.04,282.96,Returned
+ORD-000620,2026-07-02,Hyderabad,Beauty,UPI,7131.37,855.76,Delivered
+ORD-000621,2025-05-31,Bengaluru,Sports,UPI,6224.31,746.92,Delivered
+ORD-000622,2026-02-04,Mumbai,Apparel,UPI,11575.97,1389.12,Delivered
+ORD-000623,2026-10-20,Bengaluru,Home & Kitchen,UPI,5422.26,542.23,Delivered
+ORD-000624,2026-04-09,Mumbai,Apparel,COD,1151.33,57.57,Delivered
+ORD-000625,2026-03-04,Bengaluru,Home & Kitchen,Debit Card,17678.73,1767.87,Delivered
+ORD-000626,2025-02-22,Chennai,Apparel,UPI,11513.96,1151.40,Delivered
+ORD-000627,2026-11-18,Bengaluru,Beauty,UPI,1190.16,35.70,Delivered
+ORD-000628,2026-02-17,Delhi,Apparel,Credit Card,11438.48,1143.85,Delivered
+ORD-000629,2025-12-13,Bengaluru,Electronics,Credit Card,13111.78,655.59,Returned
+ORD-000630,2026-11-19,Bengaluru,Apparel,COD,11535.53,1384.26,Cancelled
+ORD-000631,2025-08-08,Mumbai,Beauty,Credit Card,2515.55,301.87,Delivered
+ORD-000632,2026-01-14,Mumbai,Sports,COD,22656.33,1585.94,Delivered
+ORD-000633,2025-05-11,Ahmedabad,Sports,Debit Card,3131.56,0.00,Delivered
+ORD-000634,2026-08-24,Bengaluru,Electronics,Credit Card,21997.29,2639.67,Delivered
+ORD-000635,2026-11-14,Ahmedabad,Apparel,Debit Card,6776.62,813.19,Delivered
+ORD-000636,2025-01-19,Delhi,Electronics,UPI,71587.40,2147.62,Delivered
+ORD-000637,2026-03-10,Mumbai,Electronics,Debit Card,18964.28,948.21,Returned
+ORD-000638,2025-11-11,Delhi,Beauty,UPI,3573.66,428.84,Delivered
+ORD-000639,2026-04-26,Mumbai,Sports,Debit Card,1059.86,127.18,Delivered
+ORD-000640,2025-03-24,Bengaluru,Electronics,Credit Card,35587.26,3558.73,Delivered
+ORD-000641,2025-10-24,Delhi,Home & Kitchen,Credit Card,27019.32,1891.35,Delivered
+ORD-000642,2025-10-31,Chennai,Sports,Debit Card,6858.36,823.00,Delivered
+ORD-000643,2026-11-05,Hyderabad,Apparel,UPI,4068.04,610.21,Cancelled
+ORD-000644,2025-04-06,Mumbai,Sports,Credit Card,24606.18,738.19,Delivered
+ORD-000645,2025-06-13,Hyderabad,Sports,COD,26563.14,1328.16,Delivered
+ORD-000646,2026-02-03,Mumbai,Beauty,UPI,7740.31,1161.05,Delivered
+ORD-000647,2026-06-06,Chennai,Home & Kitchen,Debit Card,7607.09,228.21,Returned
+ORD-000648,2025-02-26,Bengaluru,Sports,UPI,13400.29,1340.03,Delivered
+ORD-000649,2025-10-05,Mumbai,Sports,Credit Card,14102.86,705.14,Delivered
+ORD-000650,2025-09-04,Delhi,Sports,UPI,2791.82,83.75,Delivered
+ORD-000651,2025-10-11,Chennai,Sports,COD,5029.90,502.99,Delivered
+ORD-000652,2026-07-08,Hyderabad,Home & Kitchen,UPI,9369.95,281.10,Returned
+ORD-000653,2026-11-13,Delhi,Apparel,UPI,8379.26,418.96,Delivered
+ORD-000654,2026-05-17,Pune,Beauty,Debit Card,4890.96,146.73,Returned
+ORD-000655,2025-07-24,Hyderabad,Apparel,Credit Card,10771.66,323.15,Delivered
+ORD-000656,2025-01-25,Chennai,Electronics,Credit Card,81086.82,9730.42,Delivered
+ORD-000657,2025-07-22,Delhi,Apparel,COD,10941.23,1094.12,Delivered
+ORD-000658,2026-11-24,Hyderabad,Apparel,Debit Card,4833.75,145.01,Delivered
+ORD-000659,2025-11-05,Bengaluru,Beauty,UPI,4484.04,0.00,Delivered
+ORD-000660,2026-02-04,Mumbai,Sports,UPI,19440.78,2916.12,Delivered
+ORD-000661,2026-07-26,Hyderabad,Sports,COD,18770.10,563.10,Delivered
+ORD-000662,2025-10-14,Bengaluru,Beauty,Credit Card,2315.59,115.78,Delivered
+ORD-000663,2026-11-16,Mumbai,Home & Kitchen,COD,14195.17,993.66,Delivered
+ORD-000664,2026-10-11,Hyderabad,Sports,Credit Card,18069.67,903.48,Delivered
+ORD-000665,2026-04-02,Pune,Beauty,Debit Card,5712.09,285.60,Delivered
+ORD-000666,2026-02-06,Delhi,Beauty,Debit Card,8280.03,248.40,Delivered
+ORD-000667,2026-01-25,Kolkata,Beauty,UPI,7591.73,0.00,Delivered
+ORD-000668,2025-04-27,Mumbai,Sports,UPI,18338.23,550.15,Delivered
+ORD-000669,2026-09-23,Bengaluru,Electronics,UPI,63652.64,4455.68,Delivered
+ORD-000670,2026-05-18,Chennai,Beauty,UPI,2146.17,64.39,Delivered
+ORD-000671,2026-05-04,Delhi,Sports,COD,16952.62,508.58,Delivered
+ORD-000672,2026-02-06,Ahmedabad,Apparel,Credit Card,3618.33,108.55,Delivered
+ORD-000673,2026-05-29,Chennai,Electronics,COD,83762.08,10051.45,Delivered
+ORD-000674,2026-01-10,Mumbai,Sports,Debit Card,27804.22,4170.63,Delivered
+ORD-000675,2026-04-30,Pune,Sports,UPI,23134.28,694.03,Delivered
+ORD-000676,2026-04-04,Mumbai,Home & Kitchen,UPI,32359.97,3236.00,Delivered
+ORD-000677,2026-01-27,Hyderabad,Electronics,Debit Card,21217.24,3182.59,Delivered
+ORD-000678,2026-04-11,Mumbai,Apparel,Debit Card,6077.32,607.73,Delivered
+ORD-000679,2025-04-12,Kolkata,Electronics,Credit Card,11120.07,1334.41,Delivered
+ORD-000680,2026-11-11,Mumbai,Beauty,Credit Card,4652.46,232.62,Delivered
+ORD-000681,2025-09-30,Pune,Beauty,Debit Card,6805.92,476.41,Delivered
+ORD-000682,2025-07-17,Delhi,Sports,UPI,3548.13,106.44,Returned
+ORD-000683,2025-11-14,Bengaluru,Home & Kitchen,UPI,21341.94,2134.19,Delivered
+ORD-000684,2026-02-08,Mumbai,Electronics,Credit Card,55963.81,0.00,Delivered
+ORD-000685,2025-05-01,Delhi,Home & Kitchen,Credit Card,14900.73,0.00,Delivered
+ORD-000686,2026-04-21,Bengaluru,Sports,Credit Card,12378.52,618.93,Delivered
+ORD-000687,2026-01-10,Mumbai,Beauty,Credit Card,4894.44,489.44,Delivered
+ORD-000688,2026-07-02,Delhi,Home & Kitchen,UPI,20640.14,3096.02,Returned
+ORD-000689,2026-09-01,Hyderabad,Electronics,UPI,71672.81,5017.10,Delivered
+ORD-000690,2026-03-04,Pune,Beauty,Credit Card,6777.95,1016.69,Delivered
+ORD-000691,2026-09-17,Mumbai,Beauty,UPI,8214.79,0.00,Returned
+ORD-000692,2025-06-22,Bengaluru,Beauty,Credit Card,1159.53,57.98,Delivered
+ORD-000693,2025-08-11,Hyderabad,Beauty,Credit Card,5392.42,539.24,Cancelled
+ORD-000694,2025-01-09,Bengaluru,Apparel,Credit Card,7935.29,555.47,Delivered
+ORD-000695,2026-04-11,Delhi,Home & Kitchen,Credit Card,7621.38,1143.21,Delivered
+ORD-000696,2025-01-01,Ahmedabad,Electronics,UPI,35775.95,4293.11,Delivered
+ORD-000697,2025-11-11,Pune,Beauty,Credit Card,3292.68,230.49,Delivered
+ORD-000698,2025-08-09,Hyderabad,Electronics,Credit Card,87523.91,8752.39,Delivered
+ORD-000699,2025-06-25,Pune,Home & Kitchen,UPI,33751.78,1687.59,Returned
+ORD-000700,2025-11-13,Delhi,Sports,Credit Card,1026.05,30.78,Delivered
+ORD-000701,2026-02-03,Ahmedabad,Home & Kitchen,Debit Card,33198.53,4979.78,Delivered
+ORD-000702,2025-10-20,Pune,Sports,Debit Card,7678.83,537.52,Delivered
+ORD-000703,2026-11-01,Mumbai,Beauty,UPI,5936.84,593.68,Delivered
+ORD-000704,2026-09-14,Bengaluru,Apparel,COD,8349.12,250.47,Delivered
+ORD-000705,2025-07-12,Bengaluru,Electronics,UPI,67325.72,3366.29,Delivered
+ORD-000706,2026-01-06,Bengaluru,Home & Kitchen,UPI,3584.98,107.55,Delivered
+ORD-000707,2025-05-28,Delhi,Apparel,UPI,11402.43,1368.29,Delivered
+ORD-000708,2026-10-11,Bengaluru,Home & Kitchen,Credit Card,8030.47,240.91,Delivered
+ORD-000709,2026-06-09,Ahmedabad,Electronics,Credit Card,13588.76,0.00,Delivered
+ORD-000710,2026-01-10,Bengaluru,Sports,UPI,26861.61,4029.24,Returned
+ORD-000711,2025-05-23,Ahmedabad,Sports,COD,24443.64,1711.05,Delivered
+ORD-000712,2025-02-12,Delhi,Apparel,UPI,9176.91,275.31,Cancelled
+ORD-000713,2026-10-31,Hyderabad,Electronics,UPI,48978.96,3428.53,Cancelled
+ORD-000714,2025-01-07,Mumbai,Sports,UPI,13367.91,1604.15,Delivered
+ORD-000715,2025-07-21,Mumbai,Home & Kitchen,UPI,13294.48,1994.17,Delivered
+ORD-000716,2026-01-23,Delhi,Sports,UPI,10197.91,305.94,Delivered
+ORD-000717,2025-12-17,Mumbai,Home & Kitchen,UPI,30047.09,1502.35,Delivered
+ORD-000718,2025-07-29,Chennai,Apparel,Credit Card,9900.35,1188.04,Returned
+ORD-000719,2025-04-27,Delhi,Apparel,UPI,2348.03,281.76,Delivered
+ORD-000720,2026-05-05,Delhi,Apparel,Credit Card,11949.85,1792.48,Delivered
+ORD-000721,2026-03-18,Mumbai,Home & Kitchen,UPI,9533.12,1429.97,Delivered
+ORD-000722,2026-10-14,Pune,Apparel,UPI,9896.14,692.73,Delivered
+ORD-000723,2026-09-22,Bengaluru,Home & Kitchen,UPI,13250.42,1325.04,Delivered
+ORD-000724,2026-05-20,Pune,Sports,UPI,6291.76,629.18,Delivered
+ORD-000725,2026-01-14,Hyderabad,Home & Kitchen,UPI,12053.07,1205.31,Delivered
+ORD-000726,2025-04-23,Chennai,Sports,Credit Card,8664.79,1039.77,Returned
+ORD-000727,2025-11-11,Chennai,Beauty,UPI,5531.75,553.18,Delivered
+ORD-000728,2025-08-15,Hyderabad,Apparel,Credit Card,4242.35,509.08,Delivered
+ORD-000729,2026-08-04,Pune,Beauty,COD,6736.84,336.84,Delivered
+ORD-000730,2026-07-20,Bengaluru,Apparel,UPI,10352.59,310.58,Delivered
+ORD-000731,2025-03-22,Mumbai,Electronics,COD,21977.86,1538.45,Delivered
+ORD-000732,2026-02-11,Hyderabad,Electronics,UPI,4938.75,345.71,Delivered
+ORD-000733,2025-08-29,Bengaluru,Apparel,Debit Card,1652.72,115.69,Delivered
+ORD-000734,2025-05-13,Mumbai,Apparel,Credit Card,2183.43,327.51,Returned
+ORD-000735,2026-11-08,Delhi,Home & Kitchen,UPI,30384.20,2126.89,Delivered
+ORD-000736,2025-12-21,Pune,Sports,Credit Card,5697.69,569.77,Delivered
+ORD-000737,2025-08-29,Kolkata,Sports,Credit Card,18238.21,1823.82,Delivered
+ORD-000738,2025-11-17,Bengaluru,Electronics,UPI,43372.08,2168.60,Delivered
+ORD-000739,2026-02-20,Mumbai,Apparel,COD,4585.90,321.01,Cancelled
+ORD-000740,2025-12-01,Chennai,Beauty,Credit Card,2861.86,429.28,Delivered
+ORD-000741,2026-11-17,Pune,Sports,UPI,11025.75,771.80,Delivered
+ORD-000742,2025-07-24,Mumbai,Beauty,Credit Card,7118.84,213.57,Delivered
+ORD-000743,2025-07-31,Bengaluru,Sports,Debit Card,22785.28,2734.23,Delivered
+ORD-000744,2025-05-22,Mumbai,Beauty,UPI,1963.41,0.00,Delivered
+ORD-000745,2026-01-18,Mumbai,Beauty,UPI,2640.68,264.07,Delivered
+ORD-000746,2025-08-08,Bengaluru,Sports,Credit Card,1499.75,0.00,Delivered
+ORD-000747,2026-01-19,Bengaluru,Apparel,UPI,1719.23,0.00,Delivered
+ORD-000748,2026-06-26,Chennai,Beauty,UPI,8483.61,593.85,Returned
+ORD-000749,2025-11-01,Mumbai,Apparel,UPI,1333.23,199.98,Delivered
+ORD-000750,2025-01-10,Mumbai,Home & Kitchen,Debit Card,28786.52,4317.98,Delivered
+ORD-000751,2025-06-04,Delhi,Beauty,Debit Card,2439.66,0.00,Delivered
+ORD-000752,2025-08-31,Kolkata,Apparel,UPI,6042.93,725.15,Delivered
+ORD-000753,2026-01-09,Pune,Sports,UPI,15017.10,750.86,Returned
+ORD-000754,2026-05-07,Delhi,Apparel,UPI,11698.00,350.94,Delivered
+ORD-000755,2025-07-08,Mumbai,Sports,UPI,4142.50,621.38,Delivered
+ORD-000756,2025-10-16,Hyderabad,Beauty,UPI,5991.67,179.75,Delivered
+ORD-000757,2026-05-01,Mumbai,Sports,UPI,10071.24,1510.69,Delivered
+ORD-000758,2026-01-14,Bengaluru,Sports,COD,22348.74,670.46,Delivered
+ORD-000759,2026-07-24,Mumbai,Home & Kitchen,Credit Card,28387.86,1987.15,Delivered
+ORD-000760,2026-01-12,Hyderabad,Apparel,Credit Card,3532.87,0.00,Delivered
+ORD-000761,2026-02-27,Bengaluru,Beauty,Debit Card,1977.70,59.33,Delivered
+ORD-000762,2025-05-05,Mumbai,Sports,UPI,25682.25,2568.23,Delivered
+ORD-000763,2025-01-01,Hyderabad,Home & Kitchen,Credit Card,19414.60,1359.02,Delivered
+ORD-000764,2026-08-26,Pune,Electronics,UPI,59825.45,2991.27,Delivered
+ORD-000765,2026-02-12,Hyderabad,Sports,Debit Card,23096.25,692.89,Delivered
+ORD-000766,2025-09-08,Mumbai,Home & Kitchen,Credit Card,11968.40,1436.21,Delivered
+ORD-000767,2025-06-06,Mumbai,Apparel,UPI,2718.62,0.00,Delivered
+ORD-000768,2026-04-30,Hyderabad,Beauty,UPI,5746.27,574.63,Delivered
+ORD-000769,2025-06-12,Pune,Sports,COD,20353.60,0.00,Delivered
+ORD-000770,2025-10-08,Delhi,Beauty,COD,6898.21,0.00,Delivered
+ORD-000771,2026-10-02,Pune,Home & Kitchen,Credit Card,28004.49,0.00,Delivered
+ORD-000772,2026-02-08,Mumbai,Home & Kitchen,Credit Card,3649.80,109.49,Delivered
+ORD-000773,2025-07-13,Pune,Apparel,COD,2882.25,345.87,Delivered
+ORD-000774,2026-08-19,Pune,Sports,UPI,12151.50,0.00,Delivered
+ORD-000775,2026-09-08,Mumbai,Beauty,UPI,7556.73,226.70,Delivered
+ORD-000776,2025-12-11,Kolkata,Apparel,COD,6733.08,673.31,Delivered
+ORD-000777,2026-08-17,Pune,Home & Kitchen,Debit Card,29725.04,2080.75,Delivered
+ORD-000778,2025-10-19,Hyderabad,Apparel,COD,7063.54,211.91,Delivered
+ORD-000779,2025-01-01,Hyderabad,Beauty,COD,4052.37,283.67,Delivered
+ORD-000780,2025-01-06,Bengaluru,Sports,UPI,4560.82,228.04,Returned
+ORD-000781,2026-10-01,Bengaluru,Electronics,Credit Card,73865.88,8863.91,Delivered
+ORD-000782,2025-12-24,Bengaluru,Sports,UPI,5092.77,0.00,Delivered
+ORD-000783,2026-09-22,Bengaluru,Sports,Credit Card,7671.12,383.56,Delivered
+ORD-000784,2025-09-10,Chennai,Apparel,UPI,8997.21,1079.67,Delivered
+ORD-000785,2026-04-08,Pune,Sports,UPI,23108.86,0.00,Delivered
+ORD-000786,2026-08-22,Bengaluru,Beauty,Debit Card,1081.74,0.00,Delivered
+ORD-000787,2026-08-04,Pune,Electronics,Credit Card,82955.25,2488.66,Delivered
+ORD-000788,2025-02-01,Bengaluru,Beauty,Credit Card,885.73,88.57,Delivered
+ORD-000789,2026-07-23,Ahmedabad,Apparel,COD,2431.13,291.74,Delivered
+ORD-000790,2025-12-02,Bengaluru,Sports,UPI,14578.17,437.35,Delivered
+ORD-000791,2025-02-08,Delhi,Electronics,UPI,46516.56,5581.99,Delivered
+ORD-000792,2026-08-15,Mumbai,Beauty,Credit Card,6679.29,200.38,Delivered
+ORD-000793,2026-07-26,Delhi,Sports,UPI,6214.29,621.43,Delivered
+ORD-000794,2025-03-11,Mumbai,Beauty,UPI,3053.46,305.35,Delivered
+ORD-000795,2026-05-25,Mumbai,Apparel,UPI,4324.34,432.43,Cancelled
+ORD-000796,2025-12-10,Pune,Sports,UPI,23164.93,3474.74,Returned
+ORD-000797,2025-05-02,Hyderabad,Apparel,Debit Card,2956.44,147.82,Delivered
+ORD-000798,2025-04-25,Chennai,Electronics,Debit Card,24981.97,2498.20,Delivered
+ORD-000799,2025-01-18,Bengaluru,Electronics,Debit Card,30723.42,2150.64,Delivered
+ORD-000800,2026-03-03,Delhi,Sports,Credit Card,15080.51,754.03,Delivered
+ORD-000801,2026-02-14,Mumbai,Electronics,UPI,37336.12,4480.33,Delivered
+ORD-000802,2026-05-24,Ahmedabad,Sports,UPI,8251.73,577.62,Delivered
+ORD-000803,2025-08-16,Chennai,Home & Kitchen,Credit Card,30385.60,0.00,Delivered
+ORD-000804,2025-03-19,Kolkata,Beauty,Credit Card,4543.75,545.25,Delivered
+ORD-000805,2025-12-22,Pune,Electronics,Credit Card,19743.61,1974.36,Delivered
+ORD-000806,2025-11-02,Hyderabad,Sports,UPI,9163.54,641.45,Delivered
+ORD-000807,2026-01-25,Bengaluru,Home & Kitchen,UPI,22257.85,667.74,Delivered
+ORD-000808,2025-01-23,Ahmedabad,Beauty,COD,7617.74,1142.66,Delivered
+ORD-000809,2025-04-17,Mumbai,Home & Kitchen,UPI,31503.96,3780.48,Cancelled
+ORD-000810,2025-06-26,Delhi,Sports,Credit Card,24550.21,2946.03,Delivered
+ORD-000811,2025-12-15,Delhi,Home & Kitchen,UPI,31931.00,1596.55,Delivered
+ORD-000812,2026-11-01,Mumbai,Sports,Credit Card,19437.72,583.13,Returned
+ORD-000813,2025-04-23,Pune,Apparel,Credit Card,5559.73,833.96,Delivered
+ORD-000814,2025-04-02,Mumbai,Electronics,Debit Card,54053.98,6486.48,Delivered
+ORD-000815,2025-11-16,Bengaluru,Electronics,Debit Card,73302.74,5131.19,Delivered
+ORD-000816,2025-03-24,Mumbai,Home & Kitchen,UPI,6166.54,185.00,Cancelled
+ORD-000817,2026-04-21,Bengaluru,Sports,UPI,8131.98,813.20,Delivered
+ORD-000818,2026-01-06,Mumbai,Home & Kitchen,Debit Card,3702.16,555.32,Delivered
+ORD-000819,2026-01-17,Delhi,Home & Kitchen,UPI,7255.20,507.86,Delivered
+ORD-000820,2025-07-29,Ahmedabad,Beauty,UPI,6604.54,0.00,Delivered
+ORD-000821,2025-05-18,Kolkata,Apparel,COD,9262.88,0.00,Returned
+ORD-000822,2025-12-22,Kolkata,Beauty,UPI,5987.29,898.09,Delivered
+ORD-000823,2026-07-14,Bengaluru,Sports,Credit Card,20827.49,1457.92,Delivered
+ORD-000824,2026-11-12,Hyderabad,Sports,UPI,15429.92,1851.59,Delivered
+ORD-000825,2026-11-13,Ahmedabad,Beauty,Credit Card,7107.43,0.00,Delivered
+ORD-000826,2026-08-18,Pune,Electronics,UPI,54087.34,5408.73,Delivered
+ORD-000827,2026-10-05,Bengaluru,Beauty,UPI,7569.40,1135.41,Delivered
+ORD-000828,2025-12-27,Chennai,Electronics,UPI,66320.65,1989.62,Delivered
+ORD-000829,2026-11-26,Hyderabad,Electronics,UPI,19128.85,1912.88,Delivered
+ORD-000830,2026-04-04,Kolkata,Beauty,COD,650.54,45.54,Returned
+ORD-000831,2026-05-19,Kolkata,Electronics,Debit Card,25632.61,3075.91,Delivered
+ORD-000832,2025-12-16,Pune,Electronics,UPI,10935.19,1312.22,Delivered
+ORD-000833,2025-10-22,Delhi,Sports,UPI,17487.17,524.62,Delivered
+ORD-000834,2026-11-02,Mumbai,Home & Kitchen,Debit Card,20226.71,2427.21,Delivered
+ORD-000835,2026-07-22,Hyderabad,Electronics,UPI,41311.31,2065.57,Delivered
+ORD-000836,2025-01-03,Pune,Electronics,UPI,85615.13,2568.45,Delivered
+ORD-000837,2026-04-18,Kolkata,Beauty,UPI,4825.18,0.00,Delivered
+ORD-000838,2025-03-03,Pune,Beauty,UPI,4102.59,287.18,Returned
+ORD-000839,2026-09-30,Chennai,Home & Kitchen,UPI,22072.05,2207.20,Delivered
+ORD-000840,2025-01-26,Pune,Home & Kitchen,Debit Card,2248.52,337.28,Delivered
+ORD-000841,2025-05-19,Mumbai,Electronics,UPI,7035.40,492.48,Delivered
+ORD-000842,2025-05-18,Ahmedabad,Sports,Debit Card,16408.86,1640.89,Delivered
+ORD-000843,2025-09-08,Bengaluru,Electronics,UPI,11114.18,555.71,Delivered
+ORD-000844,2025-08-16,Delhi,Beauty,UPI,7238.64,0.00,Returned
+ORD-000845,2025-06-12,Hyderabad,Home & Kitchen,Credit Card,18919.79,1891.98,Delivered
+ORD-000846,2026-07-17,Hyderabad,Sports,COD,27652.83,1935.70,Cancelled
+ORD-000847,2025-09-03,Bengaluru,Home & Kitchen,Credit Card,15519.82,2327.97,Delivered
+ORD-000848,2026-02-08,Hyderabad,Apparel,Credit Card,7641.48,534.90,Delivered
+ORD-000849,2025-05-31,Mumbai,Sports,UPI,7206.76,360.34,Delivered
+ORD-000850,2026-09-14,Pune,Electronics,UPI,70715.82,2121.47,Delivered
+ORD-000851,2025-06-14,Mumbai,Home & Kitchen,UPI,20054.13,2406.50,Delivered
+ORD-000852,2026-03-04,Bengaluru,Electronics,UPI,30968.96,3096.90,Delivered
+ORD-000853,2026-04-24,Ahmedabad,Home & Kitchen,Debit Card,14465.68,1446.57,Delivered
+ORD-000854,2026-01-04,Chennai,Home & Kitchen,Credit Card,32357.51,2265.03,Delivered
+ORD-000855,2026-11-27,Bengaluru,Beauty,Debit Card,7631.07,763.11,Delivered
+ORD-000856,2026-03-15,Hyderabad,Electronics,UPI,79747.28,3987.36,Delivered
+ORD-000857,2026-09-14,Kolkata,Apparel,Debit Card,7224.59,361.23,Delivered
+ORD-000858,2025-09-21,Ahmedabad,Apparel,Credit Card,3869.20,0.00,Returned
+ORD-000859,2026-04-08,Mumbai,Sports,Debit Card,17314.17,519.43,Delivered
+ORD-000860,2025-11-18,Mumbai,Home & Kitchen,Debit Card,25134.56,1256.73,Delivered
+ORD-000861,2025-05-16,Mumbai,Home & Kitchen,Debit Card,8348.76,417.44,Delivered
+ORD-000862,2026-09-13,Delhi,Electronics,Credit Card,43549.10,0.00,Delivered
+ORD-000863,2025-08-30,Hyderabad,Beauty,UPI,6346.15,634.62,Returned
+ORD-000864,2025-06-09,Hyderabad,Sports,UPI,19239.04,577.17,Delivered
+ORD-000865,2025-02-04,Hyderabad,Sports,Credit Card,4039.16,201.96,Delivered
+ORD-000866,2026-02-09,Hyderabad,Beauty,Debit Card,7607.95,0.00,Delivered
+ORD-000867,2025-09-07,Bengaluru,Home & Kitchen,UPI,22720.93,681.63,Delivered
+ORD-000868,2025-04-26,Mumbai,Beauty,UPI,5852.55,292.63,Cancelled
+ORD-000869,2026-02-26,Bengaluru,Sports,UPI,14831.04,444.93,Delivered
+ORD-000870,2025-02-25,Bengaluru,Home & Kitchen,COD,20518.82,615.56,Delivered
+ORD-000871,2026-06-09,Mumbai,Electronics,UPI,14531.85,1017.23,Delivered
+ORD-000872,2026-11-24,Pune,Beauty,Debit Card,1890.81,189.08,Delivered
+ORD-000873,2026-09-27,Mumbai,Sports,Debit Card,10537.42,526.87,Delivered
+ORD-000874,2026-08-17,Delhi,Electronics,UPI,92565.57,13884.84,Delivered
+ORD-000875,2026-06-16,Pune,Beauty,Debit Card,1232.97,61.65,Delivered
+ORD-000876,2025-07-20,Kolkata,Apparel,UPI,2324.06,232.41,Delivered
+ORD-000877,2025-12-19,Delhi,Home & Kitchen,UPI,27818.48,1390.92,Delivered
+ORD-000878,2025-08-08,Hyderabad,Beauty,Credit Card,4163.00,124.89,Delivered
+ORD-000879,2026-09-11,Mumbai,Electronics,Credit Card,40025.95,4803.11,Delivered
+ORD-000880,2026-04-04,Delhi,Home & Kitchen,Credit Card,19113.35,1337.93,Delivered
+ORD-000881,2025-06-11,Chennai,Beauty,Credit Card,3539.72,176.99,Delivered
+ORD-000882,2026-02-27,Hyderabad,Beauty,UPI,5016.05,250.80,Delivered
+ORD-000883,2026-04-05,Pune,Sports,UPI,23575.88,0.00,Delivered
+ORD-000884,2025-02-24,Pune,Beauty,Credit Card,1868.20,130.77,Delivered
+ORD-000885,2026-05-28,Mumbai,Beauty,UPI,3085.64,370.28,Delivered
+ORD-000886,2026-09-22,Mumbai,Sports,UPI,25378.24,3045.39,Delivered
+ORD-000887,2026-03-25,Delhi,Sports,UPI,8799.74,879.97,Returned
+ORD-000888,2025-08-25,Kolkata,Home & Kitchen,COD,20389.40,2446.73,Delivered
+ORD-000889,2025-01-07,Pune,Home & Kitchen,Credit Card,34669.83,3466.98,Returned
+ORD-000890,2025-02-11,Mumbai,Home & Kitchen,Credit Card,3121.96,312.20,Cancelled
+ORD-000891,2025-01-25,Bengaluru,Electronics,Credit Card,82165.43,12324.81,Delivered
+ORD-000892,2025-10-24,Delhi,Home & Kitchen,UPI,25200.30,1764.02,Delivered
+ORD-000893,2026-10-18,Kolkata,Apparel,Debit Card,2826.96,197.89,Delivered
+ORD-000894,2026-05-19,Mumbai,Apparel,Credit Card,2217.34,0.00,Delivered
+ORD-000895,2025-03-07,Mumbai,Beauty,Debit Card,8298.55,248.96,Returned
+ORD-000896,2025-05-20,Delhi,Sports,UPI,26111.43,2611.14,Delivered
+ORD-000897,2025-11-26,Pune,Beauty,Credit Card,3310.22,99.31,Returned
+ORD-000898,2025-11-16,Kolkata,Apparel,Credit Card,8747.07,437.35,Delivered
+ORD-000899,2025-10-14,Mumbai,Electronics,Credit Card,55053.84,6606.46,Delivered
+ORD-000900,2026-10-30,Ahmedabad,Apparel,Debit Card,8951.10,895.11,Delivered
+ORD-000901,2025-03-10,Bengaluru,Electronics,Credit Card,50910.50,5091.05,Delivered
+ORD-000902,2026-09-12,Pune,Electronics,Credit Card,65776.85,6577.69,Returned
+ORD-000903,2025-12-19,Delhi,Sports,UPI,21998.09,1539.87,Delivered
+ORD-000904,2025-08-17,Bengaluru,Beauty,UPI,3290.96,493.64,Returned
+ORD-000905,2025-07-22,Mumbai,Home & Kitchen,UPI,25717.04,2571.70,Delivered
+ORD-000906,2026-09-21,Hyderabad,Electronics,UPI,63209.59,3160.48,Delivered
+ORD-000907,2026-09-01,Bengaluru,Apparel,UPI,6413.24,961.99,Delivered
+ORD-000908,2026-04-15,Mumbai,Home & Kitchen,Credit Card,1482.90,0.00,Delivered
+ORD-000909,2025-07-22,Chennai,Beauty,UPI,3426.62,102.80,Delivered
+ORD-000910,2025-03-07,Ahmedabad,Sports,Credit Card,24260.59,1213.03,Delivered
+ORD-000911,2026-08-22,Bengaluru,Beauty,Credit Card,6509.73,455.68,Delivered
+ORD-000912,2026-10-16,Bengaluru,Apparel,Credit Card,3082.68,369.92,Delivered
+ORD-000913,2025-11-06,Delhi,Electronics,UPI,7358.40,515.09,Cancelled
+ORD-000914,2026-07-03,Delhi,Sports,UPI,7232.22,867.87,Delivered
+ORD-000915,2025-12-15,Bengaluru,Beauty,UPI,545.50,81.83,Delivered
+ORD-000916,2026-05-11,Bengaluru,Electronics,Debit Card,11506.20,1150.62,Delivered
+ORD-000917,2026-09-16,Mumbai,Home & Kitchen,Credit Card,12388.89,619.44,Delivered
+ORD-000918,2026-08-22,Mumbai,Apparel,UPI,8997.74,899.77,Delivered
+ORD-000919,2026-06-07,Mumbai,Apparel,UPI,4239.95,0.00,Delivered
+ORD-000920,2025-10-01,Bengaluru,Sports,UPI,3715.89,260.11,Delivered
+ORD-000921,2026-04-07,Pune,Electronics,Debit Card,59794.24,0.00,Cancelled
+ORD-000922,2025-03-09,Chennai,Electronics,UPI,67996.95,0.00,Delivered
+ORD-000923,2026-11-27,Mumbai,Sports,UPI,22666.72,680.00,Delivered
+ORD-000924,2026-08-21,Delhi,Electronics,COD,61587.20,3079.36,Delivered
+ORD-000925,2025-02-27,Bengaluru,Home & Kitchen,UPI,9749.44,1462.42,Delivered
+ORD-000926,2025-07-25,Mumbai,Electronics,UPI,26387.07,3958.06,Cancelled
+ORD-000927,2026-05-17,Delhi,Apparel,UPI,7596.41,227.89,Delivered
+ORD-000928,2025-12-09,Hyderabad,Apparel,UPI,7637.82,0.00,Delivered
+ORD-000929,2025-12-13,Mumbai,Sports,Credit Card,20616.47,3092.47,Delivered
+ORD-000930,2025-10-31,Bengaluru,Electronics,Credit Card,88792.67,10655.12,Returned
+ORD-000931,2026-08-22,Delhi,Sports,UPI,1000.37,120.04,Returned
+ORD-000932,2025-10-26,Ahmedabad,Electronics,Debit Card,52461.91,0.00,Delivered
+ORD-000933,2025-09-16,Hyderabad,Sports,UPI,15406.74,770.34,Delivered
+ORD-000934,2025-09-22,Mumbai,Electronics,UPI,36295.37,5444.31,Delivered
+ORD-000935,2025-10-26,Pune,Apparel,UPI,2695.79,0.00,Delivered
+ORD-000936,2026-01-13,Mumbai,Electronics,Credit Card,60832.08,3041.60,Delivered
+ORD-000937,2026-07-14,Ahmedabad,Apparel,UPI,1103.39,0.00,Delivered
+ORD-000938,2026-02-19,Ahmedabad,Sports,Debit Card,18336.35,1283.54,Cancelled
+ORD-000939,2025-09-20,Chennai,Electronics,UPI,5926.45,0.00,Delivered
+ORD-000940,2026-11-07,Kolkata,Sports,UPI,13321.84,1598.62,Delivered
+ORD-000941,2026-01-15,Pune,Electronics,UPI,5911.18,177.34,Returned
+ORD-000942,2025-04-12,Mumbai,Electronics,Credit Card,24948.14,2993.78,Returned
+ORD-000943,2026-10-11,Pune,Electronics,Debit Card,44697.07,1340.91,Delivered
+ORD-000944,2025-06-21,Mumbai,Beauty,UPI,5239.57,523.96,Delivered
+ORD-000945,2026-03-24,Delhi,Beauty,UPI,3060.09,367.21,Cancelled
+ORD-000946,2025-05-15,Bengaluru,Apparel,UPI,9335.78,933.58,Delivered
+ORD-000947,2026-03-06,Mumbai,Beauty,UPI,1802.81,90.14,Delivered
+ORD-000948,2026-05-07,Pune,Apparel,Debit Card,1829.64,274.45,Delivered
+ORD-000949,2025-05-20,Kolkata,Beauty,Credit Card,1099.82,0.00,Delivered
+ORD-000950,2026-09-08,Hyderabad,Home & Kitchen,Credit Card,15151.56,2272.73,Delivered
+ORD-000951,2025-07-05,Kolkata,Home & Kitchen,Credit Card,18784.95,1314.95,Delivered
+ORD-000952,2025-03-10,Pune,Apparel,Debit Card,8804.35,880.44,Delivered
+ORD-000953,2025-04-02,Ahmedabad,Electronics,COD,54088.21,1622.65,Delivered
+ORD-000954,2026-08-22,Pune,Sports,UPI,14654.35,1025.80,Delivered
+ORD-000955,2026-10-18,Ahmedabad,Electronics,UPI,76186.70,9142.40,Delivered
+ORD-000956,2025-08-10,Bengaluru,Electronics,UPI,7497.55,374.88,Delivered
+ORD-000957,2025-02-10,Kolkata,Beauty,UPI,798.71,95.85,Delivered
+ORD-000958,2026-11-27,Bengaluru,Beauty,UPI,4594.97,0.00,Delivered
+ORD-000959,2026-11-29,Bengaluru,Beauty,Debit Card,2049.95,245.99,Delivered
+ORD-000960,2026-11-07,Mumbai,Electronics,COD,24433.45,1710.34,Delivered
+ORD-000961,2025-04-23,Bengaluru,Sports,Credit Card,14027.45,981.92,Delivered
+ORD-000962,2025-05-31,Pune,Home & Kitchen,COD,5637.76,676.53,Delivered
+ORD-000963,2025-02-16,Bengaluru,Apparel,UPI,1062.67,106.27,Delivered
+ORD-000964,2025-06-20,Kolkata,Beauty,Credit Card,1828.17,91.41,Delivered
+ORD-000965,2026-03-06,Chennai,Sports,UPI,25441.17,2544.12,Returned
+ORD-000966,2026-04-05,Delhi,Beauty,UPI,7390.70,221.72,Delivered
+ORD-000967,2025-07-12,Bengaluru,Beauty,Credit Card,6376.24,191.29,Returned
+ORD-000968,2026-11-29,Mumbai,Sports,COD,26543.44,2654.34,Delivered
+ORD-000969,2025-01-27,Delhi,Beauty,UPI,6354.48,635.45,Delivered
+ORD-000970,2025-03-06,Delhi,Electronics,UPI,44350.83,1330.52,Delivered
+ORD-000971,2025-07-05,Pune,Apparel,UPI,2199.65,109.98,Delivered
+ORD-000972,2026-10-29,Pune,Home & Kitchen,Credit Card,6501.30,455.09,Cancelled
+ORD-000973,2026-07-01,Delhi,Beauty,Debit Card,6663.27,999.49,Delivered
+ORD-000974,2026-10-31,Pune,Beauty,UPI,6116.41,0.00,Delivered
+ORD-000975,2026-08-08,Bengaluru,Sports,COD,1786.55,125.06,Delivered
+ORD-000976,2026-04-27,Kolkata,Apparel,Debit Card,9600.92,0.00,Delivered
+ORD-000977,2025-10-25,Bengaluru,Home & Kitchen,Credit Card,31191.25,0.00,Delivered
+ORD-000978,2025-02-22,Pune,Apparel,Debit Card,8024.35,962.92,Delivered
+ORD-000979,2026-05-20,Delhi,Home & Kitchen,COD,9113.51,0.00,Delivered
+ORD-000980,2025-06-25,Bengaluru,Apparel,COD,9210.86,1381.63,Delivered
+ORD-000981,2025-10-17,Bengaluru,Beauty,Credit Card,2681.02,0.00,Delivered
+ORD-000982,2026-06-11,Chennai,Electronics,COD,45990.16,4599.02,Delivered
+ORD-000983,2026-09-21,Ahmedabad,Home & Kitchen,COD,28196.73,3383.61,Delivered
+ORD-000984,2026-11-29,Mumbai,Beauty,COD,1152.84,80.70,Delivered
+ORD-000985,2025-04-25,Delhi,Apparel,Debit Card,3818.15,458.18,Delivered
+ORD-000986,2026-02-25,Kolkata,Electronics,UPI,29618.17,3554.18,Delivered
+ORD-000987,2025-01-18,Kolkata,Electronics,UPI,29465.30,0.00,Cancelled
+ORD-000988,2026-05-25,Pune,Home & Kitchen,UPI,14997.52,749.88,Delivered
+ORD-000989,2025-12-22,Bengaluru,Sports,UPI,23715.70,1660.10,Delivered
+ORD-000990,2026-01-12,Bengaluru,Apparel,UPI,9618.73,288.56,Returned
+ORD-000991,2025-05-10,Pune,Apparel,UPI,4690.27,328.32,Delivered
+ORD-000992,2026-07-05,Hyderabad,Apparel,Credit Card,11697.23,1754.58,Delivered
+ORD-000993,2026-03-23,Mumbai,Apparel,UPI,2021.17,101.06,Delivered
+ORD-000994,2025-09-04,Ahmedabad,Sports,UPI,20063.34,2407.60,Delivered
+ORD-000995,2025-01-20,Delhi,Apparel,Credit Card,6730.17,0.00,Delivered
+ORD-000996,2025-01-04,Ahmedabad,Beauty,Credit Card,7918.88,237.57,Delivered
+ORD-000997,2026-08-09,Ahmedabad,Home & Kitchen,Credit Card,17112.96,855.65,Delivered
+ORD-000998,2025-09-21,Hyderabad,Sports,Debit Card,20643.54,1445.05,Returned
+ORD-000999,2025-08-28,Mumbai,Apparel,Credit Card,8361.49,0.00,Delivered
+ORD-001000,2026-04-18,Pune,Home & Kitchen,Credit Card,4144.36,0.00,Delivered
+ORD-001001,2026-02-23,Chennai,Home & Kitchen,Credit Card,7654.33,0.00,Cancelled
+ORD-001002,2025-09-04,Pune,Sports,Credit Card,11588.88,811.22,Delivered
+ORD-001003,2026-10-26,Delhi,Home & Kitchen,UPI,14516.97,1742.04,Delivered
+ORD-001004,2026-11-11,Pune,Home & Kitchen,UPI,12946.07,906.22,Returned
+ORD-001005,2025-05-08,Chennai,Beauty,COD,6919.67,345.98,Delivered
+ORD-001006,2026-04-10,Mumbai,Beauty,UPI,1573.52,157.35,Delivered
+ORD-001007,2026-04-04,Hyderabad,Sports,UPI,27637.90,0.00,Delivered
+ORD-001008,2025-12-25,Hyderabad,Home & Kitchen,Debit Card,15093.48,1509.35,Delivered
+ORD-001009,2026-03-07,Delhi,Apparel,Debit Card,10104.81,505.24,Delivered
+ORD-001010,2026-07-29,Delhi,Sports,UPI,9136.08,913.61,Delivered
+ORD-001011,2026-10-10,Pune,Home & Kitchen,UPI,11205.76,1344.69,Delivered
+ORD-001012,2026-06-19,Pune,Home & Kitchen,UPI,15183.33,1062.83,Delivered
+ORD-001013,2026-04-11,Hyderabad,Beauty,Credit Card,8454.38,0.00,Delivered
+ORD-001014,2026-06-24,Chennai,Home & Kitchen,UPI,22351.87,1564.63,Delivered
+ORD-001015,2026-03-28,Mumbai,Electronics,UPI,80688.41,2420.65,Returned
+ORD-001016,2025-07-31,Bengaluru,Apparel,Credit Card,4738.46,0.00,Cancelled
+ORD-001017,2026-05-12,Kolkata,Electronics,Credit Card,29311.70,2931.17,Delivered
+ORD-001018,2026-08-08,Mumbai,Apparel,UPI,9340.99,934.10,Delivered
+ORD-001019,2026-06-19,Bengaluru,Home & Kitchen,Credit Card,10229.61,1227.55,Delivered
+ORD-001020,2025-08-07,Bengaluru,Apparel,Credit Card,845.74,84.57,Delivered
+ORD-001021,2026-01-26,Bengaluru,Apparel,UPI,1857.32,55.72,Returned
+ORD-001022,2026-10-20,Delhi,Sports,Credit Card,19589.59,1958.96,Delivered
+ORD-001023,2025-04-01,Chennai,Electronics,COD,41104.53,0.00,Delivered
+ORD-001024,2026-09-27,Delhi,Home & Kitchen,COD,24495.72,734.87,Delivered
+ORD-001025,2025-01-23,Hyderabad,Home & Kitchen,UPI,6855.04,342.75,Delivered
+ORD-001026,2025-04-08,Bengaluru,Apparel,COD,8474.93,423.75,Delivered
+ORD-001027,2026-01-12,Hyderabad,Electronics,UPI,9690.52,1453.58,Delivered
+ORD-001028,2025-04-03,Kolkata,Sports,UPI,16975.07,1188.25,Delivered
+ORD-001029,2025-04-07,Kolkata,Electronics,UPI,72295.90,10844.38,Returned
+ORD-001030,2025-03-12,Mumbai,Apparel,Debit Card,8277.79,0.00,Delivered
+ORD-001031,2026-10-27,Delhi,Sports,Credit Card,10326.37,309.79,Delivered
+ORD-001032,2026-03-26,Hyderabad,Sports,Credit Card,2751.93,412.79,Delivered
+ORD-001033,2026-02-22,Mumbai,Home & Kitchen,Credit Card,6840.30,1026.05,Returned
+ORD-001034,2025-10-12,Hyderabad,Sports,UPI,23970.14,1677.91,Delivered
+ORD-001035,2025-10-22,Delhi,Electronics,Credit Card,19228.49,961.42,Delivered
+ORD-001036,2026-02-08,Mumbai,Home & Kitchen,Debit Card,5202.92,0.00,Delivered
+ORD-001037,2025-09-12,Delhi,Sports,UPI,20469.90,0.00,Delivered
+ORD-001038,2025-12-11,Bengaluru,Home & Kitchen,UPI,24359.58,3653.94,Cancelled
+ORD-001039,2026-11-26,Chennai,Beauty,UPI,1969.72,0.00,Delivered
+ORD-001040,2026-01-17,Hyderabad,Apparel,UPI,844.48,101.34,Delivered
+ORD-001041,2025-11-08,Hyderabad,Electronics,COD,13527.65,946.94,Delivered
+ORD-001042,2025-09-21,Bengaluru,Apparel,Debit Card,1431.23,42.94,Delivered
+ORD-001043,2026-01-23,Bengaluru,Apparel,Credit Card,10170.63,1220.48,Delivered
+ORD-001044,2026-05-16,Ahmedabad,Home & Kitchen,UPI,26714.30,4007.14,Delivered
+ORD-001045,2025-08-05,Mumbai,Beauty,UPI,8399.56,839.96,Delivered
+ORD-001046,2025-04-15,Mumbai,Beauty,Debit Card,4453.05,534.37,Delivered
+ORD-001047,2025-10-25,Pune,Beauty,UPI,5908.76,177.26,Delivered
+ORD-001048,2026-05-29,Hyderabad,Sports,Debit Card,3510.64,0.00,Delivered
+ORD-001049,2026-01-16,Delhi,Apparel,Credit Card,4017.26,281.21,Delivered
+ORD-001050,2025-01-25,Ahmedabad,Sports,COD,15713.40,2357.01,Delivered
+ORD-001051,2025-12-10,Delhi,Beauty,UPI,2982.20,208.75,Delivered
+ORD-001052,2026-01-17,Delhi,Home & Kitchen,UPI,31079.81,932.39,Delivered
+ORD-001053,2026-05-28,Delhi,Electronics,Credit Card,55119.11,3858.34,Delivered
+ORD-001054,2025-02-13,Delhi,Sports,Credit Card,24052.92,2405.29,Cancelled
+ORD-001055,2025-08-09,Bengaluru,Sports,UPI,19232.82,2884.92,Delivered
+ORD-001056,2026-03-30,Mumbai,Home & Kitchen,COD,12861.81,1543.42,Delivered
+ORD-001057,2025-11-16,Bengaluru,Electronics,Credit Card,42103.71,2105.19,Delivered
+ORD-001058,2025-02-20,Chennai,Home & Kitchen,UPI,21146.08,2537.53,Delivered
+ORD-001059,2026-05-26,Chennai,Sports,Credit Card,9737.77,681.64,Returned
+ORD-001060,2026-04-02,Mumbai,Home & Kitchen,UPI,1693.68,118.56,Delivered
+ORD-001061,2026-01-15,Mumbai,Home & Kitchen,Credit Card,20466.31,3069.95,Delivered
+ORD-001062,2025-09-21,Mumbai,Sports,UPI,22890.49,2746.86,Cancelled
+ORD-001063,2026-09-04,Mumbai,Apparel,Debit Card,6315.55,947.33,Delivered
+ORD-001064,2025-11-09,Chennai,Home & Kitchen,Credit Card,2616.07,261.61,Cancelled
+ORD-001065,2025-08-01,Mumbai,Sports,Debit Card,3467.28,173.36,Delivered
+ORD-001066,2026-05-22,Chennai,Apparel,Credit Card,4624.68,0.00,Delivered
+ORD-001067,2025-11-09,Bengaluru,Sports,Credit Card,9391.87,657.43,Delivered
+ORD-001068,2026-05-03,Hyderabad,Sports,Debit Card,5794.28,0.00,Delivered
+ORD-001069,2026-07-31,Kolkata,Apparel,UPI,8167.11,1225.07,Delivered
+ORD-001070,2026-03-16,Hyderabad,Sports,UPI,24010.19,1680.71,Delivered
+ORD-001071,2026-08-03,Hyderabad,Beauty,UPI,1639.34,49.18,Delivered
+ORD-001072,2026-05-08,Bengaluru,Home & Kitchen,UPI,30246.32,0.00,Delivered
+ORD-001073,2025-07-03,Delhi,Apparel,UPI,3597.85,359.79,Delivered
+ORD-001074,2025-12-27,Delhi,Apparel,COD,9706.61,485.33,Delivered
+ORD-001075,2025-04-16,Mumbai,Electronics,Debit Card,21184.12,1059.21,Delivered
+ORD-001076,2025-02-02,Ahmedabad,Sports,Credit Card,5669.20,850.38,Delivered
+ORD-001077,2026-11-05,Mumbai,Electronics,COD,31536.19,1576.81,Returned
+ORD-001078,2026-07-17,Chennai,Electronics,UPI,39212.79,5881.92,Delivered
+ORD-001079,2026-05-31,Chennai,Sports,COD,26182.55,2618.26,Cancelled
+ORD-001080,2025-07-04,Pune,Home & Kitchen,Debit Card,17879.34,0.00,Delivered
+ORD-001081,2026-08-05,Hyderabad,Sports,COD,20879.11,3131.87,Delivered
+ORD-001082,2025-12-08,Delhi,Electronics,Debit Card,18701.77,935.09,Delivered
+ORD-001083,2025-09-03,Delhi,Sports,UPI,11054.51,0.00,Delivered
+ORD-001084,2025-10-09,Delhi,Home & Kitchen,UPI,30900.74,927.02,Delivered
+ORD-001085,2026-05-30,Chennai,Sports,UPI,1843.34,221.20,Returned
+ORD-001086,2025-08-29,Pune,Apparel,Credit Card,3558.71,249.11,Returned
+ORD-001087,2026-10-29,Delhi,Electronics,UPI,51979.24,1559.38,Cancelled
+ORD-001088,2026-08-11,Bengaluru,Home & Kitchen,UPI,11230.20,1684.53,Returned
+ORD-001089,2026-08-19,Pune,Beauty,Debit Card,5532.39,829.86,Delivered
+ORD-001090,2026-01-01,Hyderabad,Electronics,COD,78645.79,5505.21,Delivered
+ORD-001091,2025-03-19,Chennai,Beauty,Credit Card,7507.93,1126.19,Delivered
+ORD-001092,2026-09-24,Delhi,Home & Kitchen,UPI,15309.60,1837.15,Delivered
+ORD-001093,2026-05-05,Delhi,Electronics,Credit Card,61826.98,1854.81,Delivered
+ORD-001094,2026-03-24,Mumbai,Apparel,UPI,7799.75,389.99,Delivered
+ORD-001095,2025-11-15,Chennai,Apparel,UPI,10270.65,1232.48,Delivered
+ORD-001096,2026-04-06,Chennai,Apparel,Debit Card,3645.68,437.48,Delivered
+ORD-001097,2026-11-12,Bengaluru,Beauty,Debit Card,3409.18,238.64,Delivered
+ORD-001098,2026-05-18,Pune,Electronics,UPI,90200.10,9020.01,Delivered
+ORD-001099,2026-10-24,Mumbai,Beauty,UPI,2046.04,245.52,Delivered
+ORD-001100,2025-05-13,Ahmedabad,Home & Kitchen,UPI,6074.54,303.73,Delivered
+ORD-001101,2026-10-05,Hyderabad,Beauty,UPI,6675.54,467.29,Delivered
+ORD-001102,2026-08-31,Bengaluru,Apparel,Debit Card,11390.39,1708.56,Delivered
+ORD-001103,2025-06-17,Ahmedabad,Beauty,UPI,7343.52,734.35,Delivered
+ORD-001104,2025-04-24,Mumbai,Beauty,COD,1901.98,285.30,Delivered
+ORD-001105,2026-03-29,Hyderabad,Beauty,UPI,7753.99,387.70,Delivered
+ORD-001106,2025-11-05,Hyderabad,Apparel,Credit Card,10547.31,1265.68,Delivered
+ORD-001107,2026-03-09,Mumbai,Sports,UPI,7843.71,0.00,Delivered
+ORD-001108,2026-09-16,Pune,Home & Kitchen,Debit Card,34889.14,4186.70,Delivered
+ORD-001109,2025-08-23,Ahmedabad,Home & Kitchen,Credit Card,18154.43,1270.81,Delivered
+ORD-001110,2025-07-22,Mumbai,Sports,Credit Card,2014.49,60.43,Delivered
+ORD-001111,2026-07-06,Delhi,Beauty,UPI,1511.95,75.60,Delivered
+ORD-001112,2026-11-09,Ahmedabad,Electronics,UPI,93012.79,6510.90,Delivered
+ORD-001113,2026-04-22,Chennai,Beauty,COD,2727.55,136.38,Delivered
+ORD-001114,2026-07-27,Ahmedabad,Beauty,Debit Card,7636.01,381.80,Delivered
+ORD-001115,2025-02-12,Bengaluru,Beauty,UPI,878.44,26.35,Delivered
+ORD-001116,2025-02-01,Delhi,Beauty,COD,3963.26,277.43,Delivered
+ORD-001117,2026-07-14,Chennai,Beauty,UPI,4418.56,662.78,Delivered
+ORD-001118,2026-08-06,Delhi,Home & Kitchen,UPI,7142.27,214.27,Returned
+ORD-001119,2026-02-13,Hyderabad,Sports,UPI,6655.94,0.00,Returned
+ORD-001120,2025-03-15,Kolkata,Apparel,UPI,9381.26,1125.75,Delivered
+ORD-001121,2025-03-24,Chennai,Electronics,UPI,38960.71,3896.07,Delivered
+ORD-001122,2026-04-07,Pune,Beauty,UPI,4105.15,205.26,Delivered
+ORD-001123,2026-07-23,Ahmedabad,Sports,COD,26669.28,1333.46,Delivered
+ORD-001124,2026-09-15,Pune,Apparel,UPI,3088.45,0.00,Delivered
+ORD-001125,2025-10-24,Mumbai,Electronics,UPI,53111.95,5311.19,Delivered
+ORD-001126,2025-06-11,Mumbai,Beauty,Debit Card,1167.97,175.20,Delivered
+ORD-001127,2026-09-15,Delhi,Apparel,Debit Card,2062.80,144.40,Delivered
+ORD-001128,2025-03-16,Chennai,Sports,Credit Card,4457.87,534.94,Delivered
+ORD-001129,2026-04-12,Delhi,Beauty,Debit Card,4285.34,428.53,Delivered
+ORD-001130,2025-11-27,Mumbai,Sports,Credit Card,5950.24,714.03,Cancelled
+ORD-001131,2025-05-01,Kolkata,Apparel,Credit Card,8018.00,962.16,Delivered
+ORD-001132,2025-03-03,Kolkata,Electronics,UPI,29390.03,2057.30,Delivered
+ORD-001133,2026-10-16,Bengaluru,Apparel,UPI,8432.75,421.64,Delivered
+ORD-001134,2026-02-03,Mumbai,Sports,UPI,2974.03,0.00,Delivered
+ORD-001135,2025-07-17,Pune,Sports,Debit Card,22927.55,1146.38,Delivered
+ORD-001136,2026-10-17,Delhi,Beauty,UPI,1895.40,56.86,Returned
+ORD-001137,2025-12-20,Hyderabad,Home & Kitchen,UPI,11674.18,1400.90,Delivered
+ORD-001138,2026-09-22,Mumbai,Home & Kitchen,UPI,33868.47,5080.27,Delivered
+ORD-001139,2025-03-24,Delhi,Sports,UPI,7927.51,951.30,Delivered
+ORD-001140,2025-12-24,Hyderabad,Electronics,Debit Card,18385.52,1286.99,Cancelled
+ORD-001141,2026-04-26,Chennai,Sports,Credit Card,20572.20,1028.61,Delivered
+ORD-001142,2025-04-08,Mumbai,Beauty,UPI,6927.36,0.00,Delivered
+ORD-001143,2026-01-09,Pune,Apparel,Credit Card,10406.84,312.21,Delivered
+ORD-001144,2026-08-21,Delhi,Sports,UPI,6073.78,303.69,Delivered
+ORD-001145,2026-06-30,Delhi,Apparel,Credit Card,10897.29,1307.67,Delivered
+ORD-001146,2025-08-18,Pune,Beauty,Debit Card,5161.07,154.83,Delivered
+ORD-001147,2026-07-08,Delhi,Electronics,UPI,11996.38,1799.46,Delivered
+ORD-001148,2025-08-14,Mumbai,Sports,UPI,17047.25,1704.73,Delivered
+ORD-001149,2026-11-05,Delhi,Sports,Credit Card,26246.11,3936.92,Delivered
+ORD-001150,2025-02-19,Bengaluru,Beauty,Credit Card,5090.05,509.01,Returned
+ORD-001151,2025-09-27,Delhi,Electronics,UPI,48267.96,5792.16,Delivered
+ORD-001152,2025-06-30,Delhi,Apparel,Credit Card,6002.42,420.17,Delivered
+ORD-001153,2026-05-26,Delhi,Sports,COD,24028.60,2883.43,Delivered
+ORD-001154,2026-06-07,Pune,Beauty,UPI,8176.42,1226.46,Delivered
+ORD-001155,2026-06-21,Hyderabad,Apparel,Credit Card,7726.82,386.34,Delivered
+ORD-001156,2025-03-20,Chennai,Apparel,COD,2466.35,172.64,Delivered
+ORD-001157,2025-01-15,Bengaluru,Apparel,UPI,3066.59,0.00,Delivered
+ORD-001158,2025-01-25,Chennai,Apparel,UPI,10055.82,1005.58,Delivered
+ORD-001159,2026-01-13,Bengaluru,Apparel,UPI,2063.77,61.91,Delivered
+ORD-001160,2025-07-27,Kolkata,Electronics,Debit Card,73733.78,7373.38,Returned
+ORD-001161,2025-02-09,Kolkata,Sports,UPI,19043.07,2285.17,Delivered
+ORD-001162,2026-04-20,Pune,Electronics,Debit Card,92656.03,13898.40,Delivered
+ORD-001163,2025-05-10,Pune,Sports,Debit Card,2037.37,0.00,Returned
+ORD-001164,2025-12-09,Hyderabad,Apparel,Credit Card,8930.35,1071.64,Returned
+ORD-001165,2026-09-29,Mumbai,Apparel,Debit Card,8012.15,400.61,Delivered
+ORD-001166,2025-07-10,Chennai,Beauty,UPI,6642.22,0.00,Delivered
+ORD-001167,2026-07-10,Hyderabad,Apparel,UPI,1663.14,83.16,Delivered
+ORD-001168,2025-11-24,Chennai,Apparel,UPI,9211.23,921.12,Delivered
+ORD-001169,2026-02-05,Chennai,Beauty,UPI,7679.43,1151.91,Delivered
+ORD-001170,2026-09-19,Delhi,Apparel,UPI,9402.72,1128.33,Delivered
+ORD-001171,2025-12-04,Mumbai,Beauty,Debit Card,8354.66,250.64,Delivered
+ORD-001172,2026-05-06,Ahmedabad,Apparel,Debit Card,10898.38,0.00,Returned
+ORD-001173,2026-06-29,Delhi,Home & Kitchen,UPI,15256.38,1830.77,Delivered
+ORD-001174,2026-02-14,Pune,Home & Kitchen,UPI,1268.68,63.43,Delivered
+ORD-001175,2026-09-05,Pune,Apparel,UPI,10729.65,1072.96,Delivered
+ORD-001176,2025-03-07,Mumbai,Beauty,UPI,6691.97,334.60,Delivered
+ORD-001177,2025-08-09,Bengaluru,Apparel,Credit Card,6581.31,658.13,Delivered
+ORD-001178,2025-01-19,Mumbai,Home & Kitchen,Debit Card,26739.58,802.19,Delivered
+ORD-001179,2026-07-19,Delhi,Apparel,Credit Card,10104.19,505.21,Delivered
+ORD-001180,2025-10-03,Mumbai,Home & Kitchen,Debit Card,9831.72,983.17,Cancelled
+ORD-001181,2025-01-05,Delhi,Beauty,COD,2848.59,341.83,Delivered
+ORD-001182,2026-06-01,Delhi,Sports,Credit Card,16227.68,1947.32,Delivered
+ORD-001183,2026-07-10,Pune,Home & Kitchen,UPI,23675.36,3551.30,Delivered
+ORD-001184,2026-03-29,Mumbai,Apparel,Debit Card,1889.06,188.91,Delivered
+ORD-001185,2025-11-17,Mumbai,Apparel,UPI,8741.54,1311.23,Returned
+ORD-001186,2025-10-14,Hyderabad,Beauty,UPI,2179.01,0.00,Delivered
+ORD-001187,2026-01-23,Pune,Beauty,COD,7469.72,746.97,Delivered
+ORD-001188,2026-10-02,Mumbai,Beauty,Credit Card,6340.32,443.82,Delivered
+ORD-001189,2026-02-03,Chennai,Beauty,UPI,1491.55,178.99,Delivered
+ORD-001190,2026-03-11,Bengaluru,Beauty,COD,712.49,21.37,Delivered
+ORD-001191,2026-03-21,Bengaluru,Beauty,Credit Card,1338.21,66.91,Delivered
+ORD-001192,2025-08-17,Delhi,Home & Kitchen,Debit Card,34694.68,1734.73,Delivered
+ORD-001193,2026-11-22,Bengaluru,Sports,UPI,12329.61,616.48,Delivered
+ORD-001194,2025-02-22,Kolkata,Electronics,UPI,13815.33,690.77,Delivered
+ORD-001195,2026-08-30,Bengaluru,Sports,Debit Card,13159.35,657.97,Delivered
+ORD-001196,2026-05-10,Delhi,Apparel,UPI,9310.05,931.00,Delivered
+ORD-001197,2026-06-01,Pune,Home & Kitchen,UPI,4036.71,403.67,Returned
+ORD-001198,2026-11-23,Delhi,Home & Kitchen,UPI,19393.81,2327.26,Delivered
+ORD-001199,2026-05-05,Chennai,Apparel,Credit Card,8691.46,869.15,Delivered
+ORD-001200,2025-05-30,Ahmedabad,Electronics,Credit Card,62062.06,0.00,Delivered
+ORD-001201,2026-01-05,Delhi,Sports,UPI,15039.53,2255.93,Delivered
+ORD-001202,2025-08-02,Chennai,Sports,UPI,5771.05,0.00,Delivered
+ORD-001203,2026-02-19,Pune,Sports,UPI,12938.62,1940.79,Delivered
+ORD-001204,2025-11-19,Mumbai,Electronics,Credit Card,33945.98,1018.38,Delivered
+ORD-001205,2026-02-25,Mumbai,Electronics,UPI,13104.63,0.00,Delivered
+ORD-001206,2026-06-12,Mumbai,Electronics,Credit Card,16766.03,1173.62,Delivered
+ORD-001207,2025-10-30,Mumbai,Electronics,UPI,68480.31,3424.02,Returned
+ORD-001208,2026-11-30,Mumbai,Home & Kitchen,UPI,13767.45,2065.12,Delivered
+ORD-001209,2026-08-08,Delhi,Sports,COD,7308.91,730.89,Delivered
+ORD-001210,2025-02-20,Delhi,Home & Kitchen,UPI,16804.00,1176.28,Delivered
+ORD-001211,2026-06-09,Mumbai,Electronics,Debit Card,27397.28,2739.73,Delivered
+ORD-001212,2025-12-13,Mumbai,Apparel,Credit Card,4142.13,289.95,Delivered
+ORD-001213,2026-08-31,Bengaluru,Apparel,COD,4918.35,147.55,Cancelled
+ORD-001214,2026-09-24,Delhi,Sports,Debit Card,13142.21,0.00,Delivered
+ORD-001215,2025-08-01,Pune,Apparel,Debit Card,706.14,49.43,Delivered
+ORD-001216,2026-03-31,Chennai,Home & Kitchen,UPI,29642.91,889.29,Delivered
+ORD-001217,2025-03-11,Delhi,Sports,UPI,16159.51,807.98,Delivered
+ORD-001218,2025-06-13,Pune,Sports,COD,27968.06,1957.76,Delivered
+ORD-001219,2026-07-04,Delhi,Home & Kitchen,UPI,22595.78,3389.37,Cancelled
+ORD-001220,2025-09-13,Mumbai,Home & Kitchen,Credit Card,8161.21,816.12,Delivered
+ORD-001221,2025-01-08,Hyderabad,Electronics,UPI,58812.77,0.00,Returned
+ORD-001222,2025-03-05,Chennai,Beauty,Credit Card,6587.85,658.79,Delivered
+ORD-001223,2026-06-06,Delhi,Electronics,UPI,85062.93,12759.44,Cancelled
+ORD-001224,2025-10-28,Mumbai,Beauty,Debit Card,7111.11,355.56,Delivered
+ORD-001225,2025-05-30,Delhi,Electronics,UPI,14040.66,702.03,Delivered
+ORD-001226,2025-10-05,Mumbai,Home & Kitchen,Debit Card,24138.85,2896.66,Delivered
+ORD-001227,2025-10-09,Mumbai,Apparel,Credit Card,3347.11,234.30,Delivered
+ORD-001228,2026-09-30,Pune,Sports,UPI,6566.24,196.99,Delivered
+ORD-001229,2025-05-31,Pune,Sports,Credit Card,14287.71,1428.77,Delivered
+ORD-001230,2025-04-10,Hyderabad,Sports,UPI,5656.83,565.68,Cancelled
+ORD-001231,2026-08-31,Bengaluru,Apparel,Debit Card,10655.33,1278.64,Delivered
+ORD-001232,2026-03-12,Kolkata,Sports,UPI,17551.77,2106.21,Delivered
+ORD-001233,2025-12-02,Chennai,Electronics,UPI,81482.03,4074.10,Delivered
+ORD-001234,2026-02-06,Hyderabad,Sports,COD,13544.50,677.23,Delivered
+ORD-001235,2025-12-15,Bengaluru,Home & Kitchen,UPI,32225.31,3222.53,Delivered
+ORD-001236,2025-06-25,Ahmedabad,Sports,UPI,22787.94,2734.55,Delivered
+ORD-001237,2025-08-30,Mumbai,Apparel,Credit Card,2924.71,146.24,Delivered
+ORD-001238,2026-09-12,Pune,Beauty,UPI,6954.88,695.49,Delivered
+ORD-001239,2026-10-09,Mumbai,Electronics,UPI,46305.83,2315.29,Delivered
+ORD-001240,2025-12-07,Hyderabad,Electronics,Credit Card,74256.83,7425.68,Delivered
+ORD-001241,2025-10-21,Bengaluru,Electronics,Debit Card,92643.62,0.00,Delivered
+ORD-001242,2025-12-10,Mumbai,Apparel,Credit Card,1400.63,210.09,Delivered
+ORD-001243,2025-02-10,Bengaluru,Electronics,UPI,65174.71,6517.47,Delivered
+ORD-001244,2026-09-04,Pune,Beauty,UPI,2326.55,232.66,Delivered
+ORD-001245,2025-03-20,Bengaluru,Beauty,COD,7533.50,753.35,Delivered
+ORD-001246,2025-05-30,Mumbai,Beauty,UPI,4613.56,461.36,Delivered
+ORD-001247,2026-03-22,Mumbai,Sports,Credit Card,22293.19,668.80,Delivered
+ORD-001248,2025-05-25,Bengaluru,Beauty,Debit Card,6283.22,439.83,Delivered
+ORD-001249,2026-05-22,Hyderabad,Home & Kitchen,UPI,20873.76,2087.38,Returned
+ORD-001250,2026-04-14,Bengaluru,Apparel,UPI,2365.72,118.29,Delivered
+ORD-001251,2025-02-14,Bengaluru,Sports,Debit Card,18723.04,561.69,Delivered
+ORD-001252,2025-06-05,Pune,Electronics,UPI,41540.66,1246.22,Delivered
+ORD-001253,2026-06-22,Ahmedabad,Apparel,Credit Card,8246.82,989.62,Delivered
+ORD-001254,2026-04-24,Bengaluru,Sports,UPI,16241.23,812.06,Delivered
+ORD-001255,2026-05-12,Bengaluru,Electronics,UPI,48373.59,0.00,Delivered
+ORD-001256,2026-09-25,Bengaluru,Apparel,Debit Card,6132.43,919.86,Delivered
+ORD-001257,2025-10-09,Mumbai,Apparel,UPI,10034.75,0.00,Delivered
+ORD-001258,2026-05-06,Pune,Apparel,Debit Card,3983.51,119.51,Delivered
+ORD-001259,2025-05-16,Bengaluru,Electronics,UPI,20918.87,1045.94,Delivered
+ORD-001260,2025-01-17,Mumbai,Sports,UPI,7565.63,226.97,Delivered
+ORD-001261,2026-11-19,Mumbai,Apparel,COD,4981.83,747.27,Delivered
+ORD-001262,2026-05-29,Mumbai,Apparel,Credit Card,4876.94,243.85,Delivered
+ORD-001263,2025-02-20,Mumbai,Sports,COD,24793.09,2975.17,Delivered
+ORD-001264,2026-06-24,Bengaluru,Apparel,Credit Card,2866.00,200.62,Cancelled
+ORD-001265,2026-04-24,Pune,Apparel,Debit Card,11107.45,1666.12,Delivered
+ORD-001266,2026-05-04,Chennai,Apparel,Debit Card,4402.79,0.00,Returned
+ORD-001267,2026-07-19,Mumbai,Sports,UPI,24906.11,747.18,Delivered
+ORD-001268,2026-08-07,Kolkata,Electronics,Debit Card,17987.60,1259.13,Delivered
+ORD-001269,2026-07-08,Bengaluru,Sports,Credit Card,13481.64,674.08,Delivered
+ORD-001270,2025-11-08,Pune,Beauty,Debit Card,4263.75,426.38,Delivered
+ORD-001271,2025-12-18,Chennai,Apparel,UPI,3180.65,95.42,Delivered
+ORD-001272,2025-10-18,Bengaluru,Beauty,UPI,5049.53,757.43,Delivered
+ORD-001273,2025-06-28,Pune,Home & Kitchen,UPI,16113.18,805.66,Delivered
+ORD-001274,2025-11-14,Bengaluru,Beauty,Credit Card,4081.77,285.72,Delivered
+ORD-001275,2025-07-26,Pune,Electronics,UPI,19109.83,573.29,Delivered
+ORD-001276,2025-03-02,Chennai,Sports,COD,14796.64,1775.60,Delivered
+ORD-001277,2025-06-05,Bengaluru,Electronics,Credit Card,35821.91,3582.19,Delivered
+ORD-001278,2025-04-18,Ahmedabad,Home & Kitchen,Debit Card,7481.84,748.18,Delivered
+ORD-001279,2025-08-07,Chennai,Home & Kitchen,Debit Card,1290.15,64.51,Delivered
+ORD-001280,2026-05-24,Mumbai,Beauty,Credit Card,7065.98,1059.90,Cancelled
+ORD-001281,2025-06-26,Hyderabad,Apparel,UPI,10479.77,314.39,Delivered
+ORD-001282,2025-12-31,Hyderabad,Sports,UPI,22199.91,3329.99,Delivered
+ORD-001283,2026-08-22,Ahmedabad,Home & Kitchen,UPI,29757.26,2083.01,Delivered
+ORD-001284,2026-03-25,Kolkata,Sports,UPI,1715.82,51.47,Delivered
+ORD-001285,2025-10-03,Bengaluru,Beauty,UPI,6973.73,1046.06,Delivered
+ORD-001286,2026-02-22,Bengaluru,Beauty,Credit Card,6590.87,790.90,Delivered
+ORD-001287,2025-09-14,Pune,Electronics,Debit Card,87798.34,2633.95,Returned
+ORD-001288,2025-06-08,Ahmedabad,Sports,UPI,24394.20,1707.59,Delivered
+ORD-001289,2025-12-17,Pune,Beauty,UPI,1324.54,132.45,Delivered
+ORD-001290,2026-06-20,Pune,Sports,UPI,5713.94,857.09,Delivered
+ORD-001291,2025-08-15,Pune,Beauty,UPI,2734.73,82.04,Delivered
+ORD-001292,2026-10-30,Kolkata,Sports,UPI,1199.38,59.97,Cancelled
+ORD-001293,2026-08-01,Mumbai,Apparel,COD,6761.92,473.33,Returned
+ORD-001294,2025-12-02,Chennai,Apparel,Credit Card,10536.07,526.80,Delivered
+ORD-001295,2025-06-07,Delhi,Sports,Credit Card,26351.08,2635.11,Delivered
+ORD-001296,2025-02-19,Chennai,Electronics,Credit Card,94175.37,6592.28,Delivered
+ORD-001297,2025-12-24,Delhi,Home & Kitchen,UPI,31950.29,2236.52,Delivered
+ORD-001298,2026-07-07,Chennai,Beauty,UPI,3241.59,486.24,Delivered
+ORD-001299,2026-04-25,Hyderabad,Apparel,UPI,5390.10,161.70,Returned
+ORD-001300,2025-11-02,Hyderabad,Apparel,UPI,8593.30,0.00,Returned
+ORD-001301,2026-02-22,Bengaluru,Apparel,COD,3793.67,455.24,Delivered
+ORD-001302,2026-08-15,Delhi,Apparel,COD,10968.72,767.81,Delivered
+ORD-001303,2025-09-11,Delhi,Electronics,UPI,49156.52,7373.48,Delivered
+ORD-001304,2026-05-12,Hyderabad,Electronics,Debit Card,45250.49,0.00,Delivered
+ORD-001305,2025-01-30,Mumbai,Beauty,UPI,7338.97,513.73,Returned
+ORD-001306,2026-01-12,Delhi,Home & Kitchen,UPI,23790.05,1665.30,Delivered
+ORD-001307,2025-08-05,Chennai,Beauty,UPI,1579.06,236.86,Delivered
+ORD-001308,2026-02-20,Hyderabad,Electronics,UPI,18894.39,0.00,Delivered
+ORD-001309,2025-12-09,Bengaluru,Electronics,UPI,65157.94,1954.74,Delivered
+ORD-001310,2025-02-07,Chennai,Sports,Debit Card,6758.11,810.97,Delivered
+ORD-001311,2025-12-11,Mumbai,Electronics,UPI,38632.20,1931.61,Delivered
+ORD-001312,2025-07-05,Mumbai,Apparel,UPI,11195.67,559.78,Delivered
+ORD-001313,2026-06-13,Pune,Electronics,UPI,33683.29,1010.50,Returned
+ORD-001314,2025-11-19,Delhi,Apparel,Debit Card,8881.33,0.00,Delivered
+ORD-001315,2025-11-03,Kolkata,Apparel,UPI,7758.81,775.88,Delivered
+ORD-001316,2025-11-09,Pune,Home & Kitchen,UPI,11994.51,0.00,Delivered
+ORD-001317,2025-08-05,Pune,Apparel,UPI,1445.98,216.90,Delivered
+ORD-001318,2026-04-11,Delhi,Apparel,COD,5345.39,801.81,Delivered
+ORD-001319,2026-04-11,Bengaluru,Sports,Credit Card,5546.54,0.00,Delivered
+ORD-001320,2026-08-15,Kolkata,Apparel,UPI,4452.13,534.26,Returned
+ORD-001321,2026-04-18,Kolkata,Beauty,UPI,993.48,0.00,Delivered
+ORD-001322,2025-01-11,Bengaluru,Apparel,Credit Card,6388.65,766.64,Returned
+ORD-001323,2026-08-12,Bengaluru,Home & Kitchen,UPI,9037.48,632.62,Delivered
+ORD-001324,2025-10-19,Bengaluru,Beauty,UPI,2837.75,85.13,Returned
+ORD-001325,2026-07-29,Kolkata,Sports,UPI,27689.74,1938.28,Delivered
+ORD-001326,2026-05-19,Chennai,Electronics,Debit Card,50680.74,3547.65,Delivered
+ORD-001327,2026-02-23,Mumbai,Home & Kitchen,COD,12652.77,379.58,Cancelled
+ORD-001328,2026-02-10,Bengaluru,Apparel,UPI,7571.11,529.98,Delivered
+ORD-001329,2025-02-10,Pune,Beauty,UPI,1013.38,30.40,Delivered
+ORD-001330,2026-10-08,Chennai,Electronics,UPI,18565.01,1856.50,Delivered
+ORD-001331,2025-05-08,Hyderabad,Beauty,UPI,6286.16,314.31,Delivered
+ORD-001332,2025-12-15,Ahmedabad,Apparel,UPI,4125.04,412.50,Returned
+ORD-001333,2025-11-06,Bengaluru,Beauty,UPI,1094.13,54.71,Delivered
+ORD-001334,2025-05-02,Chennai,Sports,Debit Card,20816.55,3122.48,Delivered
+ORD-001335,2026-08-13,Kolkata,Beauty,UPI,3890.55,0.00,Delivered
+ORD-001336,2025-10-23,Delhi,Sports,UPI,20592.17,1029.61,Delivered
+ORD-001337,2025-04-17,Hyderabad,Sports,UPI,13930.88,696.54,Returned
+ORD-001338,2026-07-22,Hyderabad,Electronics,Credit Card,3687.17,368.72,Returned
+ORD-001339,2025-10-26,Delhi,Beauty,Credit Card,8262.47,413.12,Delivered
+ORD-001340,2025-10-26,Kolkata,Beauty,UPI,7574.25,0.00,Delivered
+ORD-001341,2026-07-15,Bengaluru,Home & Kitchen,Credit Card,27223.19,4083.48,Delivered
+ORD-001342,2025-10-27,Kolkata,Home & Kitchen,Debit Card,24679.48,2961.54,Delivered
+ORD-001343,2026-05-06,Hyderabad,Electronics,UPI,87735.84,4386.79,Delivered
+ORD-001344,2026-06-13,Mumbai,Apparel,UPI,3653.04,255.71,Delivered
+ORD-001345,2025-03-13,Pune,Apparel,COD,839.41,125.91,Delivered
+ORD-001346,2026-02-07,Kolkata,Sports,Debit Card,27299.35,0.00,Delivered
+ORD-001347,2026-01-24,Ahmedabad,Beauty,Credit Card,2485.61,124.28,Delivered
+ORD-001348,2026-11-12,Kolkata,Home & Kitchen,Debit Card,25953.74,3893.06,Delivered
+ORD-001349,2026-09-25,Mumbai,Sports,Debit Card,21948.33,1097.42,Cancelled
+ORD-001350,2025-05-11,Chennai,Beauty,UPI,6077.02,0.00,Delivered
+ORD-001351,2025-08-12,Hyderabad,Beauty,UPI,4675.94,561.11,Delivered
+ORD-001352,2026-01-26,Ahmedabad,Apparel,UPI,2937.63,88.13,Delivered
+ORD-001353,2025-05-22,Chennai,Apparel,UPI,2970.63,356.48,Cancelled
+ORD-001354,2025-03-26,Chennai,Beauty,UPI,3997.88,399.79,Delivered
+ORD-001355,2025-09-23,Mumbai,Beauty,UPI,1453.69,0.00,Delivered
+ORD-001356,2026-08-07,Ahmedabad,Electronics,Credit Card,3379.36,168.97,Delivered
+ORD-001357,2026-09-07,Mumbai,Electronics,Credit Card,11457.87,1145.79,Cancelled
+ORD-001358,2026-08-11,Bengaluru,Home & Kitchen,UPI,32692.36,2288.47,Delivered
+ORD-001359,2025-07-06,Ahmedabad,Home & Kitchen,Credit Card,34981.13,5247.17,Delivered
+ORD-001360,2025-09-14,Chennai,Electronics,UPI,92715.72,13907.36,Returned
+ORD-001361,2025-01-20,Pune,Beauty,Debit Card,6288.02,188.64,Delivered
+ORD-001362,2026-06-17,Pune,Apparel,UPI,4863.26,486.33,Delivered
+ORD-001363,2026-09-24,Bengaluru,Apparel,Credit Card,735.36,88.24,Returned
+ORD-001364,2026-04-17,Delhi,Home & Kitchen,Debit Card,24049.60,721.49,Delivered
+ORD-001365,2026-05-27,Chennai,Home & Kitchen,COD,15549.15,1088.44,Delivered
+ORD-001366,2025-04-22,Chennai,Home & Kitchen,Debit Card,21643.91,2597.27,Delivered
+ORD-001367,2026-09-11,Mumbai,Sports,Debit Card,1760.31,123.22,Cancelled
+ORD-001368,2025-03-31,Delhi,Beauty,Credit Card,1802.83,126.20,Delivered
+ORD-001369,2026-06-28,Mumbai,Apparel,UPI,9211.75,1105.41,Delivered
+ORD-001370,2025-10-25,Hyderabad,Apparel,UPI,11197.74,559.89,Delivered
+ORD-001371,2025-04-06,Pune,Beauty,COD,8109.61,973.15,Delivered
+ORD-001372,2025-09-16,Kolkata,Beauty,COD,1178.06,141.37,Delivered
+ORD-001373,2025-10-20,Kolkata,Sports,Debit Card,2652.48,132.62,Delivered
+ORD-001374,2026-09-20,Bengaluru,Sports,UPI,27085.32,1895.97,Delivered
+ORD-001375,2026-04-05,Kolkata,Electronics,Debit Card,10745.40,1289.45,Delivered
+ORD-001376,2025-10-23,Pune,Home & Kitchen,UPI,5332.19,266.61,Delivered
+ORD-001377,2025-11-26,Bengaluru,Sports,UPI,6045.14,423.16,Delivered
+ORD-001378,2026-04-04,Bengaluru,Apparel,UPI,6573.19,657.32,Delivered
+ORD-001379,2025-08-19,Chennai,Beauty,Credit Card,2993.21,448.98,Delivered
+ORD-001380,2026-06-01,Chennai,Sports,Debit Card,8579.95,1029.59,Delivered
+ORD-001381,2025-04-06,Bengaluru,Home & Kitchen,Debit Card,11502.31,1380.28,Delivered
+ORD-001382,2025-10-20,Mumbai,Apparel,Debit Card,6293.79,755.25,Delivered
+ORD-001383,2025-06-24,Hyderabad,Apparel,UPI,10283.19,1542.48,Returned
+ORD-001384,2025-11-01,Bengaluru,Apparel,Debit Card,10381.60,1245.79,Returned
+ORD-001385,2025-11-01,Bengaluru,Apparel,Credit Card,11899.01,1189.90,Cancelled
+ORD-001386,2026-07-19,Bengaluru,Beauty,Credit Card,3598.06,359.81,Delivered
+ORD-001387,2025-09-09,Hyderabad,Sports,Credit Card,11571.23,347.14,Delivered
+ORD-001388,2026-03-25,Mumbai,Home & Kitchen,Credit Card,16556.11,496.68,Delivered
+ORD-001389,2026-08-05,Mumbai,Apparel,Credit Card,3070.36,460.55,Delivered
+ORD-001390,2026-10-29,Mumbai,Sports,COD,3662.79,549.42,Delivered
+ORD-001391,2025-10-04,Ahmedabad,Apparel,UPI,11163.63,0.00,Delivered
+ORD-001392,2025-12-03,Ahmedabad,Sports,Credit Card,18517.65,1851.77,Delivered
+ORD-001393,2026-01-15,Bengaluru,Electronics,Credit Card,13489.24,944.25,Delivered
+ORD-001394,2026-06-05,Pune,Beauty,Debit Card,6695.59,1004.34,Returned
+ORD-001395,2025-12-12,Bengaluru,Beauty,UPI,2665.49,319.86,Delivered
+ORD-001396,2025-06-24,Mumbai,Beauty,Credit Card,5613.35,561.34,Delivered
+ORD-001397,2026-09-09,Pune,Home & Kitchen,UPI,24586.68,0.00,Cancelled
+ORD-001398,2025-03-19,Bengaluru,Beauty,Credit Card,2851.82,85.55,Returned
+ORD-001399,2026-06-29,Mumbai,Sports,Credit Card,5910.51,886.58,Delivered
+ORD-001400,2026-10-13,Pune,Sports,Credit Card,14140.06,1414.01,Delivered
+ORD-001401,2026-05-27,Kolkata,Electronics,UPI,72199.51,2165.99,Delivered
+ORD-001402,2026-09-14,Bengaluru,Apparel,UPI,760.16,53.21,Delivered
+ORD-001403,2026-10-24,Hyderabad,Apparel,UPI,1692.38,84.62,Delivered
+ORD-001404,2025-05-14,Delhi,Home & Kitchen,COD,13361.03,1336.10,Delivered
+ORD-001405,2026-09-01,Bengaluru,Home & Kitchen,Credit Card,2569.65,256.97,Delivered
+ORD-001406,2025-10-01,Pune,Beauty,Credit Card,6045.57,604.56,Delivered
+ORD-001407,2025-04-21,Bengaluru,Electronics,Debit Card,24431.78,732.95,Cancelled
+ORD-001408,2025-10-06,Bengaluru,Sports,Credit Card,15861.11,1586.11,Delivered
+ORD-001409,2026-05-20,Kolkata,Sports,UPI,7809.62,546.67,Delivered
+ORD-001410,2025-04-22,Delhi,Home & Kitchen,UPI,24001.87,2880.22,Delivered
+ORD-001411,2026-05-26,Pune,Apparel,Credit Card,8773.23,877.32,Delivered
+ORD-001412,2025-12-03,Bengaluru,Apparel,COD,4274.87,641.23,Delivered
+ORD-001413,2026-06-16,Delhi,Home & Kitchen,UPI,5237.12,0.00,Delivered
+ORD-001414,2025-08-01,Mumbai,Home & Kitchen,Debit Card,31914.34,4787.15,Delivered
+ORD-001415,2025-10-22,Ahmedabad,Electronics,Debit Card,37386.93,1121.61,Delivered
+ORD-001416,2026-04-03,Chennai,Sports,Credit Card,20637.67,1031.88,Delivered
+ORD-001417,2025-07-30,Pune,Sports,COD,24352.30,2435.23,Delivered
+ORD-001418,2026-07-30,Hyderabad,Beauty,Debit Card,1904.41,285.66,Delivered
+ORD-001419,2025-07-21,Mumbai,Beauty,Credit Card,4288.74,128.66,Delivered
+ORD-001420,2026-07-26,Bengaluru,Apparel,COD,2312.17,231.22,Delivered
+ORD-001421,2026-06-11,Pune,Home & Kitchen,Credit Card,25055.08,751.65,Delivered
+ORD-001422,2025-08-11,Bengaluru,Home & Kitchen,UPI,28147.94,2814.79,Cancelled
+ORD-001423,2025-03-09,Ahmedabad,Apparel,UPI,4148.62,622.29,Delivered
+ORD-001424,2026-07-21,Bengaluru,Electronics,UPI,61207.59,0.00,Delivered
+ORD-001425,2026-01-18,Chennai,Electronics,UPI,71265.37,7126.54,Cancelled
+ORD-001426,2026-01-08,Delhi,Sports,Credit Card,26169.16,785.07,Delivered
+ORD-001427,2025-01-11,Pune,Sports,COD,19812.60,1386.88,Delivered
+ORD-001428,2025-09-26,Bengaluru,Beauty,Debit Card,6105.86,732.70,Cancelled
+ORD-001429,2026-04-17,Delhi,Sports,UPI,19438.52,0.00,Cancelled
+ORD-001430,2025-02-28,Bengaluru,Sports,UPI,25392.94,761.79,Delivered
+ORD-001431,2025-05-13,Bengaluru,Electronics,UPI,41601.81,2912.13,Returned
+ORD-001432,2026-08-19,Chennai,Apparel,UPI,10098.51,1514.78,Delivered
+ORD-001433,2026-05-06,Pune,Home & Kitchen,UPI,8244.24,989.31,Delivered
+ORD-001434,2025-12-26,Kolkata,Sports,Debit Card,23277.21,0.00,Delivered
+ORD-001435,2025-08-20,Bengaluru,Electronics,UPI,59436.55,2971.83,Returned
+ORD-001436,2025-03-20,Delhi,Apparel,UPI,5243.37,0.00,Delivered
+ORD-001437,2025-01-06,Mumbai,Apparel,Credit Card,5341.13,373.88,Delivered
+ORD-001438,2025-11-29,Kolkata,Beauty,Credit Card,3463.19,173.16,Delivered
+ORD-001439,2025-05-06,Mumbai,Beauty,Debit Card,5733.05,401.31,Delivered
+ORD-001440,2025-02-01,Mumbai,Apparel,UPI,1950.52,97.53,Delivered
+ORD-001441,2026-01-08,Ahmedabad,Electronics,COD,17328.91,519.87,Delivered
+ORD-001442,2026-06-14,Hyderabad,Beauty,UPI,4878.50,731.77,Delivered
+ORD-001443,2026-10-17,Chennai,Beauty,UPI,4489.96,538.80,Cancelled
+ORD-001444,2026-01-24,Mumbai,Electronics,Credit Card,14166.43,708.32,Delivered
+ORD-001445,2026-07-27,Mumbai,Home & Kitchen,Credit Card,15608.61,1560.86,Delivered
+ORD-001446,2026-04-25,Mumbai,Electronics,Credit Card,72883.24,2186.50,Delivered
+ORD-001447,2025-07-12,Pune,Electronics,UPI,82435.43,9892.25,Delivered
+ORD-001448,2026-04-20,Mumbai,Electronics,COD,67355.91,6735.59,Delivered
+ORD-001449,2025-11-08,Mumbai,Apparel,COD,3292.04,98.76,Returned
+ORD-001450,2025-03-12,Chennai,Beauty,UPI,592.17,17.77,Delivered
+ORD-001451,2026-01-08,Mumbai,Apparel,UPI,3206.06,224.42,Delivered
+ORD-001452,2025-09-30,Hyderabad,Electronics,UPI,27405.26,1370.26,Returned
+ORD-001453,2026-05-28,Hyderabad,Apparel,UPI,1162.05,0.00,Delivered
+ORD-001454,2025-07-15,Ahmedabad,Sports,UPI,3630.64,108.92,Delivered
+ORD-001455,2026-03-05,Hyderabad,Electronics,UPI,64377.65,7725.32,Delivered
+ORD-001456,2026-02-15,Pune,Home & Kitchen,UPI,26259.69,2625.97,Delivered
+ORD-001457,2025-04-12,Pune,Sports,Credit Card,11307.74,0.00,Delivered
+ORD-001458,2025-03-18,Mumbai,Apparel,Credit Card,2880.08,201.61,Delivered
+ORD-001459,2026-02-19,Hyderabad,Beauty,UPI,8416.64,252.50,Delivered
+ORD-001460,2026-10-25,Chennai,Sports,Credit Card,20184.44,3027.67,Delivered
+ORD-001461,2025-04-02,Kolkata,Home & Kitchen,UPI,16248.40,1949.81,Delivered
+ORD-001462,2026-04-11,Bengaluru,Sports,COD,22332.99,669.99,Delivered
+ORD-001463,2025-05-28,Hyderabad,Sports,UPI,2547.50,305.70,Delivered
+ORD-001464,2025-12-07,Hyderabad,Sports,UPI,27228.69,816.86,Delivered
+ORD-001465,2025-05-23,Mumbai,Beauty,Credit Card,5338.11,160.14,Delivered
+ORD-001466,2026-02-03,Delhi,Electronics,Credit Card,83821.84,12573.28,Delivered
+ORD-001467,2026-07-05,Bengaluru,Home & Kitchen,UPI,29984.15,1499.21,Delivered
+ORD-001468,2026-05-12,Mumbai,Sports,COD,7355.67,0.00,Returned
+ORD-001469,2026-05-14,Ahmedabad,Home & Kitchen,COD,30695.02,0.00,Delivered
+ORD-001470,2026-05-07,Pune,Electronics,UPI,2629.50,131.47,Delivered
+ORD-001471,2025-11-14,Kolkata,Sports,UPI,8055.43,241.66,Cancelled
+ORD-001472,2026-07-22,Ahmedabad,Electronics,UPI,78713.69,2361.41,Cancelled
+ORD-001473,2026-08-28,Kolkata,Sports,Credit Card,18713.31,2807.00,Delivered
+ORD-001474,2026-11-07,Pune,Beauty,Credit Card,8062.53,403.13,Delivered
+ORD-001475,2025-06-08,Pune,Beauty,Debit Card,2226.14,111.31,Delivered
+ORD-001476,2026-07-19,Delhi,Apparel,UPI,5740.43,688.85,Delivered
+ORD-001477,2026-09-26,Chennai,Beauty,UPI,1911.18,57.34,Delivered
+ORD-001478,2025-08-29,Mumbai,Apparel,UPI,8017.48,0.00,Delivered
+ORD-001479,2025-02-25,Delhi,Sports,UPI,5990.68,179.72,Delivered
+ORD-001480,2025-04-17,Hyderabad,Beauty,Debit Card,1256.88,125.69,Delivered
+ORD-001481,2026-10-05,Mumbai,Beauty,Debit Card,3541.12,0.00,Cancelled
+ORD-001482,2025-07-27,Mumbai,Apparel,Credit Card,3506.28,0.00,Delivered
+ORD-001483,2026-02-26,Hyderabad,Electronics,UPI,91079.64,0.00,Delivered
+ORD-001484,2026-03-14,Kolkata,Apparel,Debit Card,2273.30,341.00,Delivered
+ORD-001485,2026-02-27,Hyderabad,Beauty,Credit Card,1693.83,0.00,Delivered
+ORD-001486,2025-03-21,Delhi,Electronics,Debit Card,12010.42,600.52,Delivered
+ORD-001487,2025-10-27,Mumbai,Apparel,Credit Card,971.21,67.98,Delivered
+ORD-001488,2026-10-02,Kolkata,Beauty,Credit Card,5978.47,717.42,Cancelled
+ORD-001489,2025-10-05,Mumbai,Apparel,UPI,1849.62,92.48,Delivered
+ORD-001490,2025-04-28,Mumbai,Electronics,Credit Card,85341.75,8534.18,Delivered
+ORD-001491,2026-06-18,Bengaluru,Beauty,Debit Card,1659.27,199.11,Delivered
+ORD-001492,2026-05-29,Bengaluru,Electronics,UPI,27576.13,1930.33,Returned
+ORD-001493,2025-04-26,Hyderabad,Electronics,UPI,75469.19,11320.38,Delivered
+ORD-001494,2026-01-07,Chennai,Beauty,UPI,6256.81,938.52,Delivered
+ORD-001495,2025-04-10,Mumbai,Home & Kitchen,UPI,5918.71,295.94,Delivered
+ORD-001496,2026-04-13,Chennai,Beauty,UPI,4324.37,302.71,Delivered
+ORD-001497,2026-01-22,Delhi,Apparel,Credit Card,5029.99,503.00,Delivered
+ORD-001498,2026-07-10,Delhi,Apparel,Credit Card,5046.29,504.63,Delivered
+ORD-001499,2025-10-08,Mumbai,Apparel,COD,8644.95,259.35,Delivered
+ORD-001500,2025-03-27,Mumbai,Sports,UPI,13743.40,412.30,Returned
+ORD-001501,2026-10-11,Chennai,Apparel,COD,4030.08,120.90,Returned
+ORD-001502,2025-02-13,Hyderabad,Apparel,UPI,3081.33,92.44,Delivered
+ORD-001503,2026-06-25,Ahmedabad,Apparel,UPI,4965.31,0.00,Delivered
+ORD-001504,2026-04-07,Kolkata,Sports,UPI,2899.18,434.88,Delivered
+ORD-001505,2026-03-19,Chennai,Electronics,UPI,25166.74,0.00,Delivered
+ORD-001506,2026-02-14,Hyderabad,Beauty,UPI,6435.64,772.28,Delivered
+ORD-001507,2026-06-25,Mumbai,Home & Kitchen,UPI,16095.10,1931.41,Delivered
+ORD-001508,2026-01-26,Mumbai,Electronics,UPI,58386.06,1751.58,Delivered
+ORD-001509,2025-07-20,Kolkata,Beauty,Credit Card,4910.96,736.64,Delivered
+ORD-001510,2025-03-13,Delhi,Beauty,COD,7948.17,397.41,Delivered
+ORD-001511,2025-06-20,Delhi,Apparel,Debit Card,5224.55,0.00,Cancelled
+ORD-001512,2026-06-22,Delhi,Sports,UPI,23710.42,3556.56,Delivered
+ORD-001513,2025-10-16,Pune,Beauty,UPI,1776.84,266.53,Delivered
+ORD-001514,2026-10-20,Bengaluru,Electronics,UPI,36049.90,5407.48,Delivered
+ORD-001515,2025-01-09,Hyderabad,Electronics,UPI,8542.02,854.20,Delivered
+ORD-001516,2026-03-19,Pune,Electronics,Credit Card,24731.00,0.00,Delivered
+ORD-001517,2025-08-28,Mumbai,Electronics,UPI,6944.52,0.00,Delivered
+ORD-001518,2026-08-07,Delhi,Beauty,UPI,4476.74,223.84,Delivered
+ORD-001519,2026-01-27,Mumbai,Electronics,Debit Card,33146.93,3977.63,Delivered
+ORD-001520,2026-04-01,Chennai,Sports,UPI,22473.48,1573.14,Delivered
+ORD-001521,2025-03-14,Ahmedabad,Beauty,UPI,1083.96,130.08,Delivered
+ORD-001522,2026-01-25,Delhi,Apparel,Credit Card,9387.73,281.63,Delivered
+ORD-001523,2025-09-21,Bengaluru,Home & Kitchen,Credit Card,16214.33,486.43,Cancelled
+ORD-001524,2026-06-15,Bengaluru,Electronics,UPI,84887.89,12733.18,Delivered
+ORD-001525,2026-05-03,Ahmedabad,Electronics,UPI,91116.45,9111.65,Delivered
+ORD-001526,2026-08-30,Kolkata,Home & Kitchen,Credit Card,19602.63,2940.39,Delivered
+ORD-001527,2025-02-22,Bengaluru,Apparel,UPI,11254.83,337.64,Delivered
+ORD-001528,2025-07-20,Ahmedabad,Apparel,COD,8730.40,611.13,Delivered
+ORD-001529,2025-04-07,Ahmedabad,Beauty,Credit Card,5684.85,170.55,Delivered
+ORD-001530,2026-04-27,Kolkata,Home & Kitchen,UPI,14631.93,2194.79,Delivered
+ORD-001531,2025-03-06,Hyderabad,Sports,Credit Card,26700.42,1335.02,Delivered
+ORD-001532,2025-02-14,Hyderabad,Electronics,UPI,59906.77,7188.81,Delivered
+ORD-001533,2025-08-14,Bengaluru,Electronics,Credit Card,16797.01,0.00,Returned
+ORD-001534,2026-06-04,Mumbai,Apparel,UPI,5086.92,356.08,Delivered
+ORD-001535,2026-07-23,Mumbai,Beauty,COD,1328.41,39.85,Delivered
+ORD-001536,2025-02-20,Bengaluru,Beauty,COD,2055.74,102.79,Delivered
+ORD-001537,2025-01-30,Delhi,Beauty,COD,1370.33,95.92,Delivered
+ORD-001538,2026-04-12,Hyderabad,Apparel,UPI,4318.11,0.00,Delivered
+ORD-001539,2025-02-12,Bengaluru,Beauty,UPI,8327.41,249.82,Delivered
+ORD-001540,2025-05-17,Mumbai,Beauty,UPI,2622.28,314.67,Delivered
+ORD-001541,2026-11-08,Delhi,Home & Kitchen,UPI,30708.38,2149.59,Returned
+ORD-001542,2026-11-27,Kolkata,Apparel,UPI,10085.20,0.00,Delivered
+ORD-001543,2026-01-10,Delhi,Apparel,Credit Card,2944.24,206.10,Delivered
+ORD-001544,2026-03-19,Bengaluru,Beauty,UPI,3305.27,396.63,Delivered
+ORD-001545,2026-06-03,Pune,Sports,UPI,6280.98,753.72,Delivered
+ORD-001546,2025-04-25,Delhi,Home & Kitchen,UPI,1482.35,103.76,Delivered
+ORD-001547,2025-01-03,Ahmedabad,Beauty,COD,2565.56,307.87,Returned
+ORD-001548,2025-03-17,Mumbai,Beauty,Debit Card,5593.28,559.33,Delivered
+ORD-001549,2025-10-21,Bengaluru,Sports,UPI,21885.82,2188.58,Delivered
+ORD-001550,2026-09-25,Bengaluru,Sports,UPI,26783.33,1339.17,Delivered
+ORD-001551,2025-12-21,Delhi,Electronics,UPI,67186.84,8062.42,Delivered
+ORD-001552,2025-09-18,Mumbai,Beauty,UPI,4661.52,699.23,Delivered
+ORD-001553,2026-02-26,Delhi,Apparel,UPI,6946.12,208.38,Delivered
+ORD-001554,2026-04-27,Kolkata,Beauty,COD,5554.56,666.55,Delivered
+ORD-001555,2025-03-11,Pune,Electronics,Credit Card,77049.43,0.00,Delivered
+ORD-001556,2026-02-28,Mumbai,Beauty,UPI,6487.05,648.71,Delivered
+ORD-001557,2025-11-23,Bengaluru,Electronics,Debit Card,64263.19,9639.48,Delivered
+ORD-001558,2025-04-07,Bengaluru,Electronics,Debit Card,20589.32,1441.25,Delivered
+ORD-001559,2026-08-31,Bengaluru,Beauty,UPI,511.22,25.56,Returned
+ORD-001560,2025-11-19,Hyderabad,Home & Kitchen,UPI,11451.49,1717.72,Returned
+ORD-001561,2026-09-07,Bengaluru,Electronics,Debit Card,3936.53,118.10,Delivered
+ORD-001562,2026-03-21,Ahmedabad,Sports,UPI,9503.46,285.10,Cancelled
+ORD-001563,2026-10-06,Mumbai,Apparel,COD,7663.83,536.47,Delivered
+ORD-001564,2025-11-10,Kolkata,Beauty,Credit Card,8317.71,249.53,Delivered
+ORD-001565,2026-01-27,Mumbai,Electronics,Credit Card,68177.30,2045.32,Delivered
+ORD-001566,2025-09-08,Bengaluru,Home & Kitchen,UPI,29469.49,884.08,Delivered
+ORD-001567,2026-07-04,Delhi,Sports,COD,5047.62,504.76,Delivered
+ORD-001568,2025-12-19,Pune,Electronics,Debit Card,71166.42,2134.99,Delivered
+ORD-001569,2026-10-15,Bengaluru,Apparel,Debit Card,4055.22,405.52,Delivered
+ORD-001570,2025-03-06,Kolkata,Home & Kitchen,Credit Card,23414.76,1170.74,Delivered
+ORD-001571,2025-12-23,Kolkata,Sports,UPI,24394.05,0.00,Delivered
+ORD-001572,2025-03-02,Delhi,Home & Kitchen,UPI,31416.56,0.00,Delivered
+ORD-001573,2025-01-18,Delhi,Beauty,Credit Card,1260.41,189.06,Delivered
+ORD-001574,2026-11-23,Bengaluru,Apparel,COD,8466.90,592.68,Delivered
+ORD-001575,2026-05-28,Pune,Apparel,Credit Card,4075.93,122.28,Delivered
+ORD-001576,2026-04-22,Pune,Home & Kitchen,UPI,34787.15,2435.10,Delivered
+ORD-001577,2026-04-16,Mumbai,Home & Kitchen,UPI,32503.83,975.11,Delivered
+ORD-001578,2025-03-31,Kolkata,Apparel,UPI,3144.26,157.21,Delivered
+ORD-001579,2025-07-27,Bengaluru,Electronics,UPI,69816.31,2094.49,Delivered
+ORD-001580,2026-08-02,Chennai,Sports,UPI,18567.15,1299.70,Cancelled
+ORD-001581,2026-06-18,Chennai,Apparel,Credit Card,3526.05,105.78,Cancelled
+ORD-001582,2026-04-02,Bengaluru,Electronics,Debit Card,56487.46,8473.12,Cancelled
+ORD-001583,2025-11-26,Pune,Beauty,UPI,3939.45,275.76,Delivered
+ORD-001584,2025-06-05,Pune,Electronics,UPI,58674.85,4107.24,Delivered
+ORD-001585,2026-02-02,Bengaluru,Electronics,UPI,44069.81,0.00,Delivered
+ORD-001586,2025-03-31,Mumbai,Sports,UPI,10446.07,0.00,Delivered
+ORD-001587,2026-05-26,Bengaluru,Home & Kitchen,UPI,9340.82,280.22,Delivered
+ORD-001588,2026-07-11,Bengaluru,Electronics,UPI,31969.50,0.00,Delivered
+ORD-001589,2025-08-09,Pune,Apparel,Credit Card,7046.54,493.26,Delivered
+ORD-001590,2026-10-30,Hyderabad,Home & Kitchen,Credit Card,25353.03,3802.95,Delivered
+ORD-001591,2025-06-03,Mumbai,Beauty,Debit Card,3008.16,150.41,Delivered
+ORD-001592,2025-12-18,Mumbai,Home & Kitchen,UPI,15322.07,0.00,Delivered
+ORD-001593,2026-05-15,Chennai,Sports,Credit Card,1476.38,0.00,Delivered
+ORD-001594,2025-11-09,Mumbai,Beauty,Credit Card,2739.14,410.87,Delivered
+ORD-001595,2025-12-31,Mumbai,Home & Kitchen,Debit Card,22922.37,0.00,Delivered
+ORD-001596,2025-11-07,Mumbai,Home & Kitchen,Debit Card,11784.45,589.22,Delivered
+ORD-001597,2025-12-20,Delhi,Electronics,Credit Card,38882.79,4665.93,Returned
+ORD-001598,2025-01-23,Bengaluru,Home & Kitchen,Debit Card,32881.93,0.00,Delivered
+ORD-001599,2025-12-05,Bengaluru,Home & Kitchen,UPI,30287.22,3634.47,Delivered
+ORD-001600,2025-01-04,Kolkata,Home & Kitchen,Debit Card,28749.02,2874.90,Delivered
+ORD-001601,2025-02-28,Bengaluru,Electronics,Credit Card,12749.33,637.47,Delivered
+ORD-001602,2025-04-18,Pune,Beauty,UPI,2622.79,78.68,Delivered
+ORD-001603,2026-11-27,Delhi,Apparel,UPI,9209.29,1381.39,Delivered
+ORD-001604,2026-05-29,Delhi,Sports,UPI,7418.19,519.27,Delivered
+ORD-001605,2026-08-19,Bengaluru,Beauty,UPI,2267.94,113.40,Delivered
+ORD-001606,2026-10-27,Bengaluru,Apparel,UPI,8152.13,978.26,Cancelled
+ORD-001607,2025-06-17,Delhi,Electronics,UPI,22153.98,2658.48,Delivered
+ORD-001608,2026-08-15,Delhi,Home & Kitchen,Debit Card,8094.49,809.45,Delivered
+ORD-001609,2025-04-30,Chennai,Home & Kitchen,UPI,25089.42,3010.73,Delivered
+ORD-001610,2026-11-06,Pune,Home & Kitchen,UPI,14109.58,987.67,Delivered
+ORD-001611,2026-06-18,Bengaluru,Electronics,Debit Card,28200.06,846.00,Delivered
+ORD-001612,2026-08-02,Mumbai,Apparel,UPI,5908.78,0.00,Delivered
+ORD-001613,2026-02-17,Delhi,Home & Kitchen,UPI,1971.93,236.63,Returned
+ORD-001614,2025-04-27,Delhi,Electronics,UPI,35284.48,1058.53,Delivered
+ORD-001615,2025-02-08,Pune,Beauty,Debit Card,2644.34,0.00,Delivered
+ORD-001616,2026-04-07,Bengaluru,Home & Kitchen,Credit Card,7441.29,223.24,Delivered
+ORD-001617,2025-07-13,Ahmedabad,Electronics,UPI,65507.35,7860.88,Delivered
+ORD-001618,2025-02-21,Delhi,Electronics,UPI,55708.82,1671.26,Returned
+ORD-001619,2025-06-20,Hyderabad,Beauty,Debit Card,3604.86,0.00,Delivered
+ORD-001620,2025-09-28,Pune,Apparel,Credit Card,2632.63,78.98,Delivered
+ORD-001621,2026-06-29,Pune,Electronics,Debit Card,11217.44,1121.74,Returned
+ORD-001622,2025-02-23,Mumbai,Apparel,UPI,2623.63,314.84,Delivered
+ORD-001623,2025-09-17,Mumbai,Electronics,COD,64107.90,4487.55,Returned
+ORD-001624,2025-01-08,Pune,Apparel,COD,8374.99,1256.25,Delivered
+ORD-001625,2025-03-26,Mumbai,Beauty,UPI,7479.41,523.56,Delivered
+ORD-001626,2026-01-26,Mumbai,Home & Kitchen,UPI,29402.21,2940.22,Delivered
+ORD-001627,2025-12-18,Delhi,Home & Kitchen,UPI,28332.35,1416.62,Delivered
+ORD-001628,2025-01-11,Chennai,Beauty,UPI,2490.97,174.37,Delivered
+ORD-001629,2026-11-03,Kolkata,Sports,Credit Card,21889.66,3283.45,Delivered
+ORD-001630,2025-04-25,Ahmedabad,Sports,Debit Card,20634.64,0.00,Delivered
+ORD-001631,2025-07-09,Pune,Apparel,Credit Card,4736.30,0.00,Delivered
+ORD-001632,2025-10-21,Pune,Apparel,COD,9111.33,273.34,Returned
+ORD-001633,2026-11-12,Delhi,Sports,UPI,25268.90,1768.82,Delivered
+ORD-001634,2025-08-03,Bengaluru,Home & Kitchen,UPI,14294.89,1000.64,Delivered
+ORD-001635,2025-12-03,Chennai,Home & Kitchen,Credit Card,29361.83,0.00,Delivered
+ORD-001636,2026-01-23,Kolkata,Home & Kitchen,UPI,10805.89,0.00,Delivered
+ORD-001637,2026-03-10,Pune,Sports,UPI,27096.80,2709.68,Delivered
+ORD-001638,2025-06-18,Bengaluru,Home & Kitchen,Credit Card,1530.14,0.00,Delivered
+ORD-001639,2026-05-28,Chennai,Home & Kitchen,UPI,1173.07,58.65,Delivered
+ORD-001640,2026-06-01,Ahmedabad,Home & Kitchen,Credit Card,27698.95,2769.90,Cancelled
+ORD-001641,2025-06-02,Delhi,Home & Kitchen,COD,5849.90,701.99,Delivered
+ORD-001642,2025-07-13,Chennai,Electronics,Credit Card,46268.94,2313.45,Delivered
+ORD-001643,2026-04-09,Bengaluru,Electronics,Credit Card,85105.61,4255.28,Delivered
+ORD-001644,2026-06-15,Hyderabad,Home & Kitchen,UPI,28348.93,850.47,Delivered
+ORD-001645,2025-08-19,Pune,Apparel,Credit Card,4102.00,0.00,Delivered
+ORD-001646,2025-12-06,Mumbai,Beauty,Credit Card,6748.37,1012.26,Delivered
+ORD-001647,2025-10-05,Delhi,Sports,UPI,26235.24,3148.23,Delivered
+ORD-001648,2025-01-21,Ahmedabad,Beauty,UPI,4163.34,416.33,Delivered
+ORD-001649,2025-07-08,Pune,Sports,UPI,25475.60,3821.34,Delivered
+ORD-001650,2026-08-10,Chennai,Sports,UPI,24688.52,0.00,Delivered
+ORD-001651,2026-02-07,Delhi,Beauty,UPI,6950.22,1042.53,Delivered
+ORD-001652,2026-10-01,Bengaluru,Electronics,Credit Card,33347.22,0.00,Delivered
+ORD-001653,2026-06-08,Delhi,Electronics,Credit Card,13733.45,1373.35,Delivered
+ORD-001654,2026-01-20,Mumbai,Sports,COD,4806.52,576.78,Delivered
+ORD-001655,2026-07-13,Ahmedabad,Apparel,UPI,4100.08,205.00,Delivered
+ORD-001656,2025-04-29,Pune,Apparel,UPI,1996.21,0.00,Delivered
+ORD-001657,2026-10-09,Delhi,Apparel,UPI,1870.76,0.00,Returned
+ORD-001658,2026-09-30,Bengaluru,Home & Kitchen,Debit Card,14754.95,442.65,Delivered
+ORD-001659,2026-05-27,Pune,Sports,UPI,19363.78,2904.57,Delivered
+ORD-001660,2026-05-26,Bengaluru,Apparel,Credit Card,2301.05,276.13,Delivered
+ORD-001661,2025-08-13,Pune,Apparel,COD,6080.59,304.03,Delivered
+ORD-001662,2026-09-14,Mumbai,Home & Kitchen,UPI,14300.43,1716.05,Delivered
+ORD-001663,2026-03-15,Bengaluru,Electronics,Credit Card,28716.56,0.00,Delivered
+ORD-001664,2025-04-19,Delhi,Sports,Credit Card,12945.39,647.27,Delivered
+ORD-001665,2026-10-31,Delhi,Apparel,UPI,4742.55,711.38,Delivered
+ORD-001666,2026-05-25,Mumbai,Beauty,Credit Card,4580.01,137.40,Delivered
+ORD-001667,2025-04-19,Bengaluru,Beauty,Debit Card,6207.22,931.08,Delivered
+ORD-001668,2026-05-17,Delhi,Beauty,COD,999.09,149.86,Delivered
+ORD-001669,2026-08-26,Pune,Apparel,UPI,7209.24,720.92,Delivered
+ORD-001670,2026-03-30,Pune,Sports,UPI,26785.77,1339.29,Delivered
+ORD-001671,2025-03-24,Delhi,Apparel,Credit Card,3318.26,398.19,Delivered
+ORD-001672,2026-07-24,Chennai,Apparel,UPI,11789.01,1768.35,Returned
+ORD-001673,2025-02-19,Mumbai,Beauty,UPI,6534.30,457.40,Delivered
+ORD-001674,2026-04-17,Pune,Electronics,UPI,43341.38,2167.07,Delivered
+ORD-001675,2025-04-14,Ahmedabad,Electronics,Credit Card,67132.13,4699.25,Delivered
+ORD-001676,2025-08-11,Bengaluru,Home & Kitchen,Debit Card,17697.50,2123.70,Delivered
+ORD-001677,2025-03-08,Pune,Sports,Credit Card,22815.02,684.45,Delivered
+ORD-001678,2026-11-25,Mumbai,Apparel,Debit Card,1075.60,32.27,Delivered
+ORD-001679,2026-07-21,Ahmedabad,Electronics,Credit Card,34015.80,4081.90,Delivered
+ORD-001680,2026-10-05,Delhi,Apparel,UPI,10106.15,1010.62,Delivered
+ORD-001681,2025-02-22,Delhi,Sports,Credit Card,24027.73,3604.16,Returned
+ORD-001682,2026-02-06,Bengaluru,Sports,UPI,3017.70,452.65,Delivered
+ORD-001683,2025-06-24,Chennai,Sports,UPI,15548.58,0.00,Delivered
+ORD-001684,2026-11-09,Kolkata,Beauty,COD,6111.35,0.00,Delivered
+ORD-001685,2026-04-20,Delhi,Sports,UPI,7441.90,744.19,Delivered
+ORD-001686,2026-05-23,Mumbai,Electronics,UPI,56406.46,2820.32,Delivered
+ORD-001687,2025-04-19,Bengaluru,Home & Kitchen,Debit Card,31192.95,0.00,Delivered
+ORD-001688,2026-09-18,Ahmedabad,Electronics,COD,24294.59,0.00,Delivered
+ORD-001689,2025-11-20,Pune,Electronics,Credit Card,34490.72,0.00,Delivered
+ORD-001690,2025-07-30,Hyderabad,Sports,UPI,13874.71,416.24,Delivered
+ORD-001691,2026-01-06,Bengaluru,Apparel,Debit Card,8048.81,563.42,Cancelled
+ORD-001692,2026-08-24,Chennai,Electronics,UPI,88640.30,0.00,Delivered
+ORD-001693,2025-01-15,Delhi,Beauty,UPI,5939.63,712.76,Delivered
+ORD-001694,2026-03-03,Mumbai,Apparel,UPI,5555.82,388.91,Returned
+ORD-001695,2025-12-06,Kolkata,Home & Kitchen,UPI,12960.83,648.04,Delivered
+ORD-001696,2026-08-08,Kolkata,Electronics,Debit Card,23509.14,2821.10,Delivered
+ORD-001697,2026-09-24,Mumbai,Electronics,UPI,83276.16,2498.28,Delivered
+ORD-001698,2026-04-13,Pune,Home & Kitchen,UPI,2486.46,124.32,Delivered
+ORD-001699,2025-04-06,Pune,Sports,UPI,11680.89,1401.71,Cancelled
+ORD-001700,2026-09-24,Bengaluru,Apparel,COD,6292.70,755.12,Delivered
+ORD-001701,2026-03-05,Bengaluru,Home & Kitchen,Credit Card,33008.52,4951.28,Delivered
+ORD-001702,2026-01-27,Mumbai,Home & Kitchen,UPI,11841.20,1184.12,Delivered
+ORD-001703,2025-06-08,Kolkata,Sports,Debit Card,14076.23,0.00,Delivered
+ORD-001704,2025-04-06,Bengaluru,Home & Kitchen,Debit Card,26224.89,786.75,Delivered
+ORD-001705,2026-08-17,Delhi,Apparel,UPI,8591.26,1030.95,Delivered
+ORD-001706,2025-10-26,Bengaluru,Electronics,COD,27502.62,2750.26,Delivered
+ORD-001707,2026-11-02,Bengaluru,Sports,UPI,11304.67,0.00,Delivered
+ORD-001708,2026-02-18,Mumbai,Beauty,UPI,1934.64,135.42,Delivered
+ORD-001709,2026-08-10,Kolkata,Home & Kitchen,COD,32865.61,3286.56,Returned
+ORD-001710,2025-09-22,Hyderabad,Sports,Credit Card,6768.35,0.00,Returned
+ORD-001711,2025-10-29,Ahmedabad,Electronics,COD,77184.19,7718.42,Delivered
+ORD-001712,2026-07-13,Pune,Sports,Credit Card,13460.92,1346.09,Delivered
+ORD-001713,2025-04-13,Kolkata,Beauty,UPI,4212.03,126.36,Delivered
+ORD-001714,2026-08-23,Delhi,Home & Kitchen,UPI,3908.25,117.25,Delivered
+ORD-001715,2026-05-28,Bengaluru,Sports,Credit Card,8332.71,416.64,Delivered
+ORD-001716,2026-05-29,Bengaluru,Electronics,UPI,13998.34,1399.83,Delivered
+ORD-001717,2025-12-29,Mumbai,Beauty,UPI,589.00,0.00,Delivered
+ORD-001718,2026-03-27,Kolkata,Sports,UPI,6803.53,0.00,Delivered
+ORD-001719,2025-05-20,Bengaluru,Home & Kitchen,Debit Card,33411.97,2338.84,Delivered
+ORD-001720,2025-05-16,Mumbai,Beauty,Credit Card,1474.14,176.90,Delivered
+ORD-001721,2026-06-16,Delhi,Electronics,UPI,63050.58,1891.52,Delivered
+ORD-001722,2026-07-10,Ahmedabad,Sports,COD,20340.39,0.00,Delivered
+ORD-001723,2026-04-12,Bengaluru,Home & Kitchen,UPI,19375.01,0.00,Delivered
+ORD-001724,2025-06-08,Bengaluru,Electronics,UPI,49770.79,1493.12,Delivered
+ORD-001725,2026-11-12,Bengaluru,Beauty,UPI,1024.72,71.73,Delivered
+ORD-001726,2026-11-29,Pune,Home & Kitchen,UPI,12389.52,867.27,Cancelled
+ORD-001727,2025-02-04,Bengaluru,Sports,UPI,1744.37,87.22,Delivered
+ORD-001728,2025-09-01,Delhi,Electronics,Debit Card,58836.03,8825.40,Delivered
+ORD-001729,2025-10-22,Chennai,Sports,UPI,20217.97,606.54,Delivered
+ORD-001730,2025-03-02,Ahmedabad,Beauty,COD,6589.03,790.68,Cancelled
+ORD-001731,2026-05-05,Delhi,Sports,UPI,14544.74,1454.47,Delivered
+ORD-001732,2026-01-02,Pune,Sports,Credit Card,22531.37,2253.14,Delivered
+ORD-001733,2025-07-09,Bengaluru,Apparel,Debit Card,10146.90,507.35,Cancelled
+ORD-001734,2025-03-31,Hyderabad,Apparel,UPI,5850.78,702.09,Cancelled
+ORD-001735,2026-03-12,Delhi,Beauty,COD,3363.14,168.16,Delivered
+ORD-001736,2025-11-22,Bengaluru,Sports,Debit Card,7142.48,1071.37,Cancelled
+ORD-001737,2026-06-08,Pune,Sports,UPI,7537.98,527.66,Delivered
+ORD-001738,2025-03-05,Delhi,Home & Kitchen,Credit Card,12613.44,0.00,Delivered
+ORD-001739,2025-06-03,Kolkata,Beauty,Debit Card,5542.67,831.40,Delivered
+ORD-001740,2026-03-07,Hyderabad,Electronics,UPI,41222.87,6183.43,Delivered
+ORD-001741,2026-06-20,Mumbai,Electronics,UPI,79631.92,0.00,Delivered
+ORD-001742,2025-10-03,Mumbai,Sports,Credit Card,25794.68,1805.63,Delivered
+ORD-001743,2026-11-29,Bengaluru,Home & Kitchen,Credit Card,5047.01,757.05,Delivered
+ORD-001744,2025-12-15,Kolkata,Electronics,Credit Card,9322.11,466.11,Delivered
+ORD-001745,2026-06-28,Mumbai,Beauty,UPI,2778.79,194.52,Delivered
+ORD-001746,2026-04-07,Pune,Sports,Credit Card,3170.70,0.00,Delivered
+ORD-001747,2026-07-16,Pune,Home & Kitchen,COD,15911.96,1591.20,Delivered
+ORD-001748,2026-03-15,Delhi,Home & Kitchen,Credit Card,17771.98,0.00,Delivered
+ORD-001749,2025-09-05,Hyderabad,Beauty,COD,2746.32,192.24,Delivered
+ORD-001750,2026-03-23,Kolkata,Apparel,UPI,5565.08,278.25,Delivered
+ORD-001751,2026-01-13,Delhi,Apparel,COD,2039.63,101.98,Delivered
+ORD-001752,2025-03-24,Kolkata,Home & Kitchen,Credit Card,34619.39,5192.91,Delivered
+ORD-001753,2026-08-10,Mumbai,Apparel,Credit Card,6939.45,693.95,Delivered
+ORD-001754,2025-01-06,Delhi,Sports,Debit Card,15477.52,464.33,Delivered
+ORD-001755,2025-11-28,Hyderabad,Home & Kitchen,Credit Card,33021.40,3302.14,Delivered
+ORD-001756,2026-07-03,Kolkata,Home & Kitchen,UPI,32211.84,3865.42,Returned
+ORD-001757,2025-04-17,Ahmedabad,Beauty,Debit Card,2567.61,385.14,Delivered
+ORD-001758,2026-09-09,Bengaluru,Home & Kitchen,UPI,28323.80,3398.86,Delivered
+ORD-001759,2026-07-26,Delhi,Home & Kitchen,Debit Card,10387.67,1246.52,Delivered
+ORD-001760,2025-12-03,Mumbai,Home & Kitchen,Credit Card,31337.27,0.00,Delivered
+ORD-001761,2026-10-13,Kolkata,Apparel,UPI,10208.17,1224.98,Delivered
+ORD-001762,2025-10-20,Kolkata,Electronics,UPI,25247.02,2524.70,Delivered
+ORD-001763,2025-05-26,Hyderabad,Beauty,UPI,1669.04,250.36,Delivered
+ORD-001764,2026-07-16,Hyderabad,Electronics,UPI,90452.03,13567.80,Delivered
+ORD-001765,2025-05-19,Mumbai,Sports,Credit Card,17463.99,2095.68,Delivered
+ORD-001766,2026-01-12,Delhi,Sports,COD,7260.80,363.04,Returned
+ORD-001767,2026-01-12,Delhi,Apparel,Credit Card,10587.94,1270.55,Delivered
+ORD-001768,2025-06-20,Mumbai,Sports,COD,13933.99,0.00,Delivered
+ORD-001769,2025-09-10,Bengaluru,Home & Kitchen,UPI,15266.20,1068.63,Delivered
+ORD-001770,2026-06-26,Delhi,Home & Kitchen,UPI,23460.84,1173.04,Returned
+ORD-001771,2025-07-02,Mumbai,Beauty,UPI,5288.52,634.62,Delivered
+ORD-001772,2025-09-09,Bengaluru,Beauty,UPI,939.47,140.92,Delivered
+ORD-001773,2025-02-12,Bengaluru,Beauty,Credit Card,3872.85,193.64,Delivered
+ORD-001774,2025-06-21,Pune,Electronics,UPI,31037.24,2172.61,Delivered
+ORD-001775,2026-04-20,Bengaluru,Electronics,Credit Card,90178.70,9017.87,Delivered
+ORD-001776,2026-08-30,Hyderabad,Electronics,COD,76723.19,0.00,Delivered
+ORD-001777,2026-02-07,Bengaluru,Sports,Credit Card,2619.90,0.00,Cancelled
+ORD-001778,2025-06-28,Bengaluru,Sports,UPI,11618.76,1394.25,Delivered
+ORD-001779,2025-07-13,Ahmedabad,Beauty,UPI,2185.70,262.28,Delivered
+ORD-001780,2026-09-07,Delhi,Sports,UPI,3678.31,257.48,Delivered
+ORD-001781,2025-07-12,Mumbai,Apparel,Debit Card,7836.58,940.39,Delivered
+ORD-001782,2026-09-28,Hyderabad,Beauty,UPI,5724.97,171.75,Delivered
+ORD-001783,2026-08-16,Hyderabad,Electronics,UPI,49167.14,5900.06,Delivered
+ORD-001784,2025-03-16,Hyderabad,Sports,Debit Card,17292.03,518.76,Delivered
+ORD-001785,2025-09-09,Delhi,Sports,Debit Card,24187.11,3628.07,Delivered
+ORD-001786,2026-05-25,Pune,Beauty,UPI,2081.47,104.07,Delivered
+ORD-001787,2025-08-05,Delhi,Apparel,COD,11625.82,1162.58,Delivered
+ORD-001788,2026-07-20,Delhi,Apparel,UPI,5021.21,351.48,Delivered
+ORD-001789,2025-01-20,Delhi,Electronics,UPI,44335.01,4433.50,Delivered
+ORD-001790,2025-09-16,Mumbai,Sports,Credit Card,3852.50,192.62,Delivered
+ORD-001791,2026-01-16,Pune,Sports,UPI,5486.83,823.02,Delivered
+ORD-001792,2026-03-17,Hyderabad,Beauty,UPI,4663.42,699.51,Delivered
+ORD-001793,2026-10-11,Mumbai,Beauty,UPI,2957.21,147.86,Delivered
+ORD-001794,2026-06-21,Bengaluru,Beauty,Credit Card,7464.99,373.25,Delivered
+ORD-001795,2025-07-03,Bengaluru,Beauty,Credit Card,2969.78,356.37,Delivered
+ORD-001796,2026-06-28,Mumbai,Electronics,UPI,87713.81,6139.97,Delivered
+ORD-001797,2025-06-03,Delhi,Sports,COD,21174.83,635.24,Delivered
+ORD-001798,2026-09-16,Delhi,Beauty,UPI,4436.24,532.35,Returned
+ORD-001799,2025-04-02,Delhi,Beauty,UPI,3665.22,183.26,Returned
+ORD-001800,2026-11-22,Bengaluru,Home & Kitchen,Credit Card,18764.32,1876.43,Delivered
+ORD-001801,2026-04-22,Ahmedabad,Sports,UPI,19464.15,2919.62,Delivered
+ORD-001802,2026-08-04,Hyderabad,Beauty,Debit Card,4176.19,208.81,Delivered
+ORD-001803,2025-01-08,Bengaluru,Sports,UPI,20278.71,1419.51,Delivered
+ORD-001804,2025-06-04,Hyderabad,Electronics,Credit Card,31345.25,940.36,Delivered
+ORD-001805,2025-05-02,Mumbai,Electronics,Credit Card,60309.98,6031.00,Returned
+ORD-001806,2025-08-02,Bengaluru,Home & Kitchen,COD,22379.94,671.40,Delivered
+ORD-001807,2025-11-10,Kolkata,Home & Kitchen,Credit Card,13487.34,2023.10,Delivered
+ORD-001808,2025-03-21,Hyderabad,Apparel,UPI,1575.48,47.26,Delivered
+ORD-001809,2026-04-02,Pune,Electronics,UPI,14220.13,1422.01,Delivered
+ORD-001810,2026-07-27,Kolkata,Sports,Credit Card,17289.41,2593.41,Delivered
+ORD-001811,2025-06-18,Mumbai,Apparel,Debit Card,730.18,21.91,Delivered
+ORD-001812,2025-09-09,Mumbai,Apparel,COD,6072.74,0.00,Delivered
+ORD-001813,2025-09-12,Bengaluru,Beauty,Debit Card,3874.52,271.22,Delivered
+ORD-001814,2026-07-03,Delhi,Beauty,UPI,3487.34,244.11,Delivered
+ORD-001815,2026-10-17,Bengaluru,Sports,UPI,3019.21,301.92,Delivered
+ORD-001816,2025-12-06,Pune,Home & Kitchen,Credit Card,25185.82,3777.87,Delivered
+ORD-001817,2026-05-22,Bengaluru,Electronics,UPI,54106.22,3787.44,Delivered
+ORD-001818,2026-07-20,Delhi,Beauty,Credit Card,6654.50,332.73,Returned
+ORD-001819,2026-08-04,Ahmedabad,Apparel,UPI,5021.77,150.65,Delivered
+ORD-001820,2025-09-13,Mumbai,Apparel,UPI,763.44,38.17,Delivered
+ORD-001821,2026-05-18,Bengaluru,Electronics,UPI,58626.63,0.00,Delivered
+ORD-001822,2026-03-21,Chennai,Home & Kitchen,Debit Card,10321.91,0.00,Returned
+ORD-001823,2025-05-15,Delhi,Sports,Debit Card,18033.71,1262.36,Delivered
+ORD-001824,2026-04-22,Kolkata,Electronics,UPI,6032.91,0.00,Delivered
+ORD-001825,2026-10-19,Mumbai,Apparel,UPI,1635.92,245.39,Delivered
+ORD-001826,2025-08-04,Ahmedabad,Home & Kitchen,UPI,4314.17,431.42,Delivered
+ORD-001827,2026-10-21,Kolkata,Electronics,COD,33271.51,3992.58,Delivered
+ORD-001828,2026-02-06,Mumbai,Sports,Credit Card,20469.87,1023.49,Delivered
+ORD-001829,2026-08-15,Delhi,Electronics,Credit Card,8508.33,1276.25,Delivered
+ORD-001830,2025-06-04,Hyderabad,Beauty,UPI,808.29,80.83,Delivered
+ORD-001831,2025-09-30,Mumbai,Electronics,UPI,31282.72,3128.27,Delivered
+ORD-001832,2025-03-10,Mumbai,Electronics,UPI,54872.51,3841.08,Delivered
+ORD-001833,2025-01-16,Hyderabad,Apparel,Debit Card,4287.76,514.53,Delivered
+ORD-001834,2025-07-11,Bengaluru,Home & Kitchen,Credit Card,16651.87,1998.22,Cancelled
+ORD-001835,2025-04-14,Bengaluru,Apparel,UPI,9145.72,1097.49,Delivered
+ORD-001836,2025-11-18,Bengaluru,Home & Kitchen,UPI,5774.49,288.72,Returned
+ORD-001837,2026-06-26,Delhi,Apparel,UPI,11765.84,588.29,Delivered
+ORD-001838,2026-02-11,Delhi,Home & Kitchen,Credit Card,12861.21,1543.35,Delivered
+ORD-001839,2025-10-27,Mumbai,Electronics,Credit Card,90344.02,9034.40,Cancelled
+ORD-001840,2026-06-14,Chennai,Beauty,UPI,3242.72,486.41,Delivered
+ORD-001841,2026-09-09,Bengaluru,Sports,Credit Card,15848.66,1901.84,Delivered
+ORD-001842,2025-03-31,Delhi,Apparel,Credit Card,5984.88,0.00,Delivered
+ORD-001843,2026-03-14,Bengaluru,Beauty,Credit Card,5173.91,258.70,Delivered
+ORD-001844,2025-01-07,Mumbai,Electronics,UPI,60726.17,9108.93,Delivered
+ORD-001845,2025-08-26,Mumbai,Electronics,Credit Card,19807.82,990.39,Delivered
+ORD-001846,2026-04-07,Pune,Beauty,UPI,6964.23,487.50,Delivered
+ORD-001847,2026-04-12,Bengaluru,Apparel,Credit Card,3554.09,177.70,Delivered
+ORD-001848,2025-03-25,Delhi,Apparel,Debit Card,9323.85,932.39,Cancelled
+ORD-001849,2026-02-02,Mumbai,Beauty,UPI,5224.26,156.73,Delivered
+ORD-001850,2026-08-07,Mumbai,Sports,Credit Card,6278.32,627.83,Delivered
+ORD-001851,2026-09-08,Hyderabad,Electronics,Debit Card,92255.07,4612.75,Delivered
+ORD-001852,2025-04-25,Bengaluru,Apparel,UPI,5904.64,708.56,Delivered
+ORD-001853,2025-12-06,Mumbai,Apparel,UPI,3368.87,101.07,Delivered
+ORD-001854,2025-09-25,Mumbai,Home & Kitchen,Credit Card,1168.12,35.04,Delivered
+ORD-001855,2025-10-20,Chennai,Apparel,Credit Card,11015.01,1321.80,Delivered
+ORD-001856,2026-08-16,Kolkata,Electronics,UPI,38350.59,1917.53,Delivered
+ORD-001857,2026-11-09,Delhi,Home & Kitchen,UPI,28872.90,3464.75,Delivered
+ORD-001858,2025-01-21,Bengaluru,Beauty,Credit Card,5842.51,584.25,Delivered
+ORD-001859,2026-10-02,Mumbai,Home & Kitchen,Credit Card,13317.53,1331.75,Delivered
+ORD-001860,2026-01-24,Mumbai,Electronics,UPI,62215.90,1866.48,Delivered
+ORD-001861,2025-11-27,Mumbai,Home & Kitchen,UPI,14058.26,421.75,Delivered
+ORD-001862,2025-05-20,Mumbai,Beauty,Credit Card,730.35,51.12,Delivered
+ORD-001863,2026-06-17,Hyderabad,Beauty,Credit Card,6940.14,347.01,Delivered
+ORD-001864,2026-03-23,Delhi,Electronics,Credit Card,17381.75,521.45,Delivered
+ORD-001865,2025-08-24,Delhi,Beauty,Debit Card,3850.78,0.00,Delivered
+ORD-001866,2026-01-03,Hyderabad,Beauty,Debit Card,4491.60,673.74,Cancelled
+ORD-001867,2026-02-17,Hyderabad,Electronics,Debit Card,75158.26,5261.08,Delivered
+ORD-001868,2026-04-04,Bengaluru,Electronics,Credit Card,33683.20,4041.98,Delivered
+ORD-001869,2025-08-07,Mumbai,Beauty,Debit Card,3950.85,276.56,Delivered
+ORD-001870,2025-10-14,Bengaluru,Electronics,UPI,84747.85,10169.74,Delivered
+ORD-001871,2025-08-16,Bengaluru,Electronics,UPI,52704.24,1581.13,Delivered
+ORD-001872,2026-07-23,Mumbai,Electronics,Debit Card,57609.55,2880.48,Delivered
+ORD-001873,2026-07-19,Mumbai,Electronics,Credit Card,51986.13,1559.58,Returned
+ORD-001874,2026-04-25,Bengaluru,Home & Kitchen,Debit Card,34042.99,4085.16,Delivered
+ORD-001875,2025-03-01,Bengaluru,Sports,UPI,16321.75,0.00,Delivered
+ORD-001876,2025-03-03,Bengaluru,Electronics,Credit Card,37826.95,4539.23,Delivered
+ORD-001877,2025-07-19,Hyderabad,Beauty,Debit Card,630.19,75.62,Delivered
+ORD-001878,2025-05-29,Pune,Beauty,COD,8219.54,1232.93,Delivered
+ORD-001879,2026-06-24,Chennai,Sports,UPI,24050.00,721.50,Delivered
+ORD-001880,2026-08-28,Mumbai,Beauty,Credit Card,2662.03,319.44,Delivered
+ORD-001881,2025-08-10,Bengaluru,Beauty,UPI,7773.46,932.82,Delivered
+ORD-001882,2025-07-27,Delhi,Beauty,Debit Card,5740.56,287.03,Delivered
+ORD-001883,2026-07-05,Bengaluru,Electronics,UPI,22972.44,0.00,Delivered
+ORD-001884,2025-11-23,Pune,Sports,UPI,23311.02,2331.10,Delivered
+ORD-001885,2025-09-06,Bengaluru,Sports,UPI,1240.57,62.03,Delivered
+ORD-001886,2025-05-13,Hyderabad,Beauty,UPI,2145.63,257.48,Delivered
+ORD-001887,2026-01-13,Pune,Sports,UPI,27125.31,3255.04,Delivered
+ORD-001888,2026-08-07,Bengaluru,Sports,Credit Card,10905.09,545.25,Delivered
+ORD-001889,2025-10-01,Pune,Sports,UPI,16751.79,1675.18,Delivered
+ORD-001890,2025-07-02,Bengaluru,Home & Kitchen,Credit Card,19918.94,1394.33,Delivered
+ORD-001891,2025-06-14,Ahmedabad,Electronics,Credit Card,11470.63,344.12,Delivered
+ORD-001892,2025-11-08,Delhi,Apparel,UPI,9365.68,1123.88,Delivered
+ORD-001893,2025-10-10,Pune,Sports,Credit Card,8457.64,1268.65,Delivered
+ORD-001894,2025-11-01,Bengaluru,Home & Kitchen,UPI,18078.36,1807.84,Delivered
+ORD-001895,2025-05-02,Kolkata,Home & Kitchen,UPI,29088.71,2036.21,Delivered
+ORD-001896,2025-12-27,Pune,Sports,Credit Card,23389.38,3508.41,Delivered
+ORD-001897,2025-11-15,Mumbai,Sports,UPI,18599.12,1301.94,Delivered
+ORD-001898,2026-04-11,Pune,Sports,UPI,17699.84,0.00,Delivered
+ORD-001899,2026-05-01,Delhi,Sports,UPI,7673.39,767.34,Delivered
+ORD-001900,2025-10-30,Delhi,Sports,Debit Card,24843.19,2981.18,Returned
+ORD-001901,2026-11-11,Bengaluru,Apparel,UPI,5872.79,704.73,Delivered
+ORD-001902,2025-02-20,Kolkata,Apparel,UPI,4346.78,217.34,Delivered
+ORD-001903,2025-07-07,Chennai,Apparel,COD,8425.48,589.78,Delivered
+ORD-001904,2025-09-15,Kolkata,Electronics,COD,76841.05,11526.16,Delivered
+ORD-001905,2026-06-14,Hyderabad,Electronics,Debit Card,3136.71,0.00,Cancelled
+ORD-001906,2025-07-21,Kolkata,Beauty,Credit Card,1016.44,71.15,Delivered
+ORD-001907,2026-07-10,Mumbai,Sports,Credit Card,18436.12,1843.61,Delivered
+ORD-001908,2026-10-01,Hyderabad,Home & Kitchen,UPI,28596.52,4289.48,Delivered
+ORD-001909,2025-11-29,Chennai,Sports,UPI,17953.17,1256.72,Returned
+ORD-001910,2026-07-15,Mumbai,Sports,UPI,21321.96,0.00,Delivered
+ORD-001911,2025-07-25,Mumbai,Apparel,Credit Card,9689.75,290.69,Delivered
+ORD-001912,2025-07-21,Bengaluru,Beauty,Credit Card,6507.64,976.15,Delivered
+ORD-001913,2025-08-02,Pune,Beauty,Debit Card,6081.47,608.15,Delivered
+ORD-001914,2026-03-14,Bengaluru,Home & Kitchen,UPI,1881.98,94.10,Cancelled
+ORD-001915,2026-01-05,Hyderabad,Apparel,Credit Card,7114.33,355.72,Delivered
+ORD-001916,2026-10-30,Bengaluru,Apparel,Credit Card,2355.75,117.79,Delivered
+ORD-001917,2026-03-30,Mumbai,Apparel,UPI,7290.50,218.72,Delivered
+ORD-001918,2025-05-13,Ahmedabad,Sports,Credit Card,11898.39,1189.84,Delivered
+ORD-001919,2025-10-21,Chennai,Sports,Credit Card,9417.43,470.87,Delivered
+ORD-001920,2026-11-28,Bengaluru,Sports,Credit Card,13963.62,977.45,Delivered
+ORD-001921,2025-04-27,Bengaluru,Apparel,Debit Card,4195.18,125.86,Delivered
+ORD-001922,2026-03-19,Kolkata,Apparel,COD,4728.47,330.99,Delivered
+ORD-001923,2025-06-07,Bengaluru,Sports,UPI,25239.45,3028.73,Delivered
+ORD-001924,2026-03-06,Ahmedabad,Home & Kitchen,Debit Card,18252.16,912.61,Delivered
+ORD-001925,2025-12-13,Pune,Electronics,UPI,92265.44,0.00,Delivered
+ORD-001926,2026-10-29,Bengaluru,Apparel,Credit Card,8493.60,1019.23,Delivered
+ORD-001927,2026-03-05,Bengaluru,Electronics,Debit Card,93092.42,4654.62,Delivered
+ORD-001928,2026-02-10,Bengaluru,Electronics,UPI,86318.04,2589.54,Delivered
+ORD-001929,2026-02-22,Kolkata,Sports,UPI,13834.35,0.00,Delivered
+ORD-001930,2025-12-10,Mumbai,Electronics,UPI,20669.39,0.00,Delivered
+ORD-001931,2026-03-19,Mumbai,Apparel,UPI,7460.72,373.04,Returned
+ORD-001932,2026-04-03,Chennai,Beauty,Credit Card,6708.04,201.24,Delivered
+ORD-001933,2026-04-13,Bengaluru,Electronics,Credit Card,25786.67,1805.07,Delivered
+ORD-001934,2025-08-21,Bengaluru,Beauty,Credit Card,4589.31,550.72,Delivered
+ORD-001935,2025-12-08,Mumbai,Sports,Debit Card,14532.99,1743.96,Delivered
+ORD-001936,2026-01-01,Delhi,Electronics,UPI,32026.70,3202.67,Delivered
+ORD-001937,2025-12-11,Bengaluru,Home & Kitchen,Credit Card,4215.31,632.30,Delivered
+ORD-001938,2025-06-30,Bengaluru,Apparel,Credit Card,9500.35,1425.05,Delivered
+ORD-001939,2025-08-22,Kolkata,Sports,UPI,13687.83,1642.54,Delivered
+ORD-001940,2025-11-04,Chennai,Home & Kitchen,Debit Card,6317.18,947.58,Delivered
+ORD-001941,2026-01-03,Pune,Apparel,Debit Card,4380.20,438.02,Delivered
+ORD-001942,2026-01-02,Kolkata,Home & Kitchen,Debit Card,8776.60,438.83,Delivered
+ORD-001943,2026-10-07,Hyderabad,Home & Kitchen,UPI,12346.55,617.33,Delivered
+ORD-001944,2026-08-16,Kolkata,Beauty,UPI,6589.70,0.00,Delivered
+ORD-001945,2025-08-01,Mumbai,Apparel,Credit Card,11717.34,1757.60,Delivered
+ORD-001946,2025-01-19,Bengaluru,Home & Kitchen,Debit Card,11023.09,551.15,Delivered
+ORD-001947,2025-06-16,Pune,Sports,UPI,20927.36,3139.10,Delivered
+ORD-001948,2026-07-16,Delhi,Electronics,Credit Card,24990.25,1249.51,Delivered
+ORD-001949,2026-06-19,Ahmedabad,Electronics,Credit Card,74763.58,5233.45,Delivered
+ORD-001950,2025-03-20,Mumbai,Sports,UPI,16783.70,0.00,Delivered
+ORD-001951,2026-01-02,Mumbai,Beauty,Debit Card,7885.03,0.00,Delivered
+ORD-001952,2025-04-27,Pune,Beauty,Credit Card,7085.70,1062.86,Delivered
+ORD-001953,2026-03-01,Hyderabad,Beauty,UPI,2424.07,242.41,Delivered
+ORD-001954,2026-08-23,Hyderabad,Home & Kitchen,Debit Card,24445.38,733.36,Delivered
+ORD-001955,2026-08-24,Delhi,Home & Kitchen,COD,33544.80,1677.24,Delivered
+ORD-001956,2025-09-16,Mumbai,Beauty,COD,2282.84,114.14,Delivered
+ORD-001957,2025-04-19,Mumbai,Sports,UPI,21161.32,0.00,Delivered
+ORD-001958,2026-02-15,Mumbai,Beauty,COD,6874.68,1031.20,Delivered
+ORD-001959,2026-01-27,Kolkata,Sports,UPI,12748.31,0.00,Delivered
+ORD-001960,2025-02-22,Hyderabad,Home & Kitchen,Credit Card,20543.73,2465.25,Cancelled
+ORD-001961,2026-02-03,Chennai,Electronics,UPI,51688.03,7753.20,Returned
+ORD-001962,2026-08-08,Mumbai,Sports,Credit Card,18519.72,555.59,Delivered
+ORD-001963,2025-04-29,Pune,Beauty,UPI,4082.87,489.94,Delivered
+ORD-001964,2026-06-22,Hyderabad,Home & Kitchen,COD,16437.60,2465.64,Returned
+ORD-001965,2026-04-30,Chennai,Beauty,UPI,5076.64,0.00,Delivered
+ORD-001966,2025-06-23,Pune,Beauty,Debit Card,1661.48,249.22,Delivered
+ORD-001967,2025-10-03,Kolkata,Apparel,Credit Card,9400.18,940.02,Delivered
+ORD-001968,2025-08-28,Mumbai,Apparel,UPI,9434.81,283.04,Delivered
+ORD-001969,2025-09-28,Ahmedabad,Electronics,UPI,74600.35,7460.04,Delivered
+ORD-001970,2025-08-24,Mumbai,Apparel,COD,8137.29,244.12,Delivered
+ORD-001971,2025-04-17,Kolkata,Apparel,COD,9427.50,0.00,Delivered
+ORD-001972,2026-08-01,Chennai,Beauty,UPI,654.66,98.20,Delivered
+ORD-001973,2026-08-22,Bengaluru,Beauty,Debit Card,3663.38,109.90,Delivered
+ORD-001974,2026-07-17,Delhi,Apparel,UPI,6425.75,642.58,Delivered
+ORD-001975,2026-08-06,Ahmedabad,Beauty,UPI,6412.17,320.61,Delivered
+ORD-001976,2026-01-07,Bengaluru,Electronics,UPI,76480.69,3824.03,Delivered
+ORD-001977,2025-11-07,Ahmedabad,Electronics,UPI,37652.69,2635.69,Delivered
+ORD-001978,2026-10-21,Pune,Home & Kitchen,UPI,29442.18,2060.95,Delivered
+ORD-001979,2025-08-02,Hyderabad,Beauty,COD,7501.33,0.00,Delivered
+ORD-001980,2025-04-10,Delhi,Apparel,UPI,2704.15,0.00,Delivered
+ORD-001981,2025-06-12,Chennai,Electronics,Credit Card,8159.29,1223.89,Delivered
+ORD-001982,2025-05-14,Mumbai,Beauty,Credit Card,7077.17,495.40,Delivered
+ORD-001983,2026-09-03,Mumbai,Apparel,Credit Card,4825.27,0.00,Delivered
+ORD-001984,2026-04-29,Bengaluru,Home & Kitchen,Debit Card,31905.35,1595.27,Delivered
+ORD-001985,2025-04-23,Kolkata,Beauty,UPI,725.49,108.82,Delivered
+ORD-001986,2025-05-03,Mumbai,Sports,UPI,20480.37,614.41,Delivered
+ORD-001987,2026-01-05,Delhi,Beauty,UPI,8404.94,0.00,Returned
+ORD-001988,2026-09-21,Pune,Beauty,UPI,1531.96,153.20,Delivered
+ORD-001989,2026-02-24,Bengaluru,Home & Kitchen,Credit Card,5358.75,643.05,Delivered
+ORD-001990,2026-10-24,Pune,Beauty,UPI,4417.05,662.56,Delivered
+ORD-001991,2026-08-01,Mumbai,Apparel,UPI,3248.74,0.00,Returned
+ORD-001992,2025-05-24,Hyderabad,Electronics,UPI,25604.54,1280.23,Delivered
+ORD-001993,2026-02-06,Pune,Beauty,COD,5830.27,583.03,Delivered
+ORD-001994,2026-05-29,Mumbai,Apparel,Debit Card,4405.77,220.29,Returned
+ORD-001995,2025-06-03,Ahmedabad,Beauty,UPI,5536.64,830.50,Delivered
+ORD-001996,2025-01-10,Pune,Apparel,Credit Card,2529.30,126.47,Delivered
+ORD-001997,2025-12-19,Pune,Sports,Credit Card,11893.30,356.80,Delivered
+ORD-001998,2025-09-20,Bengaluru,Home & Kitchen,COD,23285.66,2328.57,Delivered
+ORD-001999,2026-05-31,Mumbai,Beauty,Debit Card,6664.66,466.53,Delivered
+ORD-002000,2025-11-28,Pune,Home & Kitchen,COD,3146.00,157.30,Delivered
+ORD-002001,2025-03-28,Mumbai,Apparel,Credit Card,11718.49,1757.77,Delivered
+ORD-002002,2026-03-06,Ahmedabad,Home & Kitchen,UPI,11439.03,800.73,Returned
+ORD-002003,2026-11-19,Ahmedabad,Sports,UPI,5848.80,877.32,Returned
+ORD-002004,2026-07-24,Hyderabad,Apparel,Credit Card,9467.80,284.03,Delivered
+ORD-002005,2025-02-06,Chennai,Sports,UPI,24204.00,2420.40,Delivered
+ORD-002006,2025-03-19,Hyderabad,Sports,Credit Card,5419.02,162.57,Returned
+ORD-002007,2026-07-11,Mumbai,Apparel,COD,10228.60,1534.29,Delivered
+ORD-002008,2025-08-19,Bengaluru,Apparel,Credit Card,3846.16,269.23,Delivered
+ORD-002009,2026-07-15,Kolkata,Beauty,UPI,4217.43,126.52,Delivered
+ORD-002010,2026-07-24,Pune,Sports,COD,19006.06,570.18,Delivered
+ORD-002011,2026-10-01,Mumbai,Beauty,COD,1579.44,110.56,Cancelled
+ORD-002012,2026-05-17,Delhi,Apparel,Credit Card,5120.99,153.63,Delivered
+ORD-002013,2025-04-20,Kolkata,Home & Kitchen,UPI,3398.08,169.90,Delivered
+ORD-002014,2026-06-07,Bengaluru,Apparel,UPI,3025.89,90.78,Delivered
+ORD-002015,2026-08-23,Pune,Sports,UPI,9332.45,0.00,Delivered
+ORD-002016,2026-08-01,Pune,Home & Kitchen,UPI,28956.17,2895.62,Returned
+ORD-002017,2025-10-24,Chennai,Home & Kitchen,UPI,30758.01,0.00,Delivered
+ORD-002018,2026-06-22,Chennai,Beauty,Credit Card,5159.08,619.09,Delivered
+ORD-002019,2026-04-14,Ahmedabad,Sports,Debit Card,3692.66,443.12,Delivered
+ORD-002020,2025-11-24,Mumbai,Beauty,UPI,7185.51,502.99,Delivered
+ORD-002021,2026-01-30,Bengaluru,Home & Kitchen,Credit Card,31760.87,3811.30,Delivered
+ORD-002022,2026-07-08,Chennai,Home & Kitchen,UPI,3825.17,0.00,Delivered
+ORD-002023,2025-03-22,Ahmedabad,Sports,Debit Card,12655.09,632.75,Delivered
+ORD-002024,2026-04-17,Delhi,Sports,COD,23593.87,1651.57,Delivered
+ORD-002025,2026-09-09,Pune,Sports,UPI,3821.32,573.20,Delivered
+ORD-002026,2026-07-05,Kolkata,Apparel,UPI,4775.92,573.11,Delivered
+ORD-002027,2025-12-08,Chennai,Electronics,Credit Card,34625.66,5193.85,Delivered
+ORD-002028,2026-08-02,Hyderabad,Beauty,Credit Card,6995.94,839.51,Delivered
+ORD-002029,2025-09-13,Mumbai,Sports,COD,5797.99,695.76,Delivered
+ORD-002030,2025-10-06,Chennai,Beauty,UPI,7287.91,364.40,Cancelled
+ORD-002031,2025-02-07,Bengaluru,Apparel,Credit Card,3825.95,573.89,Delivered
+ORD-002032,2026-11-02,Delhi,Apparel,UPI,3066.01,459.90,Delivered
+ORD-002033,2026-10-19,Delhi,Home & Kitchen,UPI,27552.92,826.59,Delivered
+ORD-002034,2025-06-26,Bengaluru,Sports,UPI,20950.19,3142.53,Returned
+ORD-002035,2026-04-28,Delhi,Electronics,UPI,61649.29,3082.46,Delivered
+ORD-002036,2025-09-30,Bengaluru,Home & Kitchen,UPI,30103.18,2107.22,Delivered
+ORD-002037,2025-01-13,Mumbai,Apparel,Credit Card,11540.18,577.01,Returned
+ORD-002038,2026-02-23,Mumbai,Sports,Credit Card,8927.12,892.71,Delivered
+ORD-002039,2026-11-13,Pune,Electronics,Debit Card,10875.16,1087.52,Delivered
+ORD-002040,2025-04-14,Kolkata,Home & Kitchen,UPI,19116.14,1338.13,Cancelled
+ORD-002041,2025-09-09,Ahmedabad,Home & Kitchen,UPI,21856.28,0.00,Delivered
+ORD-002042,2025-01-21,Delhi,Sports,Debit Card,5100.82,255.04,Cancelled
+ORD-002043,2026-05-19,Chennai,Apparel,UPI,10589.04,741.23,Delivered
+ORD-002044,2026-10-13,Delhi,Electronics,Credit Card,81821.65,5727.52,Cancelled
+ORD-002045,2026-02-07,Pune,Apparel,Credit Card,5359.26,803.89,Returned
+ORD-002046,2026-09-11,Ahmedabad,Beauty,Debit Card,6461.68,775.40,Delivered
+ORD-002047,2025-09-06,Delhi,Home & Kitchen,UPI,13393.49,401.80,Delivered
+ORD-002048,2025-07-11,Chennai,Home & Kitchen,Credit Card,30238.12,3628.57,Delivered
+ORD-002049,2025-09-01,Mumbai,Sports,Debit Card,20096.39,2009.64,Delivered
+ORD-002050,2026-03-07,Chennai,Home & Kitchen,UPI,25397.19,3047.66,Delivered
+ORD-002051,2026-01-22,Pune,Electronics,UPI,45072.10,3155.05,Cancelled
+ORD-002052,2026-05-21,Mumbai,Electronics,UPI,54296.18,5429.62,Returned
+ORD-002053,2025-02-20,Ahmedabad,Apparel,UPI,1420.68,71.03,Delivered
+ORD-002054,2025-12-01,Hyderabad,Electronics,COD,68509.13,4795.64,Cancelled
+ORD-002055,2026-02-23,Hyderabad,Apparel,UPI,8178.35,408.92,Delivered
+ORD-002056,2026-08-19,Delhi,Sports,Credit Card,26543.86,796.32,Delivered
+ORD-002057,2026-07-08,Hyderabad,Electronics,Credit Card,92307.19,0.00,Delivered
+ORD-002058,2025-11-18,Hyderabad,Electronics,Debit Card,59281.17,5928.12,Delivered
+ORD-002059,2026-10-12,Mumbai,Sports,Credit Card,21868.20,656.05,Delivered
+ORD-002060,2025-11-10,Pune,Electronics,COD,33190.59,0.00,Delivered
+ORD-002061,2025-04-18,Chennai,Beauty,UPI,3519.39,246.36,Delivered
+ORD-002062,2026-01-24,Mumbai,Apparel,UPI,8692.07,434.60,Delivered
+ORD-002063,2025-03-05,Bengaluru,Home & Kitchen,Debit Card,34511.62,4141.39,Delivered
+ORD-002064,2026-03-09,Mumbai,Electronics,UPI,83835.37,0.00,Delivered
+ORD-002065,2025-10-26,Bengaluru,Sports,Debit Card,1240.88,62.04,Delivered
+ORD-002066,2025-05-27,Pune,Home & Kitchen,Credit Card,30218.19,906.55,Delivered
+ORD-002067,2025-05-01,Pune,Home & Kitchen,Credit Card,4296.84,515.62,Returned
+ORD-002068,2026-09-29,Delhi,Apparel,Credit Card,6432.81,964.92,Cancelled
+ORD-002069,2025-08-15,Mumbai,Electronics,Credit Card,77166.45,3858.32,Delivered
+ORD-002070,2025-05-31,Pune,Apparel,COD,10872.61,761.08,Returned
+ORD-002071,2026-10-09,Bengaluru,Beauty,UPI,7925.28,792.53,Delivered
+ORD-002072,2025-10-12,Mumbai,Sports,COD,2674.06,80.22,Delivered
+ORD-002073,2026-01-09,Chennai,Beauty,COD,784.80,0.00,Delivered
+ORD-002074,2025-03-12,Pune,Sports,UPI,3576.95,357.69,Delivered
+ORD-002075,2025-11-03,Hyderabad,Sports,Credit Card,19929.78,1992.98,Delivered
+ORD-002076,2025-08-16,Ahmedabad,Apparel,UPI,5761.32,172.84,Delivered
+ORD-002077,2025-03-23,Bengaluru,Electronics,Credit Card,47868.04,3350.76,Delivered
+ORD-002078,2025-08-12,Hyderabad,Beauty,Credit Card,8437.91,1265.69,Delivered
+ORD-002079,2025-08-27,Kolkata,Electronics,Debit Card,19897.30,0.00,Delivered
+ORD-002080,2025-02-07,Delhi,Apparel,UPI,7942.54,953.10,Delivered
+ORD-002081,2025-02-10,Chennai,Apparel,Credit Card,4674.95,467.50,Delivered
+ORD-002082,2026-01-31,Bengaluru,Sports,Credit Card,15099.98,453.00,Returned
+ORD-002083,2026-11-25,Bengaluru,Electronics,UPI,44794.12,1343.82,Delivered
+ORD-002084,2026-04-22,Mumbai,Beauty,COD,2114.23,253.71,Delivered
+ORD-002085,2025-07-06,Pune,Electronics,COD,87998.88,0.00,Delivered
+ORD-002086,2025-06-27,Bengaluru,Apparel,Debit Card,11854.07,1778.11,Delivered
+ORD-002087,2026-06-04,Bengaluru,Apparel,COD,7465.89,746.59,Delivered
+ORD-002088,2026-07-27,Kolkata,Home & Kitchen,UPI,7965.79,955.89,Delivered
+ORD-002089,2025-05-28,Chennai,Beauty,Credit Card,3485.91,522.89,Delivered
+ORD-002090,2025-12-15,Mumbai,Beauty,Credit Card,786.48,117.97,Delivered
+ORD-002091,2026-01-15,Mumbai,Electronics,Credit Card,13163.25,1974.49,Delivered
+ORD-002092,2026-06-24,Delhi,Home & Kitchen,Credit Card,33480.78,4017.69,Delivered
+ORD-002093,2025-04-03,Delhi,Sports,COD,7986.63,1197.99,Delivered
+ORD-002094,2025-06-05,Mumbai,Electronics,COD,53814.37,3767.01,Delivered
+ORD-002095,2026-10-10,Bengaluru,Electronics,UPI,12805.11,0.00,Delivered
+ORD-002096,2025-10-16,Delhi,Electronics,UPI,24862.05,2486.20,Delivered
+ORD-002097,2026-08-19,Ahmedabad,Electronics,Debit Card,63816.10,6381.61,Delivered
+ORD-002098,2025-09-23,Chennai,Electronics,UPI,55114.12,1653.42,Delivered
+ORD-002099,2025-02-13,Delhi,Beauty,UPI,2065.23,247.83,Delivered
+ORD-002100,2025-05-31,Bengaluru,Electronics,Credit Card,23334.29,2800.11,Delivered
+ORD-002101,2026-04-13,Delhi,Beauty,Credit Card,1008.53,30.26,Delivered
+ORD-002102,2025-02-20,Delhi,Home & Kitchen,Credit Card,2928.25,351.39,Delivered
+ORD-002103,2025-10-15,Mumbai,Apparel,COD,8882.10,444.11,Delivered
+ORD-002104,2025-02-15,Chennai,Electronics,Debit Card,37762.24,3776.22,Delivered
+ORD-002105,2026-03-14,Delhi,Apparel,UPI,9312.59,0.00,Delivered
+ORD-002106,2025-10-27,Bengaluru,Beauty,Credit Card,7994.55,959.35,Delivered
+ORD-002107,2025-07-14,Bengaluru,Apparel,COD,8416.56,841.66,Delivered
+ORD-002108,2025-06-23,Mumbai,Apparel,Credit Card,5832.72,291.64,Delivered
+ORD-002109,2025-10-13,Hyderabad,Beauty,UPI,8493.08,254.79,Delivered
+ORD-002110,2026-11-15,Delhi,Electronics,UPI,45043.72,5405.25,Delivered
+ORD-002111,2025-11-24,Kolkata,Home & Kitchen,UPI,8075.43,565.28,Delivered
+ORD-002112,2025-09-11,Pune,Beauty,UPI,4181.31,209.07,Delivered
+ORD-002113,2026-03-18,Mumbai,Apparel,Debit Card,3151.64,94.55,Delivered
+ORD-002114,2026-03-02,Chennai,Sports,Debit Card,10748.54,752.40,Delivered
+ORD-002115,2026-01-01,Mumbai,Home & Kitchen,Credit Card,8259.47,247.78,Delivered
+ORD-002116,2025-06-18,Bengaluru,Sports,COD,12068.39,362.05,Delivered
+ORD-002117,2025-01-19,Hyderabad,Sports,UPI,12601.34,882.09,Delivered
+ORD-002118,2026-03-14,Hyderabad,Home & Kitchen,Credit Card,34443.51,4133.22,Delivered
+ORD-002119,2025-12-30,Bengaluru,Apparel,Debit Card,2402.72,120.14,Delivered
+ORD-002120,2026-04-21,Delhi,Beauty,Credit Card,2995.53,449.33,Delivered
+ORD-002121,2025-01-17,Mumbai,Electronics,Debit Card,75294.01,0.00,Delivered
+ORD-002122,2025-06-07,Hyderabad,Electronics,COD,31479.68,1573.98,Delivered
+ORD-002123,2026-03-30,Kolkata,Electronics,UPI,36071.96,1803.60,Delivered
+ORD-002124,2026-09-16,Pune,Apparel,COD,3974.07,0.00,Delivered
+ORD-002125,2025-11-15,Mumbai,Beauty,Credit Card,1403.45,140.34,Delivered
+ORD-002126,2025-03-30,Pune,Home & Kitchen,UPI,24458.77,733.76,Delivered
+ORD-002127,2026-01-03,Bengaluru,Electronics,UPI,15042.88,1053.00,Delivered
+ORD-002128,2026-03-21,Mumbai,Home & Kitchen,COD,32652.03,3265.20,Cancelled
+ORD-002129,2025-03-08,Kolkata,Sports,UPI,10217.76,510.89,Delivered
+ORD-002130,2025-03-28,Ahmedabad,Home & Kitchen,Debit Card,24030.69,720.92,Delivered
+ORD-002131,2026-09-03,Mumbai,Home & Kitchen,Credit Card,10939.88,1640.98,Delivered
+ORD-002132,2025-11-21,Ahmedabad,Electronics,UPI,60022.25,6002.23,Delivered
+ORD-002133,2025-01-19,Delhi,Sports,COD,8494.66,849.47,Delivered
+ORD-002134,2025-12-15,Ahmedabad,Apparel,UPI,8615.82,430.79,Delivered
+ORD-002135,2026-03-05,Mumbai,Beauty,Debit Card,5758.25,287.91,Returned
+ORD-002136,2025-08-24,Bengaluru,Electronics,COD,70454.32,0.00,Delivered
+ORD-002137,2026-06-26,Bengaluru,Electronics,UPI,66814.17,3340.71,Delivered
+ORD-002138,2025-04-13,Ahmedabad,Beauty,Credit Card,3727.92,186.40,Delivered
+ORD-002139,2025-12-16,Kolkata,Beauty,UPI,2717.21,0.00,Delivered
+ORD-002140,2025-01-18,Chennai,Home & Kitchen,Debit Card,30290.29,0.00,Delivered
+ORD-002141,2025-04-30,Pune,Electronics,UPI,18882.42,0.00,Delivered
+ORD-002142,2026-07-27,Chennai,Electronics,Debit Card,3392.19,0.00,Delivered
+ORD-002143,2025-12-24,Pune,Apparel,UPI,7285.13,1092.77,Delivered
+ORD-002144,2025-04-18,Mumbai,Sports,Debit Card,4205.61,504.67,Delivered
+ORD-002145,2025-01-03,Delhi,Electronics,Credit Card,68938.53,0.00,Delivered
+ORD-002146,2026-02-16,Mumbai,Electronics,Debit Card,38288.34,4594.60,Delivered
+ORD-002147,2025-12-31,Bengaluru,Beauty,Credit Card,5323.94,159.72,Returned
+ORD-002148,2025-01-05,Mumbai,Electronics,COD,43432.76,4343.28,Delivered
+ORD-002149,2026-06-28,Mumbai,Sports,Debit Card,16494.26,494.83,Delivered
+ORD-002150,2025-05-07,Delhi,Home & Kitchen,Debit Card,26713.73,801.41,Delivered
+ORD-002151,2025-06-19,Delhi,Beauty,Debit Card,4528.57,226.43,Delivered
+ORD-002152,2025-07-15,Bengaluru,Sports,UPI,1089.24,130.71,Delivered
+ORD-002153,2025-02-16,Pune,Beauty,Debit Card,3221.00,386.52,Delivered
+ORD-002154,2026-06-08,Mumbai,Beauty,Credit Card,546.59,65.59,Returned
+ORD-002155,2026-06-11,Ahmedabad,Home & Kitchen,Credit Card,24734.58,2473.46,Delivered
+ORD-002156,2026-09-22,Delhi,Home & Kitchen,Credit Card,16326.76,1959.21,Delivered
+ORD-002157,2025-05-28,Bengaluru,Home & Kitchen,UPI,19561.17,2347.34,Delivered
+ORD-002158,2025-09-09,Kolkata,Beauty,Debit Card,4192.81,293.50,Cancelled
+ORD-002159,2025-12-18,Mumbai,Beauty,Debit Card,7442.89,521.00,Delivered
+ORD-002160,2025-09-04,Bengaluru,Electronics,Debit Card,83285.96,12492.89,Delivered
+ORD-002161,2026-09-27,Pune,Home & Kitchen,UPI,1474.31,221.15,Delivered
+ORD-002162,2025-10-31,Delhi,Apparel,UPI,3152.03,0.00,Delivered
+ORD-002163,2026-10-07,Ahmedabad,Beauty,Credit Card,3607.47,180.37,Delivered
+ORD-002164,2025-12-03,Delhi,Beauty,Debit Card,5334.94,373.45,Delivered
+ORD-002165,2025-02-21,Ahmedabad,Electronics,Credit Card,35186.67,0.00,Delivered
+ORD-002166,2026-09-17,Bengaluru,Apparel,Credit Card,3357.22,235.01,Cancelled
+ORD-002167,2026-06-16,Pune,Apparel,Credit Card,4525.96,226.30,Delivered
+ORD-002168,2025-10-17,Chennai,Sports,Debit Card,8539.41,1024.73,Delivered
+ORD-002169,2025-10-15,Delhi,Beauty,UPI,958.16,67.07,Delivered
+ORD-002170,2026-05-08,Kolkata,Apparel,COD,10984.65,549.23,Delivered
+ORD-002171,2025-09-15,Hyderabad,Sports,COD,10134.52,1520.18,Cancelled
+ORD-002172,2026-07-05,Pune,Sports,UPI,27217.78,816.53,Delivered
+ORD-002173,2025-09-01,Delhi,Beauty,UPI,4984.55,0.00,Delivered
+ORD-002174,2026-01-17,Delhi,Sports,COD,9616.85,961.69,Cancelled
+ORD-002175,2026-08-27,Mumbai,Home & Kitchen,Debit Card,3275.47,229.28,Delivered
+ORD-002176,2026-01-03,Bengaluru,Home & Kitchen,Credit Card,29824.27,0.00,Delivered
+ORD-002177,2026-09-01,Bengaluru,Sports,UPI,13977.19,419.32,Cancelled
+ORD-002178,2026-10-03,Chennai,Sports,UPI,24835.09,745.05,Returned
+ORD-002179,2025-02-17,Hyderabad,Sports,UPI,4161.82,499.42,Delivered
+ORD-002180,2025-11-25,Hyderabad,Home & Kitchen,Debit Card,9439.70,660.78,Delivered
+ORD-002181,2025-01-23,Pune,Apparel,Debit Card,2327.87,0.00,Delivered
+ORD-002182,2025-12-13,Pune,Beauty,Credit Card,6695.17,200.86,Delivered
+ORD-002183,2025-12-21,Bengaluru,Home & Kitchen,Credit Card,4663.33,233.17,Delivered
+ORD-002184,2025-01-14,Mumbai,Apparel,Debit Card,7327.23,366.36,Delivered
+ORD-002185,2026-07-14,Bengaluru,Home & Kitchen,UPI,5819.60,872.94,Delivered
+ORD-002186,2026-04-22,Chennai,Home & Kitchen,UPI,14448.28,722.41,Delivered
+ORD-002187,2026-11-18,Delhi,Sports,Credit Card,21400.92,0.00,Delivered
+ORD-002188,2025-04-19,Mumbai,Beauty,Credit Card,964.22,0.00,Cancelled
+ORD-002189,2025-10-05,Bengaluru,Apparel,UPI,1738.01,86.90,Delivered
+ORD-002190,2026-02-12,Delhi,Beauty,Debit Card,3674.51,0.00,Delivered
+ORD-002191,2025-06-10,Delhi,Sports,UPI,23199.13,3479.87,Returned
+ORD-002192,2026-05-16,Hyderabad,Home & Kitchen,UPI,8731.47,0.00,Delivered
+ORD-002193,2025-06-20,Hyderabad,Apparel,COD,6109.23,0.00,Cancelled
+ORD-002194,2025-10-28,Hyderabad,Apparel,Credit Card,6356.60,317.83,Delivered
+ORD-002195,2026-07-10,Hyderabad,Home & Kitchen,Credit Card,17735.73,2128.29,Delivered
+ORD-002196,2026-03-29,Delhi,Sports,UPI,1875.75,56.27,Delivered
+ORD-002197,2025-05-08,Delhi,Home & Kitchen,UPI,18311.05,2746.66,Delivered
+ORD-002198,2025-10-18,Delhi,Sports,UPI,8526.40,852.64,Delivered
+ORD-002199,2025-09-12,Kolkata,Sports,UPI,7845.14,235.35,Delivered
+ORD-002200,2026-05-21,Hyderabad,Beauty,Debit Card,681.98,68.20,Delivered
+ORD-002201,2025-03-24,Hyderabad,Electronics,Debit Card,6353.56,953.03,Delivered
+ORD-002202,2026-10-09,Hyderabad,Sports,UPI,20837.54,1041.88,Delivered
+ORD-002203,2026-05-19,Pune,Home & Kitchen,Credit Card,13271.90,0.00,Returned
+ORD-002204,2025-08-29,Mumbai,Home & Kitchen,Debit Card,8371.41,0.00,Returned
+ORD-002205,2025-10-29,Hyderabad,Apparel,UPI,6345.40,761.45,Delivered
+ORD-002206,2026-03-12,Pune,Apparel,Debit Card,11105.25,777.37,Delivered
+ORD-002207,2026-11-18,Mumbai,Apparel,UPI,1577.72,0.00,Delivered
+ORD-002208,2025-08-24,Delhi,Electronics,Credit Card,90077.81,0.00,Cancelled
+ORD-002209,2026-05-17,Mumbai,Electronics,UPI,7452.25,223.57,Returned
+ORD-002210,2025-01-18,Bengaluru,Electronics,UPI,28398.03,3407.76,Delivered
+ORD-002211,2025-06-08,Mumbai,Apparel,Credit Card,3668.80,550.32,Cancelled
+ORD-002212,2025-05-16,Mumbai,Electronics,UPI,83926.88,5874.88,Delivered
+ORD-002213,2025-07-29,Mumbai,Sports,Credit Card,19732.29,986.61,Delivered
+ORD-002214,2026-06-11,Bengaluru,Apparel,UPI,3134.87,219.44,Delivered
+ORD-002215,2026-03-24,Kolkata,Beauty,Credit Card,3770.02,0.00,Cancelled
+ORD-002216,2026-01-08,Bengaluru,Home & Kitchen,UPI,25136.66,3016.40,Delivered
+ORD-002217,2026-09-22,Mumbai,Apparel,Credit Card,3353.45,234.74,Returned
+ORD-002218,2026-01-15,Chennai,Beauty,Credit Card,4949.50,593.94,Delivered
+ORD-002219,2025-10-13,Delhi,Home & Kitchen,UPI,13377.18,1337.72,Delivered
+ORD-002220,2025-04-24,Bengaluru,Home & Kitchen,Credit Card,25690.75,2569.08,Delivered
+ORD-002221,2025-09-27,Hyderabad,Sports,UPI,11788.22,825.18,Delivered
+ORD-002222,2025-10-07,Ahmedabad,Beauty,UPI,5889.47,412.26,Delivered
+ORD-002223,2026-05-17,Delhi,Apparel,Debit Card,4460.69,223.03,Returned
+ORD-002224,2026-01-29,Kolkata,Apparel,COD,10754.07,537.70,Delivered
+ORD-002225,2026-08-02,Mumbai,Home & Kitchen,Debit Card,19367.18,2905.08,Delivered
+ORD-002226,2025-03-05,Chennai,Apparel,COD,10018.95,701.33,Cancelled
+ORD-002227,2026-03-23,Mumbai,Sports,COD,2037.62,0.00,Delivered
+ORD-002228,2026-07-06,Chennai,Apparel,Credit Card,9058.74,1087.05,Delivered
+ORD-002229,2026-02-11,Pune,Home & Kitchen,UPI,19647.32,1375.31,Delivered
+ORD-002230,2025-06-25,Pune,Beauty,UPI,5986.80,0.00,Delivered
+ORD-002231,2026-01-27,Chennai,Apparel,Credit Card,8793.08,1318.96,Returned
+ORD-002232,2025-08-24,Chennai,Home & Kitchen,Credit Card,9222.33,645.56,Delivered
+ORD-002233,2025-08-18,Mumbai,Apparel,UPI,965.61,0.00,Delivered
+ORD-002234,2025-04-03,Delhi,Electronics,UPI,8699.52,608.97,Delivered
+ORD-002235,2025-10-19,Bengaluru,Sports,UPI,9035.84,632.51,Delivered
+ORD-002236,2025-02-02,Hyderabad,Beauty,COD,5563.52,556.35,Delivered
+ORD-002237,2026-01-03,Chennai,Home & Kitchen,UPI,2055.37,246.64,Delivered
+ORD-002238,2026-04-27,Kolkata,Electronics,COD,41599.90,4159.99,Delivered
+ORD-002239,2026-08-13,Kolkata,Electronics,UPI,37646.97,2635.29,Delivered
+ORD-002240,2026-07-10,Pune,Electronics,UPI,25198.53,3779.78,Delivered
+ORD-002241,2025-01-27,Bengaluru,Home & Kitchen,Credit Card,9206.87,644.48,Delivered
+ORD-002242,2025-03-15,Mumbai,Beauty,UPI,2193.27,153.53,Returned
+ORD-002243,2025-02-23,Delhi,Electronics,UPI,89037.28,6232.61,Delivered
+ORD-002244,2026-05-23,Hyderabad,Beauty,UPI,6900.53,690.05,Delivered
+ORD-002245,2025-08-16,Chennai,Sports,UPI,14208.78,994.61,Delivered
+ORD-002246,2026-10-13,Mumbai,Beauty,Credit Card,1332.88,39.99,Delivered
+ORD-002247,2026-05-23,Kolkata,Beauty,Debit Card,6694.71,1004.21,Delivered
+ORD-002248,2026-06-15,Pune,Apparel,Credit Card,3224.68,483.70,Delivered
+ORD-002249,2025-04-13,Hyderabad,Electronics,COD,11892.24,356.77,Delivered
+ORD-002250,2026-06-27,Delhi,Beauty,Credit Card,4443.97,666.60,Returned
+ORD-002251,2025-11-22,Delhi,Home & Kitchen,UPI,22584.29,0.00,Delivered
+ORD-002252,2025-07-24,Kolkata,Beauty,Credit Card,988.86,0.00,Delivered
+ORD-002253,2025-04-04,Mumbai,Sports,UPI,25812.34,774.37,Delivered
+ORD-002254,2025-10-17,Delhi,Apparel,UPI,5740.95,574.10,Cancelled
+ORD-002255,2026-03-11,Mumbai,Apparel,UPI,7277.96,0.00,Delivered
+ORD-002256,2026-02-01,Chennai,Beauty,UPI,540.11,0.00,Delivered
+ORD-002257,2026-11-15,Chennai,Sports,UPI,15277.07,763.85,Delivered
+ORD-002258,2026-05-31,Delhi,Beauty,UPI,6899.86,207.00,Delivered
+ORD-002259,2026-02-25,Chennai,Beauty,UPI,4901.91,588.23,Delivered
+ORD-002260,2025-02-22,Delhi,Sports,COD,4840.41,726.06,Delivered
+ORD-002261,2025-11-18,Chennai,Apparel,UPI,3491.87,523.78,Delivered
+ORD-002262,2025-12-02,Mumbai,Home & Kitchen,UPI,14817.31,2222.60,Delivered
+ORD-002263,2025-10-31,Delhi,Apparel,Debit Card,8289.71,414.49,Delivered
+ORD-002264,2026-01-31,Kolkata,Apparel,Credit Card,6116.83,917.52,Delivered
+ORD-002265,2025-08-12,Delhi,Apparel,UPI,3427.15,342.72,Delivered
+ORD-002266,2026-07-02,Kolkata,Beauty,UPI,983.99,0.00,Delivered
+ORD-002267,2025-12-27,Pune,Home & Kitchen,COD,10431.24,521.56,Delivered
+ORD-002268,2026-10-27,Ahmedabad,Sports,Credit Card,17303.52,865.18,Delivered
+ORD-002269,2026-04-16,Pune,Sports,Debit Card,19741.26,2368.95,Delivered
+ORD-002270,2025-09-23,Delhi,Home & Kitchen,Credit Card,4093.58,286.55,Delivered
+ORD-002271,2025-08-13,Pune,Home & Kitchen,UPI,32761.47,4914.22,Returned
+ORD-002272,2025-05-29,Bengaluru,Home & Kitchen,UPI,31845.40,3184.54,Delivered
+ORD-002273,2025-07-24,Pune,Sports,Credit Card,19222.31,961.12,Delivered
+ORD-002274,2026-09-16,Hyderabad,Sports,UPI,25033.92,751.02,Delivered
+ORD-002275,2025-09-07,Bengaluru,Home & Kitchen,UPI,25229.12,2522.91,Delivered
+ORD-002276,2026-05-12,Bengaluru,Electronics,Credit Card,69524.82,3476.24,Delivered
+ORD-002277,2026-09-21,Delhi,Home & Kitchen,UPI,7224.65,866.96,Delivered
+ORD-002278,2026-02-22,Bengaluru,Home & Kitchen,UPI,32704.45,2289.31,Delivered
+ORD-002279,2026-03-04,Ahmedabad,Electronics,UPI,91902.52,13785.38,Delivered
+ORD-002280,2026-03-04,Pune,Home & Kitchen,UPI,32545.39,2278.18,Delivered
+ORD-002281,2026-05-03,Ahmedabad,Apparel,Credit Card,3702.42,259.17,Delivered
+ORD-002282,2025-05-21,Mumbai,Beauty,Debit Card,2970.79,89.12,Cancelled
+ORD-002283,2025-03-25,Delhi,Electronics,UPI,80863.66,4043.18,Delivered
+ORD-002284,2026-03-17,Mumbai,Beauty,UPI,2099.39,251.93,Cancelled
+ORD-002285,2025-06-29,Bengaluru,Home & Kitchen,Credit Card,10662.40,319.87,Delivered
+ORD-002286,2025-04-28,Mumbai,Sports,Credit Card,10481.24,314.44,Delivered
+ORD-002287,2025-10-25,Bengaluru,Apparel,Credit Card,9804.53,1470.68,Cancelled
+ORD-002288,2025-07-29,Chennai,Electronics,UPI,55339.73,5533.97,Delivered
+ORD-002289,2026-04-19,Mumbai,Beauty,UPI,2228.84,156.02,Delivered
+ORD-002290,2025-08-28,Delhi,Electronics,Debit Card,2793.07,335.17,Returned
+ORD-002291,2026-10-21,Mumbai,Beauty,Credit Card,2167.77,0.00,Delivered
+ORD-002292,2025-10-23,Mumbai,Beauty,Debit Card,7297.22,1094.58,Delivered
+ORD-002293,2025-09-23,Bengaluru,Beauty,Credit Card,3965.03,396.50,Delivered
+ORD-002294,2025-04-23,Hyderabad,Beauty,Credit Card,5332.76,266.64,Delivered
+ORD-002295,2025-06-10,Bengaluru,Beauty,UPI,1805.47,126.38,Delivered
+ORD-002296,2026-04-12,Kolkata,Home & Kitchen,COD,31547.39,2208.32,Delivered
+ORD-002297,2025-02-20,Delhi,Sports,Debit Card,7514.38,901.73,Delivered
+ORD-002298,2026-01-17,Delhi,Home & Kitchen,UPI,13223.70,0.00,Delivered
+ORD-002299,2025-07-29,Bengaluru,Beauty,COD,2502.15,75.06,Delivered
+ORD-002300,2026-05-16,Delhi,Apparel,Credit Card,3176.25,317.62,Delivered
+ORD-002301,2025-02-07,Hyderabad,Electronics,UPI,93072.44,4653.62,Returned
+ORD-002302,2025-02-08,Bengaluru,Electronics,Credit Card,59429.12,5942.91,Delivered
+ORD-002303,2025-12-05,Bengaluru,Apparel,COD,4012.63,601.89,Delivered
+ORD-002304,2025-06-30,Kolkata,Home & Kitchen,Credit Card,6665.38,0.00,Delivered
+ORD-002305,2025-11-25,Kolkata,Apparel,UPI,3957.15,277.00,Delivered
+ORD-002306,2025-02-22,Hyderabad,Apparel,UPI,7509.77,0.00,Delivered
+ORD-002307,2026-03-06,Hyderabad,Sports,Credit Card,4264.12,298.49,Delivered
+ORD-002308,2025-09-10,Chennai,Apparel,Debit Card,3475.81,0.00,Delivered
+ORD-002309,2025-11-02,Mumbai,Electronics,UPI,48834.46,0.00,Delivered
+ORD-002310,2026-10-11,Bengaluru,Apparel,Debit Card,3433.76,343.38,Delivered
+ORD-002311,2026-07-09,Bengaluru,Beauty,Credit Card,1859.92,0.00,Delivered
+ORD-002312,2025-01-01,Bengaluru,Electronics,Credit Card,93414.21,2802.43,Delivered
+ORD-002313,2025-11-10,Kolkata,Beauty,UPI,4880.04,585.60,Delivered
+ORD-002314,2026-03-25,Hyderabad,Sports,Debit Card,10491.65,1049.16,Delivered
+ORD-002315,2026-01-26,Chennai,Sports,UPI,26289.18,788.68,Delivered
+ORD-002316,2026-10-16,Bengaluru,Electronics,Credit Card,57981.34,2899.07,Delivered
+ORD-002317,2025-09-02,Delhi,Beauty,Debit Card,2861.12,0.00,Delivered
+ORD-002318,2026-09-07,Hyderabad,Apparel,UPI,5784.33,578.43,Delivered
+ORD-002319,2025-06-26,Kolkata,Beauty,UPI,2418.16,0.00,Delivered
+ORD-002320,2025-12-26,Mumbai,Beauty,COD,3441.12,103.23,Delivered
+ORD-002321,2025-08-18,Bengaluru,Apparel,UPI,10836.54,0.00,Returned
+ORD-002322,2025-10-03,Chennai,Beauty,Credit Card,1078.89,53.94,Delivered
+ORD-002323,2025-05-31,Bengaluru,Beauty,Credit Card,995.43,49.77,Delivered
+ORD-002324,2026-03-13,Bengaluru,Electronics,UPI,15999.36,1919.92,Delivered
+ORD-002325,2025-11-10,Bengaluru,Sports,Credit Card,10961.32,767.29,Delivered
+ORD-002326,2026-09-15,Delhi,Home & Kitchen,UPI,10687.52,0.00,Delivered
+ORD-002327,2025-01-29,Pune,Beauty,Credit Card,3938.94,393.89,Delivered
+ORD-002328,2026-10-03,Bengaluru,Sports,Credit Card,2723.54,81.71,Delivered
+ORD-002329,2025-06-02,Mumbai,Home & Kitchen,UPI,5894.35,884.15,Delivered
+ORD-002330,2025-04-14,Mumbai,Electronics,Credit Card,6571.24,0.00,Delivered
+ORD-002331,2025-07-18,Ahmedabad,Apparel,UPI,5524.10,552.41,Cancelled
+ORD-002332,2026-07-19,Delhi,Apparel,UPI,10404.90,520.25,Delivered
+ORD-002333,2025-03-30,Mumbai,Apparel,UPI,11150.49,780.53,Returned
+ORD-002334,2026-10-23,Delhi,Sports,COD,20626.68,1031.33,Delivered
+ORD-002335,2026-07-31,Bengaluru,Sports,Credit Card,24996.52,3749.48,Delivered
+ORD-002336,2026-09-19,Pune,Sports,COD,14993.31,749.67,Delivered
+ORD-002337,2025-09-12,Kolkata,Electronics,UPI,42633.29,2131.66,Cancelled
+ORD-002338,2025-08-22,Chennai,Beauty,UPI,862.86,86.29,Delivered
+ORD-002339,2025-06-20,Kolkata,Sports,UPI,6960.24,1044.04,Returned
+ORD-002340,2025-10-09,Delhi,Electronics,UPI,67007.81,6700.78,Delivered
+ORD-002341,2026-04-29,Delhi,Home & Kitchen,COD,3758.39,112.75,Delivered
+ORD-002342,2025-12-05,Delhi,Home & Kitchen,UPI,32488.23,0.00,Delivered
+ORD-002343,2025-04-02,Bengaluru,Electronics,Credit Card,33375.19,1668.76,Cancelled
+ORD-002344,2025-12-01,Chennai,Beauty,UPI,5186.81,363.08,Delivered
+ORD-002345,2025-09-12,Pune,Apparel,Debit Card,4498.06,449.81,Delivered
+ORD-002346,2025-04-27,Delhi,Electronics,Credit Card,76147.97,0.00,Delivered
+ORD-002347,2026-01-01,Mumbai,Apparel,UPI,11907.76,0.00,Cancelled
+ORD-002348,2026-06-28,Bengaluru,Home & Kitchen,Credit Card,24077.15,3611.57,Delivered
+ORD-002349,2026-03-29,Mumbai,Home & Kitchen,UPI,12224.82,0.00,Delivered
+ORD-002350,2026-10-03,Ahmedabad,Apparel,UPI,9621.83,673.53,Delivered
+ORD-002351,2026-10-09,Pune,Sports,UPI,23578.63,0.00,Delivered
+ORD-002352,2026-06-28,Delhi,Home & Kitchen,Credit Card,6351.40,952.71,Delivered
+ORD-002353,2025-09-21,Pune,Home & Kitchen,Credit Card,2089.15,313.37,Delivered
+ORD-002354,2025-08-17,Pune,Home & Kitchen,Debit Card,33357.96,1667.90,Delivered
+ORD-002355,2025-08-29,Pune,Apparel,UPI,9675.11,1451.27,Delivered
+ORD-002356,2026-04-02,Kolkata,Apparel,UPI,1115.81,0.00,Cancelled
+ORD-002357,2025-08-08,Hyderabad,Apparel,Credit Card,2387.39,0.00,Delivered
+ORD-002358,2026-05-16,Pune,Beauty,Credit Card,3954.45,0.00,Delivered
+ORD-002359,2026-11-27,Delhi,Home & Kitchen,UPI,32872.83,986.18,Delivered
+ORD-002360,2025-01-25,Chennai,Apparel,Debit Card,4599.47,0.00,Delivered
+ORD-002361,2026-09-01,Hyderabad,Beauty,UPI,4181.21,292.68,Delivered
+ORD-002362,2025-11-25,Pune,Home & Kitchen,COD,26339.56,3160.75,Delivered
+ORD-002363,2025-05-08,Ahmedabad,Apparel,UPI,784.06,117.61,Delivered
+ORD-002364,2025-07-06,Delhi,Home & Kitchen,Credit Card,6037.70,181.13,Delivered
+ORD-002365,2025-01-30,Hyderabad,Apparel,Credit Card,8844.86,619.14,Delivered
+ORD-002366,2025-03-23,Delhi,Sports,Debit Card,11008.95,0.00,Delivered
+ORD-002367,2026-05-27,Chennai,Apparel,Debit Card,2370.21,284.43,Delivered
+ORD-002368,2026-04-21,Kolkata,Beauty,UPI,7611.17,761.12,Delivered
+ORD-002369,2026-04-05,Delhi,Electronics,Credit Card,44583.11,5349.97,Delivered
+ORD-002370,2025-11-13,Pune,Electronics,COD,28814.92,0.00,Delivered
+ORD-002371,2026-03-21,Bengaluru,Beauty,UPI,7928.84,792.88,Delivered
+ORD-002372,2026-10-24,Mumbai,Beauty,UPI,2580.84,309.70,Returned
+ORD-002373,2026-02-17,Bengaluru,Home & Kitchen,UPI,14423.63,0.00,Delivered
+ORD-002374,2025-02-07,Ahmedabad,Apparel,Debit Card,5185.88,363.01,Delivered
+ORD-002375,2026-01-25,Chennai,Sports,Debit Card,26371.75,0.00,Delivered
+ORD-002376,2025-02-09,Delhi,Home & Kitchen,Credit Card,27142.63,3257.12,Delivered
+ORD-002377,2026-10-27,Bengaluru,Sports,COD,8692.80,0.00,Delivered
+ORD-002378,2025-06-05,Mumbai,Home & Kitchen,UPI,7026.05,843.13,Delivered
+ORD-002379,2025-03-19,Mumbai,Apparel,Debit Card,11396.34,0.00,Delivered
+ORD-002380,2025-05-06,Kolkata,Home & Kitchen,UPI,23841.57,1668.91,Delivered
+ORD-002381,2025-08-29,Ahmedabad,Electronics,Credit Card,73271.07,3663.55,Delivered
+ORD-002382,2025-04-05,Chennai,Electronics,UPI,93410.26,14011.54,Delivered
+ORD-002383,2026-08-18,Delhi,Home & Kitchen,UPI,33814.88,0.00,Delivered
+ORD-002384,2026-01-09,Pune,Sports,UPI,13509.55,0.00,Delivered
+ORD-002385,2026-09-19,Mumbai,Electronics,COD,35174.72,2462.23,Delivered
+ORD-002386,2026-08-19,Mumbai,Sports,UPI,22698.57,3404.79,Delivered
+ORD-002387,2026-02-20,Mumbai,Apparel,COD,6599.58,791.95,Delivered
+ORD-002388,2025-10-30,Chennai,Home & Kitchen,UPI,2012.83,301.92,Delivered
+ORD-002389,2026-04-28,Pune,Beauty,Debit Card,2159.50,64.78,Delivered
+ORD-002390,2025-06-26,Chennai,Electronics,COD,92792.70,11135.12,Delivered
+ORD-002391,2025-09-08,Pune,Sports,UPI,21789.74,1525.28,Delivered
+ORD-002392,2025-10-04,Mumbai,Beauty,Credit Card,1964.05,196.41,Delivered
+ORD-002393,2025-01-06,Ahmedabad,Home & Kitchen,Debit Card,15128.15,2269.22,Delivered
+ORD-002394,2026-08-19,Mumbai,Electronics,UPI,57504.99,5750.50,Delivered
+ORD-002395,2025-04-04,Pune,Sports,UPI,20571.99,1028.60,Delivered
+ORD-002396,2026-10-01,Delhi,Home & Kitchen,UPI,9365.28,936.53,Delivered
+ORD-002397,2026-06-25,Bengaluru,Home & Kitchen,UPI,23604.00,708.12,Delivered
+ORD-002398,2026-02-17,Bengaluru,Home & Kitchen,Credit Card,29891.06,0.00,Delivered
+ORD-002399,2025-09-12,Mumbai,Beauty,UPI,632.99,31.65,Delivered
+ORD-002400,2025-03-19,Bengaluru,Sports,UPI,17238.76,2585.81,Delivered
+ORD-002401,2025-05-22,Pune,Home & Kitchen,Credit Card,11822.60,0.00,Delivered
+ORD-002402,2026-08-14,Delhi,Electronics,Credit Card,28077.63,4211.64,Returned
+ORD-002403,2026-06-21,Delhi,Sports,COD,26244.17,3936.63,Delivered
+ORD-002404,2025-02-01,Bengaluru,Electronics,Debit Card,85317.64,12797.65,Delivered
+ORD-002405,2025-04-17,Mumbai,Home & Kitchen,COD,10147.64,0.00,Delivered
+ORD-002406,2025-12-31,Chennai,Electronics,UPI,84954.72,0.00,Delivered
+ORD-002407,2026-11-27,Chennai,Apparel,UPI,7376.65,737.66,Delivered
+ORD-002408,2026-05-05,Chennai,Sports,UPI,19888.90,0.00,Delivered
+ORD-002409,2026-11-02,Hyderabad,Apparel,UPI,2613.88,392.08,Delivered
+ORD-002410,2026-09-10,Hyderabad,Sports,Debit Card,24614.47,2461.45,Delivered
+ORD-002411,2026-04-22,Pune,Apparel,UPI,1370.90,41.13,Delivered
+ORD-002412,2025-11-16,Kolkata,Home & Kitchen,UPI,5631.16,563.12,Delivered
+ORD-002413,2026-05-19,Pune,Electronics,UPI,67888.65,3394.43,Delivered
+ORD-002414,2026-06-21,Mumbai,Sports,UPI,6080.57,304.03,Delivered
+ORD-002415,2025-04-13,Hyderabad,Electronics,UPI,91963.63,2758.91,Delivered
+ORD-002416,2025-11-03,Mumbai,Electronics,UPI,70140.85,8416.90,Cancelled
+ORD-002417,2026-07-12,Mumbai,Sports,Credit Card,976.36,29.29,Delivered
+ORD-002418,2025-04-25,Hyderabad,Home & Kitchen,Debit Card,8015.34,240.46,Returned
+ORD-002419,2026-05-28,Delhi,Home & Kitchen,UPI,34226.50,2395.86,Delivered
+ORD-002420,2025-05-27,Chennai,Apparel,Debit Card,3036.63,151.83,Delivered
+ORD-002421,2025-12-06,Mumbai,Beauty,UPI,4385.75,219.29,Delivered
+ORD-002422,2025-02-16,Hyderabad,Electronics,Credit Card,74778.86,11216.83,Delivered
+ORD-002423,2025-08-09,Bengaluru,Electronics,UPI,84020.86,2520.63,Delivered
+ORD-002424,2025-09-28,Bengaluru,Sports,UPI,2669.50,186.87,Delivered
+ORD-002425,2025-07-29,Mumbai,Home & Kitchen,UPI,29541.91,2067.93,Returned
+ORD-002426,2026-01-13,Bengaluru,Electronics,COD,74743.22,8969.19,Delivered
+ORD-002427,2025-10-16,Delhi,Apparel,Credit Card,1941.02,232.92,Delivered
+ORD-002428,2025-11-10,Mumbai,Sports,Credit Card,22565.40,2707.85,Returned
+ORD-002429,2026-09-21,Bengaluru,Apparel,COD,10856.17,542.81,Cancelled
+ORD-002430,2025-05-23,Pune,Sports,COD,16466.61,1646.66,Delivered
+ORD-002431,2026-08-21,Delhi,Electronics,Credit Card,32782.34,3933.88,Delivered
+ORD-002432,2025-08-26,Hyderabad,Apparel,UPI,2817.30,338.08,Delivered
+ORD-002433,2025-11-09,Pune,Home & Kitchen,COD,20930.54,2511.66,Delivered
+ORD-002434,2026-05-01,Mumbai,Home & Kitchen,UPI,4267.06,298.69,Delivered
+ORD-002435,2025-07-07,Delhi,Home & Kitchen,Credit Card,13133.94,1970.09,Delivered
+ORD-002436,2025-03-22,Pune,Sports,UPI,1345.29,0.00,Delivered
+ORD-002437,2026-02-20,Ahmedabad,Electronics,UPI,21458.74,1502.11,Delivered
+ORD-002438,2025-06-21,Hyderabad,Sports,UPI,12858.72,385.76,Delivered
+ORD-002439,2025-11-14,Mumbai,Home & Kitchen,UPI,1397.73,139.77,Delivered
+ORD-002440,2025-09-22,Kolkata,Beauty,Credit Card,7639.48,0.00,Delivered
+ORD-002441,2026-08-03,Pune,Home & Kitchen,Debit Card,27897.38,2789.74,Delivered
+ORD-002442,2026-08-12,Hyderabad,Home & Kitchen,UPI,19396.55,2327.59,Returned
+ORD-002443,2025-03-19,Mumbai,Apparel,Credit Card,9691.66,484.58,Returned
+ORD-002444,2025-09-29,Kolkata,Home & Kitchen,Debit Card,1003.16,120.38,Delivered
+ORD-002445,2026-05-03,Pune,Apparel,Credit Card,1003.96,0.00,Delivered
+ORD-002446,2026-07-23,Mumbai,Apparel,Debit Card,3346.68,0.00,Delivered
+ORD-002447,2025-12-16,Bengaluru,Home & Kitchen,UPI,16669.07,2000.29,Delivered
+ORD-002448,2026-11-15,Hyderabad,Apparel,Debit Card,4843.06,726.46,Delivered
+ORD-002449,2026-01-03,Bengaluru,Electronics,UPI,79609.82,2388.29,Delivered
+ORD-002450,2025-03-26,Mumbai,Apparel,UPI,8434.17,590.39,Delivered
+ORD-002451,2026-06-28,Chennai,Beauty,UPI,1322.94,39.69,Delivered
+ORD-002452,2026-04-05,Kolkata,Sports,COD,24851.76,2485.18,Cancelled
+ORD-002453,2026-02-18,Pune,Beauty,UPI,1717.05,171.71,Delivered
+ORD-002454,2025-12-12,Bengaluru,Apparel,UPI,7603.72,1140.56,Delivered
+ORD-002455,2025-10-19,Hyderabad,Electronics,UPI,20654.94,1032.75,Delivered
+ORD-002456,2025-04-09,Kolkata,Sports,UPI,4025.92,483.11,Delivered
+ORD-002457,2026-05-20,Pune,Electronics,Debit Card,54306.00,3801.42,Delivered
+ORD-002458,2026-09-13,Mumbai,Sports,COD,5772.38,173.17,Delivered
+ORD-002459,2025-07-07,Delhi,Sports,UPI,15633.47,0.00,Delivered
+ORD-002460,2026-03-03,Mumbai,Electronics,UPI,26518.39,1325.92,Delivered
+ORD-002461,2025-06-21,Hyderabad,Apparel,UPI,2278.75,341.81,Delivered
+ORD-002462,2026-05-08,Delhi,Beauty,Debit Card,1025.05,123.01,Delivered
+ORD-002463,2025-09-20,Mumbai,Apparel,Debit Card,8399.13,1259.87,Delivered
+ORD-002464,2025-01-24,Mumbai,Electronics,UPI,82316.94,9878.03,Delivered
+ORD-002465,2025-05-28,Delhi,Sports,Debit Card,3096.81,371.62,Delivered
+ORD-002466,2026-09-04,Pune,Sports,COD,18448.54,0.00,Delivered
+ORD-002467,2025-10-22,Hyderabad,Apparel,Debit Card,11868.95,593.45,Delivered
+ORD-002468,2025-05-04,Mumbai,Home & Kitchen,Debit Card,26586.00,1329.30,Delivered
+ORD-002469,2026-01-17,Delhi,Sports,Debit Card,15534.36,776.72,Delivered
+ORD-002470,2025-02-02,Bengaluru,Home & Kitchen,UPI,18048.12,2707.22,Delivered
+ORD-002471,2025-02-07,Mumbai,Beauty,UPI,661.32,66.13,Delivered
+ORD-002472,2025-10-08,Hyderabad,Home & Kitchen,UPI,22646.71,0.00,Delivered
+ORD-002473,2025-11-17,Mumbai,Beauty,UPI,4982.16,149.46,Delivered
+ORD-002474,2025-10-12,Bengaluru,Home & Kitchen,UPI,13565.25,0.00,Delivered
+ORD-002475,2026-05-01,Delhi,Electronics,UPI,53610.26,0.00,Delivered
+ORD-002476,2025-12-24,Pune,Sports,Debit Card,24098.29,2409.83,Delivered
+ORD-002477,2026-02-13,Mumbai,Sports,UPI,22000.43,3300.06,Delivered
+ORD-002478,2025-11-01,Bengaluru,Electronics,Credit Card,88352.82,13252.92,Returned
+ORD-002479,2026-05-01,Hyderabad,Sports,COD,20913.52,1045.68,Delivered
+ORD-002480,2026-11-15,Kolkata,Sports,Credit Card,26602.87,1862.20,Delivered
+ORD-002481,2025-11-07,Bengaluru,Apparel,UPI,6670.03,0.00,Delivered
+ORD-002482,2026-07-18,Mumbai,Beauty,Credit Card,5433.55,271.68,Delivered
+ORD-002483,2025-01-17,Bengaluru,Home & Kitchen,UPI,14859.80,445.79,Delivered
+ORD-002484,2026-02-15,Delhi,Home & Kitchen,UPI,25556.48,3833.47,Cancelled
+ORD-002485,2025-02-01,Chennai,Home & Kitchen,UPI,3793.72,569.06,Cancelled
+ORD-002486,2025-10-18,Hyderabad,Beauty,Debit Card,1711.21,256.68,Delivered
+ORD-002487,2026-06-09,Bengaluru,Beauty,Credit Card,6798.71,815.85,Delivered
+ORD-002488,2025-01-19,Pune,Apparel,UPI,11539.17,1384.70,Delivered
+ORD-002489,2026-03-24,Ahmedabad,Home & Kitchen,Credit Card,30344.86,3034.49,Returned
+ORD-002490,2025-03-26,Bengaluru,Electronics,Credit Card,73913.41,8869.61,Delivered
+ORD-002491,2025-09-15,Hyderabad,Apparel,UPI,10083.70,504.19,Delivered
+ORD-002492,2025-01-30,Bengaluru,Electronics,Credit Card,64815.20,3240.76,Cancelled
+ORD-002493,2025-06-12,Ahmedabad,Home & Kitchen,Debit Card,9119.78,273.59,Delivered
+ORD-002494,2026-11-18,Hyderabad,Sports,UPI,7884.13,394.21,Delivered
+ORD-002495,2025-03-15,Hyderabad,Apparel,UPI,9807.21,0.00,Delivered
+ORD-002496,2025-06-04,Bengaluru,Electronics,UPI,52854.96,5285.50,Delivered
+ORD-002497,2026-05-16,Bengaluru,Beauty,UPI,2195.10,153.66,Returned
+ORD-002498,2026-08-06,Pune,Electronics,Credit Card,69410.88,0.00,Delivered
+ORD-002499,2025-12-25,Ahmedabad,Home & Kitchen,Debit Card,34708.35,0.00,Delivered
+ORD-002500,2025-05-24,Bengaluru,Sports,UPI,25068.43,0.00,Delivered
