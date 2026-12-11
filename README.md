@@ -73,7 +73,7 @@ docker compose up --build
 | `GEMINI_MODEL` | `gemini-3.5-flash-lite` | Gemini model ID used for structured JSON SQL planning. |
 | `ALLOWED_ORIGINS` | `http://localhost:5173,http://localhost:3000` | Comma-separated CORS allow-list for the backend. |
 | `VITE_API_URL` | `http://localhost:8000` | Backend base URL baked into the Vite production bundle. |
-| `VITE_GITHUB_URL` | `https://github.com` | Repository URL linked from the header icon. |
+| `VITE_GITHUB_URL` | `https://github.com/Shhreyyyy/SieveQL` | Repository URL linked from the header icon. |
 | `MAX_UPLOAD_MB` | `5` | Maximum accepted CSV upload size in megabytes. |
 | `MAX_UPLOAD_ROWS` | `50000` | Maximum row count permitted for uploaded CSVs. |
 | `QUERY_ROW_LIMIT` | `500` | Maximum outer `LIMIT` enforced by the AST validator. |

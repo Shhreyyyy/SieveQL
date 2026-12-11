@@ -3,11 +3,13 @@ import { useDropzone } from "react-dropzone";
 import {
   ChevronDown,
   Database,
+  Download,
   FileSpreadsheet,
   Loader2,
   ShieldAlert,
   UploadCloud,
 } from "lucide-react";
+import { api } from "../lib/api";
 import type { DatasetInfo, HealthState } from "../types";
 
 interface DatasetSidebarProps {
@@ -86,53 +88,71 @@ export default function DatasetSidebar({
 
           {datasets.map((dataset) => {
             const active = dataset.dataset_id === selectedId;
+            const builtin = dataset.kind !== "upload";
             return (
-              <button
-                key={dataset.dataset_id}
-                type="button"
-                onClick={() => onSelect(dataset)}
-                className={`group flex w-full items-start gap-2.5 rounded-lg border px-2.5 py-2.5 text-left transition-all ${
-                  active
-                    ? "border-indigo-400/30 bg-indigo-500/[0.09] shadow-[inset_0_0_0_1px_rgba(99,102,241,0.08)]"
-                    : "border-transparent hover:border-white/[0.08] hover:bg-white/[0.035]"
-                }`}
-              >
-                <div
-                  className={`mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-md border ${
+              <div key={dataset.dataset_id} className="relative">
+                <button
+                  type="button"
+                  onClick={() => onSelect(dataset)}
+                  className={`group flex w-full items-start gap-2.5 rounded-lg border px-2.5 py-2.5 text-left transition-all ${
                     active
-                      ? "border-indigo-400/25 bg-indigo-400/10 text-indigo-300"
-                      : "border-white/[0.07] bg-white/[0.03] text-slate-500 group-hover:text-slate-300"
+                      ? "border-indigo-400/30 bg-indigo-500/[0.09] shadow-[inset_0_0_0_1px_rgba(99,102,241,0.08)]"
+                      : "border-transparent hover:border-white/[0.08] hover:bg-white/[0.035]"
                   }`}
                 >
-                  {dataset.kind === "upload" ? (
-                    <FileSpreadsheet className="h-3.5 w-3.5" />
-                  ) : (
-                    <Database className="h-3.5 w-3.5" />
-                  )}
-                </div>
-                <div className="min-w-0 flex-1">
-                  <div className="flex items-center justify-between gap-2">
-                    <span
-                      className={`truncate text-[12.5px] font-medium ${
-                        active ? "text-white" : "text-slate-300"
-                      }`}
-                    >
-                      {dataset.name}
-                    </span>
-                    {dataset.kind === "upload" && (
-                      <span className="shrink-0 rounded border border-amber-400/20 bg-amber-400/[0.07] px-1 py-0.5 font-mono text-[8px] uppercase tracking-wider text-amber-300/80">
-                        tmp
-                      </span>
+                  <div
+                    className={`mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-md border ${
+                      active
+                        ? "border-indigo-400/25 bg-indigo-400/10 text-indigo-300"
+                        : "border-white/[0.07] bg-white/[0.03] text-slate-500 group-hover:text-slate-300"
+                    }`}
+                  >
+                    {dataset.kind === "upload" ? (
+                      <FileSpreadsheet className="h-3.5 w-3.5" />
+                    ) : (
+                      <Database className="h-3.5 w-3.5" />
                     )}
                   </div>
-                  <p className="mt-0.5 line-clamp-1 text-[10.5px] text-slate-500">
-                    {dataset.description}
-                  </p>
-                  <p className="mt-1 font-mono text-[9.5px] text-slate-600">
-                    {formatRows(dataset.row_count)} rows · {dataset.columns.length} cols
-                  </p>
-                </div>
-              </button>
+                  <div className="min-w-0 flex-1">
+                    <div
+                      className={`flex items-center justify-between gap-2 ${
+                        builtin ? "pr-6" : ""
+                      }`}
+                    >
+                      <span
+                        className={`truncate text-[12.5px] font-medium ${
+                          active ? "text-white" : "text-slate-300"
+                        }`}
+                      >
+                        {dataset.name}
+                      </span>
+                      {dataset.kind === "upload" && (
+                        <span className="shrink-0 rounded border border-amber-400/20 bg-amber-400/[0.07] px-1 py-0.5 font-mono text-[8px] uppercase tracking-wider text-amber-300/80">
+                          tmp
+                        </span>
+                      )}
+                    </div>
+                    <p className="mt-0.5 line-clamp-1 text-[10.5px] text-slate-500">
+                      {dataset.description}
+                    </p>
+                    <p className="mt-1 font-mono text-[9.5px] text-slate-600">
+                      {formatRows(dataset.row_count)} rows · {dataset.columns.length} cols
+                    </p>
+                  </div>
+                </button>
+                {builtin && (
+                  <a
+                    href={api.getDatasetDownloadUrl(dataset.dataset_id)}
+                    download
+                    title="Download CSV"
+                    aria-label={`Download ${dataset.name} CSV`}
+                    onClick={(event) => event.stopPropagation()}
+                    className="absolute right-2 top-2 grid h-6 w-6 place-items-center rounded-md border border-white/[0.07] bg-slate-950/40 text-slate-500 transition-colors hover:border-indigo-400/30 hover:bg-indigo-400/10 hover:text-indigo-300"
+                  >
+                    <Download className="h-3 w-3" />
+                  </a>
+                )}
+              </div>
             );
           })}
         </div>

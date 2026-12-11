@@ -8,7 +8,7 @@ from typing import Any, AsyncIterator
 from fastapi import FastAPI, File, Request, UploadFile
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse
+from fastapi.responses import FileResponse, JSONResponse
 from slowapi import Limiter
 from slowapi.errors import RateLimitExceeded
 from slowapi.util import get_remote_address
@@ -189,6 +189,27 @@ def list_datasets() -> DatasetsResponse:
         if session is not None:
             datasets.append(DatasetInfo.model_validate(session_manager.info(session)))
     return DatasetsResponse(datasets=datasets)
+
+
+@app.get("/api/datasets/{dataset_id}/download", response_model=None)
+def download_dataset(dataset_id: str) -> FileResponse | JSONResponse:
+    metadata = BUILTIN_DATASETS.get(dataset_id)
+    if metadata is None:
+        return _error(
+            404,
+            "DATASET_NOT_FOUND",
+            "Unknown dataset. Only built-in datasets can be downloaded.",
+        )
+
+    csv_path = DATA_DIR / metadata["filename"]
+    if not csv_path.is_file():
+        return _error(404, "DATASET_NOT_FOUND", "The dataset file is unavailable.")
+
+    return FileResponse(
+        csv_path,
+        media_type="text/csv",
+        filename=f"{dataset_id}.csv",
+    )
 
 
 @app.post("/api/upload", response_model=UploadResponse)

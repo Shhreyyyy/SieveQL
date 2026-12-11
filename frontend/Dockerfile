@@ -8,7 +8,7 @@ RUN npm ci
 COPY . .
 
 ARG VITE_API_URL=http://localhost:8000
-ARG VITE_GITHUB_URL=https://github.com
+ARG VITE_GITHUB_URL=https://github.com/Shhreyyyy/SieveQL
 ENV VITE_API_URL=$VITE_API_URL
 ENV VITE_GITHUB_URL=$VITE_GITHUB_URL
 

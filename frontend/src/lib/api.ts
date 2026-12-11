@@ -115,6 +115,9 @@ export const api = {
       75_000,
     ),
 
+  getDatasetDownloadUrl: (datasetId: string): string =>
+    `${API_BASE}/api/datasets/${datasetId}/download`,
+
   upload: (file: File): Promise<UploadResponse> => {
     const form = new FormData();
     form.append("file", file, file.name);

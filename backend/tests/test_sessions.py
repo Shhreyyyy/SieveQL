@@ -85,3 +85,28 @@ def test_upload_eviction_closes_connection_and_removes_temp_files() -> None:
         assert sessions[-1].conn.execute("SELECT COUNT(*) FROM dataset").fetchone()[0] == 2
     finally:
         manager.close()
+
+
+def test_builtin_dataset_download_endpoint() -> None:
+    from fastapi.testclient import TestClient
+
+    from app.main import app
+
+    with TestClient(app) as client:
+        response = client.get("/api/datasets/ecommerce_orders/download")
+        assert response.status_code == 200
+        assert response.headers["content-type"].startswith("text/csv")
+        assert response.headers["content-disposition"].endswith(
+            'filename="ecommerce_orders.csv"'
+        )
+        assert b"," in response.content
+
+        fintech = client.get("/api/datasets/fintech_transactions/download")
+        assert fintech.status_code == 200
+        assert fintech.headers["content-type"].startswith("text/csv")
+
+        unknown = client.get("/api/datasets/not_a_dataset/download")
+        assert unknown.status_code == 404
+
+        traversal = client.get("/api/datasets/..%2F..%2Fetc%2Fpasswd/download")
+        assert traversal.status_code == 404

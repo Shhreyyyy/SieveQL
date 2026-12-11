@@ -6,7 +6,8 @@ interface HeaderProps {
   datasetsLoaded: number;
 }
 
-const githubUrl = import.meta.env.VITE_GITHUB_URL ?? "https://github.com";
+const githubUrl =
+  import.meta.env.VITE_GITHUB_URL || "https://github.com/Shhreyyyy/SieveQL";
 
 function StatusPill({ health }: { health: HealthState }) {
   if (health === "ready") {
