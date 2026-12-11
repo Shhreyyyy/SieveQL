@@ -7,23 +7,26 @@ SieveQL translates natural-language questions into AST-validated, read-only Duck
 
 ## Architecture
 
-```text
-User (question / CSV upload)
-  | HTTPS (JSON / multipart)
-  v
-FastAPI (/health, /api/datasets, /api/upload, /api/query)
-  | slowapi (15 query/min, 10 upload/min per IP) · CORS allow-list
-  v
-Gemini (gemini-3.5-flash-lite, native structured JSON output)
-  | LLMQueryPlan { sql, chart_type, x_key, y_key, explanation }
-  v
-sqlglot AST Firewall (duckdb dialect)
-  | single SELECT/CTE · forbidden node/function/literal-table check · LIMIT <= 500
-  v
-Locked-Down DuckDB (:memory:, memory_limit=256MB, threads=2, enable_external_access=false)
-  | 5s worker-thread timeout + conn.interrupt() · 1-shot SQL repair retry on DuckDB error
-  v
-React + Vite UI (Recharts, @tanstack/react-table, prism-react-renderer SQL audit, CSV export)
+```mermaid
+flowchart TD
+    User["User (Natural-Language Question or CSV Upload)"]
+    API["FastAPI Backend (/health, /api/datasets, /api/upload, /api/query)"]
+    Cache{"Response Cache Hit?"}
+    LLM["Gemini (gemini-3.5-flash-lite, Structured JSON Plan)"]
+    AST["sqlglot AST Firewall (DuckDB Dialect, Single SELECT, LIMIT 500)"]
+    Blocked["HTTP 400 GUARDRAIL_VIOLATION"]
+    DuckDB["Locked-Down DuckDB (:memory:, 256MB, 2 threads, external access off, 5s timeout)"]
+    UI["React + Vite UI (Recharts, TanStack Table, Prism SQL Audit, CSV Export)"]
+
+    User -->|"HTTPS JSON or Multipart (15 query/min, 10 upload/min)"| API
+    API --> Cache
+    Cache -->|"Hit"| UI
+    Cache -->|"Miss"| LLM
+    LLM -->|"LLMQueryPlan (sql, chart_type, x_key, y_key, explanation)"| AST
+    AST -->|"Blocked node, function, or literal table"| Blocked
+    AST -->|"Sanitized SELECT"| DuckDB
+    DuckDB -->|"Execution error (1-shot repair)"| LLM
+    DuckDB -->|"Validated columns and rows"| UI
 ```
 
 ### Security Guardrails
